@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J5L5YQ92M2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J5L5YQ92M2');
+</script>
+<title>作品カタログ|フェアリーバルーン(和歌山)</title>
+<meta name="description" content="フェアリーバルーンがこれまでにお作りした111作品を、形ごとに番号つきでまとめました。気になる番号を公式LINEで送っていただければ、その雰囲気で新しくお作りします。和歌山市のオーダーメイドバルーン。">
+<meta property="og:title" content="作品カタログ|フェアリーバルーン(和歌山)">
+<meta property="og:description" content="これまでにお作りした111作品を、番号つきでまとめました。気になる番号をLINEで送ってください。">
+<meta property="og:image" content="https://fairyballoon.com/catalog/img/ogp.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fairyballoon.com/catalog/">
+<link rel="canonical" href="https://fairyballoon.com/catalog/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* 写真の額縁のように、作品をクリーム色の台紙に並べる。番号は台紙の下に大きく */
+:root {
+  --bg: #f8f4f2;
+  --surface: #ffffff;
+  --ink: #3b2f37;
+  --muted: #74656e;
+  --line: #e6dcdc;
+  --gold: #9a7742;
+  --rose: #c06a7f;
+  --photo: #f3eadc;
+  --line-green: #06a046;
+  --serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1c181b; --surface: #262125; --ink: #efe7ea; --muted: #b8a9b1; --line: #3a3237;
+    --gold: #d3b07a; --rose: #e595a8; --photo: #efe5d6; --line-green: #2fbf68; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1c181b; --surface: #262125; --ink: #efe7ea; --muted: #b8a9b1; --line: #3a3237;
+  --gold: #d3b07a; --rose: #e595a8; --photo: #efe5d6; --line-green: #2fbf68; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.8;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 1120px; margin: 0 auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* 表紙 */
+.hero { padding-block: 48px 28px; display: grid; gap: 14px; }
+.brand { font-family: var(--serif); color: var(--gold); letter-spacing: .12em; font-size: 15px; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 6vw, 46px); line-height: 1.3; margin: 0; text-wrap: balance; }
+.lead { margin: 0; max-width: 36em; color: var(--muted); }
+.lead b { color: var(--ink); font-weight: 700; }
+
+/* 使い方 */
+.howto { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-block: 8px 28px; padding: 0; list-style: none; counter-reset: s; }
+.howto li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; counter-increment: s; display: grid; gap: 2px; min-width: 0; }
+.howto li::before { content: "手順 " counter(s); font-size: 13px; color: var(--gold); letter-spacing: .08em; font-weight: 700; }
+.howto strong { font-size: 17px; }
+.howto span { font-size: 15px; color: var(--muted); line-height: 1.7; }
+
+/* 章の目次(上に貼りつく) */
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
+.nav-in { max-width: 1120px; margin: 0 auto; display: flex; gap: 8px; overflow-x: auto; padding-block: 10px; scrollbar-width: none; }
+.nav-in::-webkit-scrollbar { display: none; }
+.nav a { flex: none; text-decoration: none; font-size: 15px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); white-space: nowrap; }
+.nav a small { color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+
+/* 章 */
+section.ch { padding-block: 36px 8px; scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 60px); }
+.ch-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(21px, 3.6vw, 26px); margin: 0; text-wrap: balance; }
+.ch-head p { margin: 0; color: var(--muted); font-size: 15px; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (min-width: 640px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 960px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; } }
+.card { display: grid; gap: 6px; min-width: 0; }
+.ph { display: block; width: 100%; max-width: 100%; aspect-ratio: 4 / 5; background: var(--photo); border: 0; padding: 0; border-radius: 6px; overflow: hidden; }
+.ph img { width: 100%; height: 100%; object-fit: contain; display: block; transition: transform .25s ease; }
+.ph:hover img { transform: scale(1.03); }
+.meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.no { font-weight: 700; font-size: 18px; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.fav { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 12px; font-size: 13px; color: var(--muted); display: inline-flex; align-items: center; gap: 4px; min-height: 34px; }
+.fav[aria-pressed="true"] { color: var(--rose); border-color: var(--rose); }
+.fav .h { font-size: 16px; line-height: 1; }
+
+/* 注記と相談 */
+.notes { margin-block: 44px 24px; display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .notes { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; min-width: 0; }
+.box h3 { font-family: var(--serif); font-weight: 600; font-size: 19px; margin: 0 0 8px; }
+.box ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.box p { margin: 0 0 12px; }
+.btn-line { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--line-green); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 999px; min-height: 48px; }
+footer { padding-block: 24px 120px; color: var(--muted); font-size: 15px; text-align: center; }
+
+/* 気になる帯(下に貼りつく) */
+.tray { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -6px 20px rgb(0 0 0 / .08);
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.tray-in { max-width: 1120px; margin: 0 auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.tray-list { flex: 1 1 220px; min-width: 0; font-size: 14px; line-height: 1.5; }
+.tray-list b { color: var(--rose); }
+.tray-list span { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.tray-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn { border: 1px solid var(--ink); background: transparent; border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 700; min-height: 42px; }
+.tray .btn-line { min-height: 42px; padding: 8px 16px; font-size: 14px; }
+.ghost { border: 0; background: none; color: var(--muted); font-size: 15px; text-decoration: underline; padding: 4px; }
+
+/* 拡大表示 */
+dialog { border: 0; padding: 0; background: var(--surface); color: var(--ink); border-radius: 14px; width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); }
+dialog::backdrop { background: rgb(20 14 18 / .72); }
+.lb { display: grid; grid-template-rows: minmax(0, 1fr) auto; max-height: calc(100dvh - 24px); }
+.lb-ph { background: var(--photo); display: flex; align-items: center; justify-content: center; min-height: 0; position: relative; }
+.lb-ph img { max-width: 100%; max-height: calc(100dvh - 190px); object-fit: contain; display: block; }
+.lb-nav { position: absolute; top: 50%; translate: 0 -50%; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgb(255 255 255 / .85); color: #3b2f37; font-size: 22px; line-height: 1; }
+.lb-prev { left: 8px; } .lb-next { right: 8px; }
+.lb-close { position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgb(255 255 255 / .85); color: #3b2f37; font-size: 20px; }
+.lb-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 14px 18px; }
+.lb-no { font-size: 26px; font-weight: 700; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.lb-ch { color: var(--muted); font-size: 13px; flex: 1 1 120px; min-width: 0; }
+.toast { position: fixed; left: 50%; translate: -50% 0; bottom: calc(96px + env(safe-area-inset-bottom, 0px)); z-index: 20; background: var(--ink); color: var(--bg); padding: 8px 16px; border-radius: 999px; font-size: 14px; }
+@media (max-width: 560px) { .howto { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .ph img { transition: none; } html { scroll-behavior: auto; } }
+html { scroll-behavior: smooth; }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="brand">Fairy Balloon</div>
+    <h1>作品カタログ</h1>
+    <p class="lead">これまでにお作りした<b>111作品</b>を、形ごとに並べました。どの作品にも番号がついています。気になる番号をLINEで送っていただければ、その雰囲気でお作りします。</p>
+  </header>
+  <ol class="howto">
+    <li><strong>写真を見る</strong><span>タップすると大きく見られます</span></li>
+    <li><strong>♡で残す</strong><span>気になる作品の番号が、画面の下にたまります</span></li>
+    <li><strong>番号をLINEで送る</strong><span>「G-003の雰囲気で」のように送ってください</span></li>
+  </ol>
+</div>
+<nav class="nav" aria-label="形で探す"><div class="nav-in" id="nav"></div></nav>
+<main class="wrap" id="main"></main>
+<div class="wrap">
+  <div class="notes">
+    <div class="box">
+      <h3>ご注文の前に</h3>
+      <ul>
+        <li>すべて過去の制作例です。同じものの再現ではなく、その雰囲気を汲んで新しくお作りします。</li>
+        <li>お花や資材は季節や入荷で変わるため、色や素材が少し変わることがあります。</li>
+        <li>お値段は、形と大きさで変わります。番号を送っていただければ、目安をお伝えします。</li>
+        <li>色の変更・お名前やメッセージ入れ・お届け方法のご相談も、LINEでどうぞ。</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>番号を送ってご相談</h3>
+      <p>気になる番号と使う日を送っていただくと、お話が早く進みます。</p>
+      <a class="btn-line" href="https://lin.ee/6JsyB5c" target="_blank" rel="noopener">LINEで相談する</a>
+    </div>
+  </div>
+</div>
+<footer>© Fairy Balloon　写真はすべて当店の制作例です<br><a href="https://fairyballoon.com/">フェアリーバルーンのホームページへ</a></footer>
+
+<div class="tray" id="tray" hidden>
+  <div class="tray-in">
+    <div class="tray-list"><b>♡ 気になる <span id="tray-n">0</span>点</b><br><span id="tray-nos"></span></div>
+    <div class="tray-btns">
+      <button class="btn" id="copy" type="button">番号をコピー</button>
+      <a class="btn-line" href="https://lin.ee/6JsyB5c" target="_blank" rel="noopener">LINEで送る</a>
+      <button class="ghost" id="clear-favs" type="button">全部はずす</button>
+    </div>
+  </div>
+</div>
+
+<dialog id="lb" aria-label="作品を大きく見る">
+  <div class="lb">
+    <div class="lb-ph">
+      <img id="lb-img" alt="">
+      <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="前の作品">‹</button>
+      <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="次の作品">›</button>
+      <button class="lb-close" id="lb-close" type="button" aria-label="閉じる">×</button>
+    </div>
+    <div class="lb-bar">
+      <span class="lb-no" id="lb-no"></span>
+      <span class="lb-ch" id="lb-ch"></span>
+      <button class="fav" id="lb-fav" type="button" aria-pressed="false"><span class="h">♡</span><span>気になる</span></button>
+    </div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+const ITEMS=[{"g": "G-003", "c": "bubble", "r": 1.334}, {"g": "G-005", "c": "bubble", "r": 1.334}, {"g": "G-006", "c": "bubble", "r": 1.252}, {"g": "G-009", "c": "bubble", "r": 1.334}, {"g": "G-016", "c": "bubble", "r": 1.334}, {"g": "G-021", "c": "bubble", "r": 1.334}, {"g": "G-029", "c": "bubble", "r": 1.334}, {"g": "G-037", "c": "bubble", "r": 1.334}, {"g": "G-038", "c": "bubble", "r": 1.334}, {"g": "G-045", "c": "bubble", "r": 1.334}, {"g": "G-072", "c": "bubble", "r": 1.334}, {"g": "G-084", "c": "bubble", "r": 1.334}, {"g": "G-086", "c": "bubble", "r": 1.605}, {"g": "G-099", "c": "bubble", "r": 1.334}, {"g": "G-148", "c": "bubble", "r": 1.33}, {"g": "G-158", "c": "bubble", "r": 1.33}, {"g": "G-160", "c": "bubble", "r": 1.334}, {"g": "G-162", "c": "bubble", "r": 1.0}, {"g": "G-163", "c": "bubble", "r": 1.0}, {"g": "G-164", "c": "bubble", "r": 1.0}, {"g": "G-165", "c": "bubble", "r": 1.0}, {"g": "G-167", "c": "bubble", "r": 1.0}, {"g": "G-168", "c": "bubble", "r": 1.0}, {"g": "G-169", "c": "bubble", "r": 1.0}, {"g": "G-170", "c": "bubble", "r": 1.0}, {"g": "G-191", "c": "bubble", "r": 1.0}, {"g": "G-192", "c": "bubble", "r": 1.0}, {"g": "G-193", "c": "bubble", "r": 1.0}, {"g": "G-216", "c": "bubble", "r": 1.334}, {"g": "G-220", "c": "bubble", "r": 1.334}, {"g": "G-004", "c": "stand", "r": 1.334}, {"g": "G-007", "c": "stand", "r": 1.33}, {"g": "G-012", "c": "stand", "r": 1.334}, {"g": "G-013", "c": "stand", "r": 1.25}, {"g": "G-014", "c": "stand", "r": 1.25}, {"g": "G-017", "c": "stand", "r": 1.334}, {"g": "G-032", "c": "stand", "r": 0.75}, {"g": "G-033", "c": "stand", "r": 0.75}, {"g": "G-034", "c": "stand", "r": 0.75}, {"g": "G-051", "c": "stand", "r": 1.334}, {"g": "G-058", "c": "stand", "r": 1.334}, {"g": "G-060", "c": "stand", "r": 1.334}, {"g": "G-073", "c": "stand", "r": 1.334}, {"g": "G-076", "c": "stand", "r": 1.334}, {"g": "G-087", "c": "stand", "r": 1.334}, {"g": "G-096", "c": "stand", "r": 1.334}, {"g": "G-098", "c": "stand", "r": 1.334}, {"g": "G-114", "c": "stand", "r": 1.334}, {"g": "G-135", "c": "stand", "r": 1.334}, {"g": "G-140", "c": "stand", "r": 1.334}, {"g": "G-141", "c": "stand", "r": 1.334}, {"g": "G-195", "c": "stand", "r": 1.0}, {"g": "G-202", "c": "stand", "r": 1.334}, {"g": "G-213", "c": "stand", "r": 1.062}, {"g": "G-214", "c": "stand", "r": 1.334}, {"g": "G-215", "c": "stand", "r": 1.334}, {"g": "G-236", "c": "stand", "r": 1.334}, {"g": "G-238", "c": "stand", "r": 1.334}, {"g": "G-239", "c": "stand", "r": 1.334}, {"g": "G-243", "c": "stand", "r": 1.334}, {"g": "G-250", "c": "stand", "r": 1.334}, {"g": "G-257", "c": "stand", "r": 1.334}, {"g": "G-260", "c": "stand", "r": 1.334}, {"g": "G-281", "c": "stand", "r": 1.334}, {"g": "G-283", "c": "stand", "r": 1.334}, {"g": "G-284", "c": "stand", "r": 1.334}, {"g": "G-287", "c": "stand", "r": 1.334}, {"g": "G-001", "c": "letters", "r": 1.33}, {"g": "G-049", "c": "letters", "r": 1.334}, {"g": "G-100", "c": "letters", "r": 1.334}, {"g": "G-116", "c": "letters", "r": 1.334}, {"g": "G-137", "c": "letters", "r": 1.334}, {"g": "G-175", "c": "letters", "r": 1.0}, {"g": "G-187", "c": "letters", "r": 1.0}, {"g": "G-201", "c": "letters", "r": 1.334}, {"g": "G-285", "c": "letters", "r": 1.334}, {"g": "G-036", "c": "bouquet", "r": 1.334}, {"g": "G-055", "c": "bouquet", "r": 1.334}, {"g": "G-080", "c": "bouquet", "r": 1.334}, {"g": "G-129", "c": "bouquet", "r": 0.977}, {"g": "G-131", "c": "bouquet", "r": 1.334}, {"g": "G-266", "c": "bouquet", "r": 1.334}, {"g": "G-282", "c": "bouquet", "r": 1.334}, {"g": "G-289", "c": "bouquet", "r": 1.334}, {"g": "G-019", "c": "plush", "r": 1.334}, {"g": "G-171", "c": "plush", "r": 1.0}, {"g": "G-057", "c": "hanging", "r": 1.334}, {"g": "G-064", "c": "hanging", "r": 1.334}, {"g": "G-146", "c": "hanging", "r": 1.0}, {"g": "G-159", "c": "hanging", "r": 1.334}, {"g": "G-174", "c": "hanging", "r": 1.0}, {"g": "G-221", "c": "hanging", "r": 1.33}, {"g": "G-272", "c": "hanging", "r": 1.334}, {"g": "G-273", "c": "hanging", "r": 1.334}, {"g": "G-274", "c": "hanging", "r": 1.334}, {"g": "G-083", "c": "venue", "r": 0.75}, {"g": "G-142", "c": "venue", "r": 1.334}, {"g": "G-155", "c": "venue", "r": 1.334}, {"g": "G-180", "c": "venue", "r": 1.0}, {"g": "G-235", "c": "venue", "r": 0.75}, {"g": "G-053", "c": "season", "r": 1.334}, {"g": "G-054", "c": "season", "r": 1.334}, {"g": "G-063", "c": "season", "r": 1.334}, {"g": "G-068", "c": "season", "r": 1.0}, {"g": "G-069", "c": "season", "r": 1.0}, {"g": "G-070", "c": "season", "r": 1.0}, {"g": "G-071", "c": "season", "r": 1.0}, {"g": "G-145", "c": "season", "r": 1.334}, {"g": "G-177", "c": "season", "r": 1.0}, {"g": "G-179", "c": "season", "r": 1.0}, {"g": "G-185", "c": "season", "r": 1.0}];const CHAPTERS=[{"k": "bubble", "t": "透明なバルーンに、お花を入れて", "s": "透明なバルーンの中に、お花が見える置き型", "n": 30}, {"k": "stand", "t": "バルーンとお花を合わせた置き型", "s": "ハートや丸いバルーンを、お花と一緒に", "n": 37}, {"k": "letters", "t": "文字や数字が主役", "s": "年齢・周年の数字や、メッセージを入れて", "n": 9}, {"k": "bouquet", "t": "手で持つ花束型", "s": "手渡しで贈る日に", "n": 8}, {"k": "plush", "t": "ぬいぐるみと一緒に", "s": "くまやパンダを、バルーンの中や横に", "n": 2}, {"k": "hanging", "t": "壁や天井に吊るして飾る", "s": "スワッグや、吊るす透明バルーン", "n": 9}, {"k": "venue", "t": "会場・イベントの装飾", "s": "フォトスポット・発表会・パーティーに", "n": 5}, {"k": "season", "t": "季節の飾り", "s": "クリスマス・お正月", "n": 11}];
+const KEY = 'fb-catalog-fav';
+let favs = [];
+try { favs = JSON.parse(localStorage.getItem(KEY) || '[]').filter(g => ITEMS.some(i => i.g === g)); } catch (e) { favs = []; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(favs)); } catch (e) {} };
+const chTitle = Object.fromEntries(CHAPTERS.map(c => [c.k, c.t]));
+
+document.getElementById('nav').innerHTML = CHAPTERS.map(c => `<a href="#${c.k}">${c.t}<small>${c.n}</small></a>`).join('');
+document.getElementById('main').innerHTML = CHAPTERS.map(c => `
+  <section class="ch" id="${c.k}">
+    <div class="ch-head"><h2>${c.t}</h2><p>${c.s}</p></div>
+    <div class="grid">${ITEMS.filter(i => i.c === c.k).map(i => `
+      <div class="card">
+        <button class="ph" type="button" data-open="${i.g}" aria-label="${i.g}を大きく見る"><img src="img/${i.g}_s.jpg" alt="${c.t} ${i.g}" loading="lazy" width="560" height="${Math.round(560 * i.r)}"></button>
+        <div class="meta"><span class="no">${i.g}</span>
+          <button class="fav" type="button" data-fav="${i.g}" aria-pressed="false" aria-label="${i.g}を気になるに入れる"><span class="h">♡</span><span>気になる</span></button></div>
+      </div>`).join('')}</div>
+  </section>`).join('');
+
+function render() {
+  document.querySelectorAll('[data-fav]').forEach(b => {
+    const on = favs.includes(b.dataset.fav);
+    b.setAttribute('aria-pressed', on); b.querySelector('.h').textContent = on ? '♥' : '♡';
+  });
+  const tray = document.getElementById('tray');
+  tray.hidden = favs.length === 0;
+  document.getElementById('tray-n').textContent = favs.length;
+  document.getElementById('tray-nos').textContent = favs.join('・');
+  if (cur >= 0) {
+    const on = favs.includes(ITEMS[cur].g), b = document.getElementById('lb-fav');
+    b.setAttribute('aria-pressed', on); b.querySelector('.h').textContent = on ? '♥' : '♡';
+  }
+}
+function toggle(g) { favs = favs.includes(g) ? favs.filter(x => x !== g) : [...favs, g]; save(); render(); }
+
+let toastT;
+function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 2200); }
+
+const lb = document.getElementById('lb');
+let cur = -1;
+function show(i) {
+  cur = (i + ITEMS.length) % ITEMS.length;
+  const it = ITEMS[cur];
+  document.getElementById('lb-img').src = `img/${it.g}_l.jpg`;
+  document.getElementById('lb-img').alt = `制作例 ${it.g}`;
+  document.getElementById('lb-no').textContent = it.g;
+  document.getElementById('lb-ch').textContent = chTitle[it.c];
+  render();
+}
+document.addEventListener('click', e => {
+  const o = e.target.closest('[data-open]'), f = e.target.closest('[data-fav]');
+  if (o) { show(ITEMS.findIndex(i => i.g === o.dataset.open)); lb.showModal(); }
+  if (f) toggle(f.dataset.fav);
+});
+document.getElementById('lb-prev').onclick = () => show(cur - 1);
+document.getElementById('lb-next').onclick = () => show(cur + 1);
+document.getElementById('lb-close').onclick = () => lb.close();
+document.getElementById('lb-fav').onclick = () => toggle(ITEMS[cur].g);
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+lb.addEventListener('close', () => { cur = -1; });
+lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+let sx = null;
+lb.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
+lb.addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); sx = null; });
+
+document.getElementById('copy').onclick = async () => {
+  const text = `作品カタログを見ました。気になる番号は ${favs.join('、')} です。`;
+  try { await navigator.clipboard.writeText(text); toast('コピーしました。LINEに貼りつけてください'); }
+  catch (e) {
+    const s = document.getElementById('tray-nos'); const r = document.createRange(); r.selectNodeContents(s);
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); toast('番号を選びました。長押しでコピーしてください');
+  }
+};
+document.getElementById('clear-favs').onclick = () => { favs = []; save(); render(); };
+render();
+</script>
+
+</body>
+</html>
