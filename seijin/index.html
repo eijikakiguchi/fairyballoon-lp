@@ -727,6 +727,33 @@ header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12
 .hero-area { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 16px; font-family: var(--serif); font-weight: 600; font-size: 14.5px; letter-spacing: .06em; white-space: nowrap; color: var(--gold-deep); text-align: center; }
 .hero-area::before, .hero-area::after { content: ""; flex: 0 0 18px; height: 1px; background: var(--gold); }
 .omakase-after { max-width: 720px; margin-top: 14px; font-size: 17px; line-height: 1.9; color: var(--ink); }
+
+/* ---- お振袖に合わせて(2026-11-01・店頭ループ動画の振袖の場面を静止画で) ---- */
+.furi-sec{padding-top:0}
+.furi-flow{display:grid;grid-template-columns:1fr 64px 1fr 64px 1fr;align-items:start;margin:26px 0 8px}
+.furi-step{text-align:center}
+.furi-step .ph{position:relative;padding:8px;border:1px solid var(--hairline);background:var(--paper-2)}
+.furi-step .ph img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
+.furi-step .ph .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);color:var(--ink);font-size:13.5px;letter-spacing:.04em;padding:5px 10px;border:1px solid var(--gold-soft)}
+.furi-step .no{display:block;font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.2em;color:var(--gold-deep);margin:16px 0 4px;font-variant-numeric:lining-nums}
+.furi-step h3{font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.1em;line-height:1.7}
+.furi-step p{font-size:15.5px;color:var(--ink-2);margin-top:6px;line-height:1.9}
+.furi-chips{aspect-ratio:2/3;margin:0;padding:0;background:#fff;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.furi-chips li{list-style:none;display:flex;align-items:center;gap:14px;padding:0 10%;text-align:left;font-size:16px;color:var(--ink-2)}
+.furi-chips li i{flex:none;width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--gold-soft)}
+.furi-arrow{align-self:center;margin-top:-90px;text-align:center;color:var(--gold);font-size:26px;line-height:1}
+.furi-fin{text-align:center;margin:30px 0 0}
+.furi-fin .m{font-family:var(--serif);font-weight:600;font-size:clamp(20px,2vw,24px);letter-spacing:.12em;line-height:1.8}
+.furi-fin .m b{color:var(--gold-deep);font-weight:600}
+.furi-fin .s{font-size:16.5px;color:var(--ink-2);margin:6px 0 22px}
+.furi-fin .note{margin-top:14px}
+@media (max-width:820px){
+  .furi-flow{grid-template-columns:1fr;gap:6px;max-width:420px;margin-left:auto;margin-right:auto}
+  .furi-arrow{margin:0;transform:rotate(90deg);font-size:24px;padding:4px 0}
+  .furi-chips{aspect-ratio:auto;padding:22px 0;gap:12px}
+  .furi-chips li{padding:0 22%}
+  .furi-chips li i{width:38px;height:38px}
+}
 </style>
 </head>
 <body>
@@ -783,7 +810,7 @@ header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12
 <nav class="quicknav" aria-label="ページ内ジャンプ">
   <div class="wrap quicknav-grid">
     <a class="quicknav-btn js-jump" href="#gallery"><span class="nw">作品を見て</span><span class="nw">番号を選ぶ</span></a>
-    <a class="quicknav-btn js-jump" href="#menu">お品書き 5,800円〜</a>
+    <a class="quicknav-btn js-jump" href="#menu">値段 5,800円〜</a>
     <a class="quicknav-btn js-jump" href="#order">注文の流れ</a>
     <a class="quicknav-btn js-jump" href="#mother">お母さまへ</a>
   </div>
@@ -850,6 +877,49 @@ header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12
       <figure><img src="img/work_black_silver_v2.jpg" alt="黒とシルバーのブーケにHIROのアルファベットバルーンを加えた制作例" loading="lazy" width="1200" height="1600"><figcaption><i>かっこよく</i>黒×シルバー(男性にも)</figcaption></figure>
     </div>
     <p class="note fade">※男性は、袴やスーツに合わせて黒・シルバー・ネイビーなども。2色の組み合わせもご相談ください。</p>
+  </div>
+</section>
+
+<!-- ===== お振袖に合わせて(2026-11-01・店頭ループ動画の振袖の場面を静止画で。実物の写真が届いたら「04 実物」を足す) ===== -->
+<section class="furi-sec" id="furisode">
+  <div class="wrap">
+    <p class="eyebrow fade">Made for Your Furisode</p>
+    <h2 class="sec-title fade">お振袖に、<br>合わせてつくる。</h2>
+    <p class="lead fade">お写真をいただいたら、お振袖の色と柄を読みとって、つくる前に完成イメージをお見せします。実際にあったご相談から、その流れをご紹介します。</p>
+    <div class="furi-flow fade">
+      <div class="furi-step">
+        <div class="ph"><img src="img/furi_kimono.jpg" alt="グレーの地に黒のフリル、水色とピンクの帯を合わせたお客さまのお振袖" loading="lazy" width="480" height="720"><span class="tag">お客さまのお振袖</span></div>
+        <span class="no">01</span>
+        <h3>お振袖の写真を、<br>いただきます</h3>
+        <p>LINEで1枚お送りください。帯や小物も写っていると安心です。</p>
+      </div>
+      <div class="furi-arrow" aria-hidden="true">→</div>
+      <div class="furi-step">
+        <div class="ph chips-ph"><ul class="furi-chips" aria-label="お振袖から読みとった5色">
+          <li><i style="background:#8f8b8a"></i>地のグレー</li>
+          <li><i style="background:#212930"></i>黒のフリル</li>
+          <li><i style="background:#56b6c1"></i>帯の水色</li>
+          <li><i style="background:#fa7aa8"></i>帯のピンク</li>
+          <li><i style="background:#78c63c"></i>帯締めの黄緑</li>
+        </ul></div>
+        <span class="no">02</span>
+        <h3>色と柄を、<br>読みとります</h3>
+        <p>帯・帯締め・小物の色まで見て、どれを主役にするかを設計します。</p>
+      </div>
+      <div class="furi-arrow" aria-hidden="true">→</div>
+      <div class="furi-step">
+        <div class="ph"><img src="img/furi_ai_image.jpg" alt="お振袖の色に合わせて設計したバルーンブーケの完成イメージ(AIで作成)" loading="lazy" width="800" height="1200"><span class="tag">完成イメージ(AIで作成)</span></div>
+        <span class="no">03</span>
+        <h3>完成イメージを、<br>先にお見せします</h3>
+        <p>つくる前にLINEで仕上がりを確認。色や文字はここで調整できます。</p>
+      </div>
+    </div>
+    <div class="furi-fin fade">
+      <p class="m">その振袖のためだけの、<span style="white-space:nowrap"><b>ひとつ</b>を。</span></p>
+      <p class="s">イメージに近い形で、おつくりします。</p>
+      <a class="btn btn-primary" href="https://lin.ee/5c00TjN" target="_blank" rel="noopener" data-ga-place="furisode"><span class="line-dot"></span>振袖の写真を送って相談する</a>
+      <p class="note">※完成イメージはAIで作成したものです。花材や包装の素材により、実物とは細部が異なります。</p>
+    </div>
   </div>
 </section>
 
@@ -1050,8 +1120,8 @@ header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12
     <p class="menu-note fade">※大きさは目安です。デザインや花材により前後します。</p>
 
     <div class="early fade">
-      <span class="tagline">早期ご予約</span>
-      <p><strong>10月31日までのご予約は、「20」の数字バルーン(+600円)が無料。</strong><br>前撮りシーズンは制作枠に限りがあります。12月お渡し分は、枠が埋まり次第しめ切ります。<!-- 枠の本数を出す場合はここに「◯本まで」(洋美さんと決める) --></p>
+      <span class="tagline">お早めのご予約を</span>
+      <p><strong>制作枠に限りがあります。ご予約が早いほど、ご希望の日にお作りしやすくなります。</strong><br>12月お渡し分は、枠が埋まり次第しめ切ります。<!-- 枠の本数を出す場合はここに「◯本まで」(洋美さんと決める) --></p>
     </div>
 
     <div class="pills fade">
@@ -1073,7 +1143,7 @@ header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12
         <div class="opt"><span class="label">浮かぶバルーン 1点(大きさ・中身により)。どの大きさのブーケにも</span><span class="lead-dots"></span><span class="price">1,200<small>円〜/点</small></span></div>
         <div class="opt"><span class="label">もう一度、浮かせる(2回目以降・新しいバルーンで)</span><span class="lead-dots"></span><span class="price" style="font-family:var(--gothic);font-size:15px;font-weight:500">1点1,200円〜(同料金)</span></div>
         <div class="opt"><span class="label">前撮りと当日の2回分を、まとめてご予約</span><span class="lead-dots"></span><span class="price">1,000<small>円引き</small></span></div>
-        <div class="opt"><span class="label">配送(近畿圏・大きさにより。そのほかの地域はご相談。ラージブーケは配送不可・お渡しのみ)</span><span class="lead-dots"></span><span class="price">1,000〜2,000<small>円</small></span><span class="badge">和歌山イオンでのお渡しは無料</span></div>
+        <div class="opt"><span class="label">配送(近畿圏・大きさにより。そのほかの地域はご相談。ラージブーケは配送不可・お渡しのみ)</span><span class="lead-dots"></span><span class="price">1,000〜2,000<small>円(目安)</small></span><span class="badge">和歌山イオンでのお渡しは無料</span></div>
         <div class="example"><span>例: メインブーケ+「20」の数字バルーン =</span><span class="nw"><b>6,400</b>円(税込)</span></div>
         <div class="example" style="margin-top:6px"><span>例: ラージブーケ+浮かぶバルーン5点 =</span><span class="nw"><b>26,000</b>円〜(税込)</span></div>
       </div>
@@ -1115,7 +1185,7 @@ header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12
     <div class="steps">
       <div class="step fade"><div class="n">1</div><h3>LINEで送る</h3><p>作品の番号・色系と雰囲気・お写真を、わかる分だけでOK。迷ったら「おまかせで」のひとことでも。</p></div>
       <div class="step fade"><div class="n">2</div><h3>つくり手が設計・制作</h3><p>雰囲気を汲んでデザイン。世界にひとつのブーケをおつくりします。完成写真はLINEで確認していただけます。</p></div>
-      <div class="step fade"><div class="n">3</div><h3>受け取る</h3><p>和歌山イオンでのお渡しは無料。配送(近畿圏1,000〜2,000円・そのほかの地域はご相談)も承ります。ご相談のうえ決めた日に、お渡しします。</p></div>
+      <div class="step fade"><div class="n">3</div><h3>受け取る</h3><p>和歌山イオンでのお渡しは無料。配送(近畿圏1,000〜2,000円が目安・そのほかの地域はご相談)も承ります。ご相談のうえ決めた日に、お渡しします。</p></div>
     </div>
   </div>
 </section>
@@ -1129,10 +1199,9 @@ header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12
       <p class="lead">前撮りは、撮影日の<strong>2週間前まで</strong>のご相談が安心です。お急ぎの方も、まずはご相談ください。成人式当日渡しは、数に限りがあります。</p>
     </div>
     <details class="fold fade">
-      <summary>時期ごとの目安(9月〜3月)</summary>
+      <summary>時期ごとの目安(11月〜3月)</summary>
       <div class="timeline">
-        <div class="tl now"><h4>9〜10月<span>いま</span></h4><p>前撮りシーズン本番。撮影日の2週間前までにご相談ください(お急ぎはご相談を)。10/31までは早期ご予約の特典も。</p></div>
-        <div class="tl"><h4>11〜12月</h4><p>オーダー受付中。年内のご相談がおすすめです。12月お渡し分は、枠が埋まり次第しめ切ります。</p></div>
+        <div class="tl now"><h4>11〜12月<span>いま</span></h4><p>オーダー受付中。前撮りは撮影日の2週間前までにご相談ください(お急ぎはご相談を)。年内のご相談がおすすめです。12月お渡し分は、枠が埋まり次第しめ切ります。</p></div>
         <div class="tl"><h4>12月下旬〜</h4><p>式典直前。おまかせオーダーは締め切りますが、できる限り対応します。手元にある材料の範囲でご希望にお応えできることもありますが、添えない場合もあります。できれば早めにご相談ください。</p></div>
         <div class="tl"><h4>1月</h4><p>成人式当日渡し(数に限りがあります)。後撮り向けのご相談も。</p></div>
         <p class="note" style="margin-top:22px;padding-top:16px;border-top:1px solid var(--hairline)">前撮りがお済みの方も、当日用・後撮り用にどうぞ。式典のあと、2〜3月の後撮りにもお使いいただけます。</p>
@@ -1171,7 +1240,7 @@ header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12
       <div>
         <details class="fold">
           <summary>お渡し・お届け</summary>
-          <dd>お渡しは和歌山イオンにて無料(日時はLINEでご相談ください)。配送は近畿圏1,000〜2,000円(大きさによります)。そのほかの地域はご相談ください。ラージブーケは大きな商品のため配送ができず、お渡しのみです。お届けをご希望の場合は、ご相談ください。※北海道・沖縄・離島は航空便での配送になるため、バルーンをお送りできません。</dd>
+          <dd>お渡しは和歌山イオンにて無料(日時はLINEでご相談ください)。配送は近畿圏1,000〜2,000円が目安です(大きさによります)。そのほかの地域はご相談ください。ラージブーケは大きな商品のため配送ができず、お渡しのみです。お届けをご希望の場合は、ご相談ください。※北海道・沖縄・離島は航空便での配送になるため、バルーンをお送りできません。</dd>
         </details>
       </div>
       <div>
@@ -1233,7 +1302,7 @@ header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12
     <h2 class="sec-title">まずは、作品の番号か、<br>ひとことを。</h2>
     <p>「M-12に近い感じで、黒系」「白系で、上品に」「おまかせで」──その一言からはじまります。<br>ご相談・お見積りは無料です。</p>
     <a class="btn btn-primary" href="https://lin.ee/5c00TjN" target="_blank" rel="noopener" data-ga-place="cta"><span class="line-dot"></span>LINEで相談する</a>
-    <p class="btn-note">お返事は1〜2日以内を目安にお送りします</p>
+    <p class="btn-note">内容を見て、お返事します。</p>
   </div>
 </section>
 
