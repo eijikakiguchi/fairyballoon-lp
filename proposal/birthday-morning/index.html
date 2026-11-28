@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J5L5YQ92M2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J5L5YQ92M2');
+</script>
+<!-- お名前が分かったら: 表紙の .to(「お客さまへ」)だけ差し替え -->
+<title>お誕生日の朝の風船 色えらびのご案内|フェアリーバルーン</title>
+<meta property="og:title" content="お誕生日の朝の風船 色えらびのご案内">
+<meta property="og:description" content="フェアリーバルーンより、お誕生日の朝に浮かべるヘリウム風船の色と数をお選びいただくページです。">
+<meta property="og:image" content="https://fairyballoon.com/proposal/birthday-morning/img/rose.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fairyballoon.com/proposal/birthday-morning/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* 1枚の便箋のように: 白い紙×シャンパンゴールドの細い線×明朝の見出し。
+   風船の色(クリーム・ローズ・ラベンダー)を差し色に。スマホ前提・文字は大きめ */
+:root{
+  --bg:#f7f3ee; --paper:#ffffff; --ink:#3a342e; --muted:#6b6058; --line:#e5dcd0;
+  --gold:#7d5f30; --gold-soft:#f3ebdd; --rose-soft:#f8eeec; --lav-soft:#f1ecf4;
+  --line-green:#06a046;
+  --serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.85;font-weight:400;
+  -webkit-text-size-adjust:100%;padding:0 max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left))}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+.paper{max-width:720px;margin:24px auto 40px;background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:0 0 32px}
+section{padding:40px 22px 8px}
+@media(min-width:640px){section{padding:48px 48px 8px}}
+.eyebrow{font-family:var(--serif);color:var(--gold);letter-spacing:.18em;font-size:14px;margin:0 0 6px}
+h2{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.5;margin:0 0 18px;letter-spacing:.04em;word-break:keep-all;overflow-wrap:anywhere}
+h3{font-family:var(--serif);font-weight:600;font-size:19px;margin:0 0 6px}
+p{margin:0 0 14px}
+.note{font-size:14.5px;color:var(--muted);line-height:1.75}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent);opacity:.45;margin:0 22px}
+
+/* 表紙 */
+.cover{text-align:center;padding:52px 22px 36px}
+.cover .to{font-family:var(--serif);font-size:16px;color:var(--muted);margin:0 0 20px;letter-spacing:.08em}
+.cover h1{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.55;margin:0 0 10px;letter-spacing:.04em}
+.cover .sub{font-family:var(--serif);color:var(--gold);letter-spacing:.2em;font-size:15px;margin:0 0 24px}
+.cover .row{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-width:440px;margin:0 auto 22px}
+.cover .row img{border-radius:3px;width:100%;height:auto;border:1px solid var(--line)}
+.cover .lead{text-align:left;max-width:520px;margin:0 auto}
+
+/* 5色 */
+.colors{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;margin:0 0 14px}
+@media(min-width:560px){.colors{grid-template-columns:repeat(3,1fr)}}
+.colors figure{margin:0}
+.colors img{width:100%;height:auto;border-radius:3px;background:var(--gold-soft)}
+.colors figcaption{padding:8px 2px 0}
+.colors .n{display:block;font-family:var(--serif);font-weight:600;font-size:18px;line-height:1.4}
+.colors .d{display:block;font-size:15px;color:var(--muted);line-height:1.6;margin-top:2px}
+.badge{display:inline-block;font-size:14px;font-weight:700;color:#fff;background:var(--gold);border-radius:2px;padding:0 7px;margin-left:4px;vertical-align:2px;letter-spacing:.04em}
+
+/* パールの見え方 */
+.pearl{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch;margin:0 0 14px}
+.pearl figure{margin:0;display:flex;flex-direction:column}
+.pearl .frame{aspect-ratio:3/4;border-radius:3px;overflow:hidden;position:relative}
+.pearl .frame img{width:100%;height:100%;object-fit:cover}
+.pearl figcaption{padding:8px 2px 0;font-size:15px;line-height:1.6}
+.pearl figcaption b{display:block;font-family:var(--serif);font-size:16px}
+.arrow{font-family:var(--serif);color:var(--gold)}
+/* 見え方のイメージ図: うしろの色がうっすら透ける白い風船 */
+.sky{background:linear-gradient(180deg,#cfe0ec 0%,#e9dfe9 55%,#f3e6dc 100%)}
+.sky .stripe{position:absolute;left:0;right:0;top:38%;height:22%;background:rgba(201,143,156,.45)}
+.balloon{position:absolute;left:50%;top:12%;width:62%;aspect-ratio:5/6.2;transform:translateX(-50%);
+  border-radius:50% 50% 48% 48% / 55% 55% 45% 45%;
+  background:radial-gradient(ellipse 28% 20% at 34% 26%,rgba(255,255,255,.95),rgba(255,255,255,0) 70%),
+             radial-gradient(ellipse at 50% 45%,rgba(255,255,255,.62),rgba(255,255,255,.80) 70%,rgba(255,255,255,.9));
+  box-shadow:inset -6px -10px 18px rgba(255,255,255,.55),0 2px 6px rgba(120,110,100,.12)}
+.balloon::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:9px;transform:translateX(-50%);
+  background:rgba(255,255,255,.9);border-radius:2px 2px 50% 50%}
+.string{position:absolute;left:50%;top:calc(12% + 62% * 6.2 / 5 * 0.75 + 4px);width:1px;bottom:0;background:rgba(90,80,70,.35)}
+.tagimg{position:absolute;left:8px;bottom:8px;font-size:14.5px;font-weight:700;background:rgba(255,255,255,.9);border-radius:2px;padding:1px 8px;color:var(--ink)}
+
+/* お値段 */
+.price-box{border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:0 0 16px}
+.price-box .head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:14px 18px;background:var(--gold-soft)}
+.price-box .head h3{margin:0}
+.price-box .big{font-family:var(--serif);font-weight:600;font-size:26px;white-space:nowrap}
+.price-box .big small{font-size:16px;font-weight:400}
+.price-box .body{padding:14px 18px 4px}
+.breakdown{width:100%;border-collapse:collapse;margin:0 0 12px}
+.breakdown td{padding:9px 2px;border-bottom:1px solid var(--line)}
+.breakdown td:last-child{text-align:right;white-space:nowrap;font-weight:500}
+.breakdown tr.total td{border-bottom:0;font-weight:700}
+.why{background:var(--lav-soft);border-radius:4px;padding:14px 18px;margin:0 0 14px}
+.why p:last-child{margin-bottom:0}
+.honest{background:var(--rose-soft);border-radius:4px;padding:14px 18px;margin:0 0 14px}
+.honest p:last-child{margin-bottom:0}
+
+/* 数えらび */
+.qty-list{list-style:none;padding:0;margin:0 0 18px;border-top:1px solid var(--line)}
+.qty-list li{display:grid;grid-template-columns:36px 1fr auto;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.qty-list img{width:36px;height:auto;border-radius:3px}
+.qty-list .nm{font-weight:500;line-height:1.45;word-break:keep-all;min-width:0}
+.qty-list .nm small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.stepper{display:flex;align-items:center;gap:4px}
+.stepper button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;cursor:pointer;color:var(--gold)}
+.stepper button:active{background:var(--gold-soft)}
+.stepper button:disabled{opacity:.35;cursor:default}
+.stepper input{width:2.7em;height:44px;text-align:center;border:1px solid var(--line);border-radius:4px;font-size:18px;font-weight:700;-moz-appearance:textfield}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.total-box{background:var(--gold-soft);border-radius:4px;padding:16px 18px;margin:0 0 18px;text-align:center}
+.total-box .lbl{font-size:15px;color:var(--muted);margin:0}
+.total-box .sum{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.4;margin:2px 0 0}
+.total-box .sum small{font-size:17px;font-weight:400}
+.total-box .cnt{font-size:16px;margin:0}
+
+/* 下に貼りつく合計バー */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(255,255,255,.97);border-top:1px solid var(--line);
+  padding:10px max(16px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));
+  display:flex;align-items:center;justify-content:space-between;gap:10px;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+.bar.show{transform:none;visibility:visible}
+.bar .t{font-size:15px;line-height:1.35}
+.bar .t b{font-family:var(--serif);font-size:21px}
+.bar a{flex:0 0 auto;text-decoration:none;background:var(--gold);color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;font-size:15.5px}
+body.has-bar{padding-bottom:76px}
+
+/* フォーム */
+.form fieldset{border:0;margin:0 0 22px;padding:0}
+.form legend{font-weight:700;margin:0 0 8px;padding:0}
+.form textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:4px;padding:10px 12px;font-size:17px}
+.preview{white-space:pre-wrap;background:var(--bg);border:1px dashed var(--line);border-radius:4px;padding:12px 14px;font-size:15px;line-height:1.7;margin:0 0 14px}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;border:0;border-radius:999px;padding:15px 18px;font-weight:700;font-size:17px;cursor:pointer}
+.btn.line{background:var(--line-green);color:#fff;margin-bottom:10px}
+.btn.sub{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.copied{font-size:14.5px;color:var(--line-green);text-align:center;min-height:1.6em;margin:6px 0 0}
+
+.closing{text-align:center}
+.closing .sign{font-family:var(--serif);margin-top:18px;line-height:1.9}
+footer{text-align:center;font-size:14px;color:var(--muted);margin:0 0 40px}
+</style>
+</head>
+<body>
+<main class="paper">
+
+  <!-- 表紙 -->
+  <header class="cover">
+    <p class="to">お客さまへ</p>
+    <h1>お誕生日の朝に、<br>ふわりと浮かぶ風船を</h1>
+    <p class="sub">風船の色えらびのご案内<br>ヘリウム入り 12インチ風船<br><span style="letter-spacing:.06em">(ふくらませて直径およそ30cm)</span></p>
+    <div class="row" aria-hidden="true">
+      <img src="img/cream.jpg" alt="" width="450" height="600">
+      <img src="img/rose.jpg" alt="" width="450" height="600">
+      <img src="img/lavender.jpg" alt="" width="450" height="600">
+      <img src="img/pearl.jpg" alt="" width="450" height="600">
+      <img src="img/dots.jpg" alt="" width="450" height="600">
+    </div>
+    <div class="lead">
+      <p>このたびはご相談いただき、ありがとうございます。</p>
+      <p>お子さまのお誕生日の朝、目がさめたら、お部屋に風船がふわりと浮かんでいる。そんなサプライズのお手伝いができたらうれしいです。</p>
+      <p>風船は前の晩にお渡しします。お子さまが眠ったあとに、お部屋に飾っていただけます。お選びいただける色は、5色です。</p>
+      <p>色ごとに数を選んでいただくと、合計の金額がその場で出ます。ページのいちばん下から、そのままLINEでお送りいただけます。</p>
+    </div>
+  </header>
+
+  <div class="rule"></div>
+
+  <!-- 5色 -->
+  <section id="colors">
+    <p class="eyebrow">COLOR</p>
+    <h2>お選びいただける5色</h2>
+    <div class="honest" style="margin-bottom:20px">
+      <p><b>色の写真について、ひとこと</b></p>
+      <p>下の写真は、風船メーカーのカタログを撮って切り抜いたものです。今回はふくらませた実物の写真をご用意できず、実際にふくらませると、写真とは<b>色が少し違って見えることがあります</b>(とくにパールは、下でご説明します)。お使いのスマホの画面によっても、色の見え方は変わります。</p>
+      <p>色のニュアンスまでは伝えきれていないかもしれませんので、<b>「だいたいこんな雰囲気の色」</b>と受けとめていただいたうえで、お選びいただけたらうれしいです。迷ったときは、LINEでお気軽にご相談ください。</p>
+    </div>
+    <div class="colors">
+      <figure>
+        <img src="img/cream.jpg" alt="クリーム色の風船。白に近い、やわらかいクリーム色" loading="lazy" width="450" height="600">
+        <figcaption><span class="n">クリーム</span><span class="d">白に近い、やわらかなクリーム色</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/rose.jpg" alt="ローズの風船。くすみのある、淡いピンク" loading="lazy" width="450" height="600">
+        <figcaption><span class="n">ローズ</span><span class="d">くすみのある、淡いピンク</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/lavender.jpg" alt="ラベンダーの風船。落ち着いた、くすみのある紫" loading="lazy" width="450" height="600">
+        <figcaption><span class="n">ラベンダー</span><span class="d">落ち着いた、くすみのある紫</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/pearl.jpg" alt="パールの風船のカタログ写真。写真ではグレーっぽく見える" loading="lazy" width="450" height="600">
+        <figcaption><span class="n">パール<span class="badge">下で説明</span></span><span class="d">写真ではグレーに見えますが、実物はぱっと見で白っぽく見えます</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/dots.jpg" alt="透明な風船に白い水玉もようが入ったポルカドット。黒い背景の上で撮った写真" loading="lazy" width="450" height="600">
+        <figcaption><span class="n">ポルカドット</span><span class="d">透明な風船に、白い水玉もよう</span></figcaption>
+      </figure>
+    </div>
+    <p class="note">クリーム・ローズ・ラベンダーは、パステルダスクという、少しくすんだやさしい色のシリーズです。<br>ポルカドットは透明なので、うしろの景色が透けて見えます(写真は黒い背景の上で撮ったものです)。</p>
+  </section>
+
+  <!-- パールの見え方 -->
+  <section id="pearl">
+    <p class="eyebrow">ABOUT PEARL</p>
+    <h2>パールは、写真より<br>白っぽく見えます</h2>
+    <div class="pearl">
+      <figure>
+        <div class="frame"><img src="img/pearl.jpg" alt="パールの風船のカタログ写真。グレーっぽく見える" loading="lazy" width="450" height="600"></div>
+        <figcaption><b>カタログの写真</b>印刷や光の加減で、グレーっぽく写っています</figcaption>
+      </figure>
+      <figure>
+        <div class="frame sky" role="img" aria-label="見え方のイメージ図。うしろの色がうっすら透ける、白い風船">
+          <span class="stripe"></span><span class="balloon"></span><span class="string"></span>
+          <span class="tagimg">イメージ図</span>
+        </div>
+        <figcaption><b><span class="arrow">→</span> 実物の見え方</b>半透明で、ぱっと見は白っぽく見えます</figcaption>
+      </figure>
+    </div>
+    <p>パールは、カタログの写真ではグレーに写っていますが、実際にふくらませると<b>半透明</b>で、ぱっと見は<b>白っぽく</b>見えます。</p>
+    <p>真っ白ではなく、パールらしいつやのある白です。</p>
+    <p class="note">※右の図は、見え方をお伝えするために描いたイメージで、実物の写真ではありません。半透明なので、うしろの色や光によって、ほんのり色が透けて見えることがあります。</p>
+  </section>
+
+  <!-- お値段 -->
+  <section id="price">
+    <p class="eyebrow">PRICE</p>
+    <h2>1個 850円(税込)</h2>
+    <div class="price-box">
+      <div class="head"><h3>12インチ・ヘリウム入り</h3><span class="big">850<small>円/個</small></span></div>
+      <div class="body">
+        <table class="breakdown">
+          <tr><td>ヘリウム入りの風船</td><td>800円</td></tr>
+          <tr><td>ヘリウムが抜けにくくなるコーティング</td><td>+50円</td></tr>
+          <tr class="total"><td>1個あたり(税込)</td><td>850円</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="why">
+      <p><b>コーティングについて</b></p>
+      <p>風船の内側に、ヘリウムが抜けにくくなるコーティングをしています。</p>
+      <p>今回のように<b>前の晩にお渡しして、お誕生日の朝にお使いいただく</b>場合は、このコーティングが欠かせません。コーティングなしでは、前の晩のお渡しをお受けできないため、すべての風船にコーティングをしてお作りします。</p>
+      <p>ただ、コーティングは抜けにくくするためのもので、翌朝の浮き具合をお約束するものではありません(下をご覧ください)。</p>
+    </div>
+    <div class="honest">
+      <p><b>あらかじめ、ご了承ください</b></p>
+      <p>風船は天然のゴムでできていて、ひとつひとつに<b>少しずつ個体差</b>があります。コーティングをしても、お部屋の温度や置き場所によって、浮き方が変わることがあります。</p>
+      <p>翌朝の浮き具合を、すべての風船でお約束するものではありません。できるかぎり良い状態でお渡しできるよう、ていねいにお作りします。</p>
+    </div>
+  </section>
+
+  <div class="rule" style="margin-top:24px"></div>
+
+  <!-- 数えらび+LINE -->
+  <section id="order" class="form">
+    <p class="eyebrow">YOUR CHOICE</p>
+    <h2>色ごとに数を選んで、<br>LINEで送る</h2>
+    <p>「＋」「−」を押すか、数字を入れてください。合計の金額が下に出ます。</p>
+
+    <ul class="qty-list" id="qtyList">
+      <li data-name="クリーム"><img src="img/cream.jpg" alt="" width="450" height="600"><span class="nm">クリーム</span>
+        <div class="stepper"><button type="button" class="minus" aria-label="クリームを1つ減らす">−</button><input type="number" inputmode="numeric" min="0" max="300" value="0" aria-label="クリームの数"><button type="button" class="plus" aria-label="クリームを1つ増やす">＋</button></div></li>
+      <li data-name="ローズ"><img src="img/rose.jpg" alt="" width="450" height="600"><span class="nm">ローズ</span>
+        <div class="stepper"><button type="button" class="minus" aria-label="ローズを1つ減らす">−</button><input type="number" inputmode="numeric" min="0" max="300" value="0" aria-label="ローズの数"><button type="button" class="plus" aria-label="ローズを1つ増やす">＋</button></div></li>
+      <li data-name="ラベンダー"><img src="img/lavender.jpg" alt="" width="450" height="600"><span class="nm">ラベンダー</span>
+        <div class="stepper"><button type="button" class="minus" aria-label="ラベンダーを1つ減らす">−</button><input type="number" inputmode="numeric" min="0" max="300" value="0" aria-label="ラベンダーの数"><button type="button" class="plus" aria-label="ラベンダーを1つ増やす">＋</button></div></li>
+      <li data-name="パール"><img src="img/pearl.jpg" alt="" width="450" height="600"><span class="nm">パール<small>白っぽく見える</small></span>
+        <div class="stepper"><button type="button" class="minus" aria-label="パールを1つ減らす">−</button><input type="number" inputmode="numeric" min="0" max="300" value="0" aria-label="パールの数"><button type="button" class="plus" aria-label="パールを1つ増やす">＋</button></div></li>
+      <li data-name="ポルカドット"><img src="img/dots.jpg" alt="" width="450" height="600"><span class="nm">ポルカドット<small>透明に白い水玉</small></span>
+        <div class="stepper"><button type="button" class="minus" aria-label="ポルカドットを1つ減らす">−</button><input type="number" inputmode="numeric" min="0" max="300" value="0" aria-label="ポルカドットの数"><button type="button" class="plus" aria-label="ポルカドットを1つ増やす">＋</button></div></li>
+    </ul>
+
+    <div class="total-box" aria-live="polite">
+      <p class="lbl">合計(税込・風船の代金)</p>
+      <p class="sum"><span id="sumYen">0</span><small>円</small></p>
+      <p class="cnt">風船 <b id="sumCnt">0</b> 個 × 850円</p>
+    </div>
+    <p class="note">合計は風船の代金です。お支払い方法や受け渡しのこと、お届けにかかる費用がある場合は、LINEでご案内します。<br>300個を超える場合は、LINEでご相談ください。</p>
+
+    <fieldset>
+      <legend>お受け取りの日時・そのほかのご要望(なくても大丈夫です)</legend>
+      <textarea id="memo" placeholder="例: お誕生日は◯月◯日/前の晩の◯時ごろに受け取りたい/色の組み合わせを相談したい など"></textarea>
+    </fieldset>
+
+    <p class="note" style="margin-bottom:6px">お送りする内容</p>
+    <div class="preview" id="preview" aria-live="polite"></div>
+    <a class="btn line" id="sendLine" href="#" target="_blank" rel="noopener">この内容をLINEで送る</a>
+    <button class="btn sub" id="copyBtn" type="button">文章をコピーする</button>
+    <p class="copied" id="copied"></p>
+    <p class="note">スマホからボタンを押すとLINEが開き、この文章が入った状態になります。<b>LINEが開いたら、送信ボタンを押してください。</b>うまく開かないときは「文章をコピーする」を押して、<a href="https://lin.ee/6JsyB5c">フェアリーバルーンの公式LINE</a>に貼りつけてください。<br>送っていただいたあと、こちらからお返事をして、内容が決まります。</p>
+  </section>
+
+  <div class="rule" style="margin-top:24px"></div>
+
+  <section class="closing">
+    <p>お子さまのお誕生日の朝が、うれしい驚きで始まりますように。<br>色の組み合わせに迷ったら、お気軽にLINEでご相談ください。</p>
+    <p class="sign">フェアリーバルーン<br>作り手 ひろみ</p>
+  </section>
+</main>
+<footer>フェアリーバルーン|和歌山の、小さなバルーンアトリエ<br><a href="https://fairyballoon.com/">fairyballoon.com</a></footer>
+
+<div class="bar" id="bar">
+  <span class="t">合計 <b id="barYen">0</b>円<br><span id="barCnt">0</span>個(税込)</span>
+  <a href="#order" id="barGo">送る内容を見る</a>
+</div>
+
+<script>
+(function(){
+  var LINE_ID = '@204clvpd';
+  var SOURCE = '【お誕生日の風船 色えらびページより】';
+  var UNIT = 850, MAX = 300;
+  var rows = document.querySelectorAll('#qtyList li');
+  var memo = document.getElementById('memo');
+  var preview = document.getElementById('preview');
+  var send = document.getElementById('sendLine');
+  var copyBtn = document.getElementById('copyBtn');
+  var copied = document.getElementById('copied');
+  var bar = document.getElementById('bar');
+  var yen = function(n){ return n.toLocaleString('ja-JP'); };
+
+  function val(input){
+    var raw = String(input.value).replace(/[０-９]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0xFEE0);});
+    var n = Math.floor(Number(raw));
+    if (!isFinite(n) || n < 0) n = 0;
+    if (n > MAX) n = MAX;
+    return n;
+  }
+  function counts(){
+    var list = [], total = 0;
+    rows.forEach(function(r){
+      var n = val(r.querySelector('input'));
+      total += n;
+      list.push({name:r.dataset.name, n:n});
+    });
+    return {list:list, total:total};
+  }
+  function buildText(){
+    var c = counts(), lines = [SOURCE];
+    c.list.forEach(function(x){ if (x.n > 0) lines.push('・' + x.name + ': ' + x.n + '個'); });
+    if (c.total > 0) {
+      lines.push('合計: ' + c.total + '個 × 850円 = ' + yen(c.total * UNIT) + '円(税込・風船代)');
+    } else {
+      lines.push('・数: まだ決めていません(相談したい)');
+    }
+    var m = memo.value.trim();
+    if (m) lines.push('', '・お受け取り/ご要望: ' + m);
+    lines.push('', 'よろしくお願いします。');
+    return lines.join('\n');
+  }
+  function update(){
+    var c = counts();
+    rows.forEach(function(r){
+      var i = r.querySelector('input'), n = val(i);
+      r.querySelector('.minus').disabled = n <= 0;
+      r.querySelector('.plus').disabled = n >= MAX;
+    });
+    document.getElementById('sumYen').textContent = yen(c.total * UNIT);
+    document.getElementById('sumCnt').textContent = c.total;
+    document.getElementById('barYen').textContent = yen(c.total * UNIT);
+    document.getElementById('barCnt').textContent = c.total;
+    var t = buildText();
+    preview.textContent = t;
+    send.href = 'https://line.me/R/oaMessage/' + LINE_ID + '/?' + encodeURIComponent(t);
+    showBar();
+  }
+  // 合計バー: 1個以上選んだら出す。送る内容の欄が見えている間はしまう
+  var orderVisible = false;
+  function showBar(){
+    var on = counts().total > 0 && !orderVisible;
+    bar.classList.toggle('show', on);
+    document.body.classList.toggle('has-bar', counts().total > 0);
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(es){
+      orderVisible = es[0].isIntersecting; showBar();
+    }, {threshold:0}).observe(document.getElementById('qtyList').parentNode);
+  }
+  document.getElementById('barGo').addEventListener('click', function(e){
+    e.preventDefault(); document.querySelector('.total-box').scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  rows.forEach(function(r){
+    var i = r.querySelector('input');
+    r.querySelector('.minus').addEventListener('click', function(){ i.value = Math.max(0, val(i) - 1); update(); });
+    r.querySelector('.plus').addEventListener('click', function(){ i.value = Math.min(MAX, val(i) + 1); update(); });
+    i.addEventListener('input', update);
+    i.addEventListener('blur', function(){ i.value = val(i); update(); });
+    i.addEventListener('focus', function(){ if (val(i) === 0) i.select(); });
+  });
+  memo.addEventListener('input', update);
+  copyBtn.addEventListener('click', function(){
+    var t = buildText();
+    var done = function(){ copied.textContent = 'コピーしました。LINEに貼りつけてください。'; };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(t).then(done, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly','');
+      ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta);
+      ta.select(); try { document.execCommand('copy'); done(); } catch(e) { copied.textContent = 'コピーできませんでした。お手数ですが、上の文章を長押ししてコピーしてください。'; }
+      document.body.removeChild(ta);
+    }
+  });
+  update();
+})();
+</script>
+</body>
+</html>
