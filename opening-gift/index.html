@@ -1,108 +1,1233 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="index, follow">
-    
-    <!-- SEO Meta Tags -->
-    <title>開店祝いに喜ばれるオーダーメイドバルーンギフト｜フェアリーバルーン</title>
-    <meta name="description" content="お店のロゴや世界観を取り入れたオーダーメイドの開店祝いギフト。想いをカタチにするフェアリーバルーン。">
-    
-    <!-- Open Graph Protocol (OGP) -->
-    <meta property="og:title" content="開店祝いに喜ばれるオーダーメイドバルーンギフト｜フェアリーバルーン">
-    <meta property="og:description" content="お店のロゴや世界観を取り入れたオーダーメイドの開店祝いギフト。想いをカタチにするフェアリーバルーン。">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="images/1.webp">
-    <meta property="og:site_name" content="フェアリーバルーン">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
-    <!-- Local Stylesheet -->
-    <link rel="stylesheet" href="./style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J5L5YQ92M2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J5L5YQ92M2');
+</script>
+<title>開店祝い・周年祝いのバルーン|和歌山のフェアリーバルーン</title>
+<meta name="description" content="お店の雰囲気を壊さない、開店祝い・周年祝いのバルーンギフト。ロゴ入れ、周年の数字、店内に合わせた色で。和歌山のアトリエがひとつずつ手でつくります。5,500円〜。">
+<meta property="og:title" content="開店祝い・周年祝いのバルーン|和歌山のフェアリーバルーン">
+<meta property="og:description" content="お店の雰囲気を壊さない、開店祝い・周年祝いのバルーンギフト。お店のロゴ、文字入れ込みで5,500円〜。">
+<meta property="og:image" content="https://fairyballoon.com/opening-gift/img/o-216.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://fairyballoon.com/opening-gift/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   フェアリーバルーン 開店祝いページ (seijin LP v2 をもとに 2026-11-21 組み直し)
+   世界観: 白 × シャンパンゴールド。紙と墨と金箔。
+   ========================================================= */
+:root{
+  --paper:#FBF9F4;
+  --paper-2:#F5F0E6;
+  --ink:#1F1B17;
+  --ink-2:#3A342E;
+  --sub:#5F584F;
+  --gold:#B69A5E;
+  --gold-deep:#8C7444;
+  --gold-soft:#D9C79A;
+  --champagne:#EFE5CC;
+  --hairline:#E3DACA;
+  --sakura:#C9A39C;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --gothic:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",sans-serif;
+  --latin:"Cormorant Garamond","Shippori Mincho",serif;
+  --foil:linear-gradient(135deg,#8C7444 0%,#C9B27A 35%,#E8D9AE 50%,#B69A5E 70%,#8C7444 100%);
+  --max:1120px;
+  --text-max:640px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+.hero-grid>*,.promises>*,.works>*,.menu-grid>*,.steps>*,.cal-grid>*,.atelier-grid>*,.anshin-grid>*{min-width:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper);
+  background-image:
+    radial-gradient(1200px 600px at 10% -10%, rgba(214,196,150,.18), transparent 60%),
+    radial-gradient(900px 500px at 100% 20%, rgba(201,163,156,.10), transparent 60%);
+  color:var(--ink);
+  font-family:var(--gothic);
+  font-weight:400;
+  font-size:17px;
+  line-height:2.0;
+  letter-spacing:.04em;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:84px; /* スマホ固定ボタンぶん */
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+strong{font-weight:600}
+.nw{white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.text{max-width:var(--text-max)}
+section{padding:clamp(72px,10vw,128px) 0;position:relative}
+
+/* ---------- 文字の型 ---------- */
+.eyebrow{
+  font-family:var(--latin);font-style:italic;font-weight:500;
+  font-size:clamp(16px,1.4vw,18px);letter-spacing:.18em;
+  color:var(--gold-deep);margin-bottom:14px;
+}
+.eyebrow::before{
+  content:"";display:inline-block;width:28px;height:1px;background:var(--gold);
+  vertical-align:middle;margin-right:12px;
+}
+.sec-title{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(24px,3.4vw,36px);line-height:1.7;letter-spacing:.1em;
+  margin-bottom:clamp(28px,4vw,48px);
+}
+.lead{font-size:clamp(16.5px,1.3vw,18px);color:var(--ink-2)}
+.note{font-size:14.5px;color:var(--sub);letter-spacing:.06em;line-height:1.9}
+.foil{
+  background:var(--foil);-webkit-background-clip:text;background-clip:text;
+  color:transparent;
+}
+
+/* 飾り罫: ◇ */
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:0 auto}
+.orn::before,.orn::after{content:"";height:1px;width:clamp(48px,10vw,120px);background:linear-gradient(90deg,transparent,var(--gold))}
+.orn::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.orn i{display:block;width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg)}
+
+/* 金の額縁(写真用) */
+.frame{position:relative;padding:12px}
+.frame::before{
+  content:"";position:absolute;inset:0;border:1px solid var(--gold-soft);pointer-events:none;
+}
+.frame::after{
+  content:"";position:absolute;inset:6px;border:1px solid var(--gold);opacity:.55;pointer-events:none;
+}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame .cap{
+  position:absolute;left:24px;bottom:22px;
+  font-family:var(--latin);font-style:italic;font-size:14px;letter-spacing:.14em;
+  color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.45);
+}
+
+/* フェード演出(JS無しでも必ず表示) */
+.js .fade{opacity:0;transform:translateY(16px);transition:opacity 1s ease,transform 1s ease}
+.js .fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js .fade{opacity:1;transform:none;transition:none}
+}
+
+/* ボタン */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  font-family:var(--gothic);font-weight:500;font-size:15.5px;letter-spacing:.18em;
+  text-decoration:none;padding:18px 46px;border-radius:2px;
+  transition:all .3s ease;position:relative;
+}
+.btn-primary{background:var(--ink);color:#fff;border:1px solid var(--ink)}
+.btn-primary:hover{background:#000;box-shadow:0 10px 30px rgba(31,27,23,.18)}
+.btn-primary .line-dot{
+  width:8px;height:8px;border-radius:50%;background:#06C755;box-shadow:0 0 0 3px rgba(6,199,85,.18)
+}
+.btn-ghost{border:1px solid var(--gold);color:var(--gold-deep);background:transparent}
+.btn-ghost:hover{background:var(--champagne)}
+.btn-note{font-size:13.5px;letter-spacing:.1em;color:var(--sub);margin-top:12px}
+
+/* ---------- ヘッダー ---------- */
+header{padding:clamp(22px,3vw,34px) 0 0}
+header .bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header .logo{width:clamp(220px,24vw,300px);mix-blend-mode:multiply}
+header .tag{font-family:var(--latin);font-style:italic;font-size:15px;letter-spacing:.16em;color:var(--gold-deep)}
+header .tag span{display:block;font-family:var(--gothic);font-style:normal;font-size:12.5px;letter-spacing:.28em;color:var(--sub)}
+@media (max-width:640px){ header .tag{display:none} header .bar{justify-content:center} }
+
+/* ---------- ヒーロー ---------- */
+.hero{padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(56px,8vw,110px)}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);
+  gap:clamp(32px,6vw,88px);align-items:center;
+}
+.hero-copy{max-width:620px}
+.hero-kicker{
+  font-family:var(--latin);font-style:italic;font-size:clamp(17px,1.6vw,20px);
+  letter-spacing:.14em;color:var(--gold-deep);margin-bottom:18px;
+}
+.hero-kicker b{font-family:var(--serif);font-style:normal;font-weight:500;letter-spacing:.24em;font-size:.75em;color:var(--ink);margin-left:14px;vertical-align:middle}
+.hero-title{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(28px,3.3vw,40px);line-height:1.65;letter-spacing:.08em;
+  margin-bottom:22px;
+}
+.hero-title em{font-style:normal;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{font-size:clamp(16.5px,1.35vw,18.5px);color:var(--ink-2);line-height:2.1;margin-bottom:34px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero-photo{position:relative}
+.hero-photo .frame{aspect-ratio:3/4;background:#fff}
+.hero-photo .frame img{aspect-ratio:3/4}
+.hero-badge{
+  position:absolute;top:-18px;right:-10px;width:112px;height:112px;border-radius:50%;
+  background:var(--paper);border:1px solid var(--gold);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-family:var(--serif);letter-spacing:.14em;color:var(--gold-deep);
+  box-shadow:0 12px 30px rgba(31,27,23,.10);
+}
+.hero-badge::before{content:"";position:absolute;inset:5px;border-radius:50%;border:1px solid var(--gold-soft)}
+.hero-badge small{font-size:11px;letter-spacing:.2em}
+.hero-badge span{font-size:16px;font-weight:600;line-height:1.4;text-align:center}
+.hero-marks{display:flex;gap:26px;margin-top:38px;padding-top:26px;border-top:1px solid var(--hairline)}
+.hero-marks div{font-size:13.5px;letter-spacing:.08em;color:var(--sub);line-height:1.8}
+.hero-marks div b{display:block;font-family:var(--serif);font-weight:600;font-size:16px;letter-spacing:.14em;color:var(--ink)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-photo{order:-1;max-width:440px;margin:0 auto;width:100%}
+  .hero-badge{right:-4px;top:-14px;width:96px;height:96px}
+  .hero-badge span{font-size:13px}
+  .hero-marks{gap:18px}
+}
+
+/* ---------- 共感(引用) ---------- */
+.quote{background:var(--paper-2);padding:clamp(64px,9vw,110px) 0}
+.quote .orn{margin-bottom:34px}
+.quote blockquote{
+  max-width:720px;margin:0 auto;text-align:center;
+  font-family:var(--serif);font-weight:500;font-size:clamp(17.5px,2vw,22px);
+  line-height:2.2;letter-spacing:.08em;color:var(--ink);
+}
+.quote blockquote strong{font-weight:500;color:var(--ink)}
+.quote blockquote p+p{margin-top:1.6em}
+@media (max-width:640px){.quote blockquote{text-align:left;font-size:17px;line-height:2.1}.quote blockquote br{display:none}}
+.quote .orn.bottom{margin-top:34px}
+
+/* ---------- 3つの約束 ---------- */
+.promises{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px);margin-top:12px}
+.promise{border-top:1px solid var(--gold-soft);padding-top:26px;position:relative}
+.promise::before{content:"";position:absolute;top:-1px;left:0;width:42px;height:1px;background:var(--gold-deep)}
+.promise .no{font-family:var(--latin);font-size:44px;line-height:1;letter-spacing:.04em;margin-bottom:14px;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.promise h3{font-family:var(--serif);font-weight:600;font-size:clamp(19px,1.6vw,22px);letter-spacing:.1em;line-height:1.7;margin-bottom:12px}
+.promise p{font-size:16px;color:var(--ink-2)}
+@media (max-width:820px){.promises{grid-template-columns:1fr;gap:30px}}
+
+/* ---------- 作品と色 ---------- */
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:10px 0 34px}
+.works figure{position:relative;overflow:hidden;background:#fff}
+.works figure img{aspect-ratio:3/4;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.works figure:hover img{transform:scale(1.03)}
+.works figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;
+  background:linear-gradient(180deg,transparent,rgba(31,27,23,.55));
+  color:#fff;font-size:13px;letter-spacing:.12em;
+}
+.works figcaption i{font-family:var(--latin);font-style:italic;font-size:13px;letter-spacing:.12em;display:block;opacity:.9}
+@media (max-width:820px){.works{grid-template-columns:repeat(2,1fr);gap:10px}}
+.colors{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;margin:26px 0 12px}
+.color-card{
+  text-align:center;font-size:14.5px;letter-spacing:.1em;padding:18px 6px 14px;
+  background:#fff;border:1px solid var(--hairline);border-radius:2px;
+}
+.color-card .dot{
+  width:34px;height:34px;border-radius:50%;margin:0 auto 12px;
+  box-shadow:0 0 0 3px #fff,0 0 0 4px var(--gold-soft);
+}
+@media (max-width:820px){.colors{grid-template-columns:repeat(4,1fr)}.color-card{font-size:12.5px;letter-spacing:0;padding:14px 2px 10px;white-space:nowrap}}
+.mood{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.mood span{font-family:var(--serif);font-size:15px;letter-spacing:.14em;padding:8px 18px;border:1px solid var(--gold);border-radius:999px;color:var(--gold-deep)}
+
+/* ---------- お品書き(メニュー) ---------- */
+.menu-sec{background:var(--paper-2)}
+.menu-sec::before,.menu-sec::after{
+  content:"";position:absolute;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold-soft),transparent);
+}
+.menu-sec::before{top:0}.menu-sec::after{bottom:0}
+.menu-head{text-align:center;max-width:720px;margin:0 auto}
+.menu-head .eyebrow::before{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,28px);margin-top:clamp(14px,2vw,22px)}
+.menu-grid.two{grid-template-columns:repeat(2,1fr);max-width:820px;margin-left:auto;margin-right:auto}
+.row-label{display:flex;align-items:center;gap:14px;margin-top:clamp(34px,4vw,52px);font-family:var(--serif);font-size:14px;letter-spacing:.24em;color:var(--gold-deep)}
+.row-label::after{content:"";flex:1;height:1px;background:var(--gold-soft)}
+.row-label small{font-family:var(--latin);font-style:italic;font-size:13px;letter-spacing:.14em;color:var(--sub)}
+.menu-card.grand .menu-name small{color:var(--ink-2)}
+.grand-tag{position:absolute;top:-12px;left:22px;background:var(--paper-2);border:1px solid var(--gold);color:var(--gold-deep);font-family:var(--serif);font-size:12.5px;letter-spacing:.2em;padding:3px 12px}
+.menu-card{
+  background:#fff;border:1px solid var(--hairline);padding:clamp(26px,3vw,38px);
+  position:relative;display:flex;flex-direction:column;gap:16px;
+}
+.menu-card.featured{border:1px solid var(--gold);box-shadow:0 20px 50px rgba(140,116,68,.12)}
+.menu-card.featured::before{
+  content:"";position:absolute;inset:6px;border:1px solid var(--gold-soft);pointer-events:none;
+}
+.seal{
+  position:absolute;top:-22px;right:22px;width:78px;height:78px;border-radius:50%;
+  background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-size:12px;letter-spacing:.12em;line-height:1.5;text-align:center;
+  box-shadow:0 10px 24px rgba(31,27,23,.2);
+}
+.seal::before{content:"";position:absolute;inset:4px;border-radius:50%;border:1px solid var(--gold)}
+.menu-card .thumb{aspect-ratio:4/5;overflow:hidden;background:var(--paper-2)}
+.menu-card .thumb img{width:100%;height:100%;object-fit:cover}
+.menu-name{font-family:var(--serif);font-weight:500;font-size:clamp(19px,1.7vw,22px);letter-spacing:.14em}
+.menu-name small{display:block;font-family:var(--latin);font-style:italic;font-weight:500;font-size:14px;letter-spacing:.14em;color:var(--gold-deep);margin-top:2px}
+.menu-price{display:flex;align-items:baseline;gap:8px;border-bottom:1px solid var(--hairline);padding-bottom:14px}
+.menu-price .yen{font-family:var(--latin);font-size:clamp(40px,4vw,50px);line-height:1;letter-spacing:.02em;font-weight:500}
+.menu-price .unit{font-family:var(--serif);font-size:15px;letter-spacing:.1em;color:var(--ink-2)}
+.menu-price .tax{font-size:12.5px;color:var(--sub);letter-spacing:.1em;margin-left:auto}
+.menu-inc{list-style:none;font-size:15.5px;color:var(--ink-2)}
+.menu-inc li{display:block;position:relative;padding-left:16px;line-height:1.9}
+.menu-inc li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border:1px solid var(--gold);transform:rotate(45deg)}
+.menu-desc{font-size:15px;color:var(--ink-2)}
+.menu-note{font-size:14.5px;color:var(--sub);letter-spacing:.06em;line-height:1.9;margin-top:14px;text-align:center}
+.options{background:#fff;border:1px solid var(--hairline);padding:clamp(24px,3vw,34px);margin-top:clamp(18px,2.4vw,28px)}
+.options h3{font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.14em;margin-bottom:14px}
+.opt{display:flex;align-items:baseline;gap:10px;font-size:15.5px;padding:10px 0;border-bottom:1px dotted var(--hairline)}
+.opt:last-of-type{border-bottom:0}
+.opt .lead-dots{flex:1;border-bottom:1px dotted var(--gold-soft);transform:translateY(-6px);min-width:24px}
+.opt .price{font-family:var(--latin);font-size:20px;font-weight:500;letter-spacing:.02em;white-space:nowrap}
+.opt .price small{font-family:var(--gothic);font-size:12.5px;color:var(--sub);margin-left:2px}
+.opt .badge{font-size:12px;letter-spacing:.14em;padding:2px 8px;border:1px solid var(--gold);color:var(--gold-deep);border-radius:2px;white-space:nowrap}
+.opt .label{flex:1 1 auto;min-width:0}
+@media (max-width:640px){.opt{flex-wrap:wrap;gap:6px 10px}.opt .label{flex:1 1 60%}.opt .lead-dots{display:none}.opt .price{margin-left:auto}.opt .badge{flex-basis:100%;text-align:center;white-space:normal}}
+.example{margin-top:16px;font-size:15.5px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.example b{font-family:var(--latin);font-size:22px;font-weight:500;letter-spacing:.02em;color:var(--ink)}
+/* 値段の数字を今の形に(古い形の数字は0がoに見えて読みにくい・10/18えいじさん) */
+.menu-price .yen,.opt .price,.example b,.gal-no,.gal-count,.lb-cap b,.omakase li::before{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.compare{
+  margin-top:clamp(18px,2.4vw,28px);padding:22px clamp(20px,3vw,30px);
+  border-left:2px solid var(--gold);background:linear-gradient(90deg,rgba(214,196,150,.16),transparent);
+  font-size:15.5px;color:var(--ink-2);
+}
+.compare b{font-weight:500;color:var(--ink)}
+.float-sec{margin-top:clamp(18px,2.4vw,28px);background:#fff;border:1px solid var(--hairline);padding:clamp(24px,3vw,34px)}
+.float-sec h3{font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.14em;margin-bottom:12px}
+.float-sec p{font-size:15.5px;color:var(--ink-2)}
+.float-photos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.float-photos figure{margin:0}
+.float-photos img{aspect-ratio:4/3;width:100%;object-fit:cover}
+.float-photos figcaption{font-size:13.5px;letter-spacing:.06em;color:var(--sub);margin-top:6px}
+.float-photos figcaption small{margin-left:6px}
+@media (max-width:640px){.float-photos{grid-template-columns:1fr}}
+.early{
+  margin-top:14px;display:flex;gap:16px;align-items:flex-start;
+  padding:20px clamp(20px,3vw,30px);background:#fff;border:1px solid var(--gold-soft);
+}
+.early .tagline{
+  font-family:var(--serif);font-weight:600;font-size:14px;letter-spacing:.2em;color:#fff;
+  background:var(--gold-deep);padding:4px 10px;white-space:nowrap;line-height:1.8;
+}
+.early p{font-size:15.5px;color:var(--ink-2)}
+@media (max-width:820px){.menu-grid,.menu-grid.two{grid-template-columns:1fr}.early{flex-direction:column;gap:10px}}
+
+/* ---------- 流れ ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:10px}
+.step{position:relative;padding:30px 0 0}
+.step .n{font-family:var(--latin);font-size:56px;line-height:1;position:absolute;top:0;left:0;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:.9}
+.step h3{font-family:var(--serif);font-weight:600;font-size:19px;letter-spacing:.12em;margin:26px 0 10px;padding-top:12px;border-top:1px solid var(--gold-soft)}
+.step p{font-size:16px;color:var(--ink-2)}
+@media (max-width:820px){.steps{grid-template-columns:1fr;gap:26px}.step{padding-top:0}.step .n{position:static;font-size:40px;display:block}.step h3{margin-top:6px}}
+
+/* ---------- カレンダー(時間軸) ---------- */
+.timeline{position:relative;margin-top:8px;padding-left:28px;border-left:1px solid var(--gold-soft)}
+.tl{position:relative;padding:0 0 26px 0}
+.tl:last-child{padding-bottom:0}
+.tl::before{
+  content:"";position:absolute;left:-33px;top:12px;width:9px;height:9px;border-radius:50%;
+  background:var(--paper);border:1px solid var(--gold);box-shadow:0 0 0 4px var(--paper);
+}
+.tl.now::before{background:var(--gold)}
+.tl h4{font-family:var(--serif);font-weight:600;font-size:17.5px;letter-spacing:.14em;color:var(--gold-deep);margin-bottom:2px}
+.tl h4 span{font-family:var(--gothic);font-weight:500;font-size:12px;letter-spacing:.2em;color:#fff;background:var(--gold-deep);padding:2px 8px;margin-left:10px;vertical-align:middle;border-radius:2px}
+.tl p{font-size:16px;color:var(--ink-2)}
+.cal-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
+@media (max-width:820px){.cal-grid{grid-template-columns:1fr}}
+
+/* ---------- アトリエ ---------- */
+.atelier{background:var(--paper-2)}
+.atelier-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.atelier .frame{aspect-ratio:4/5;background:#fff}
+.atelier .frame img{aspect-ratio:4/5}
+.atelier .sub-photo{
+  position:absolute;right:-18px;bottom:-26px;width:44%;aspect-ratio:4/3;
+  border:6px solid var(--paper-2);box-shadow:0 14px 34px rgba(31,27,23,.14);object-fit:cover;
+}
+.atelier-copy p{font-size:16.5px;color:var(--ink-2);margin-bottom:16px}
+.sign{
+  font-family:var(--latin);font-style:italic;font-size:26px;letter-spacing:.06em;color:var(--gold-deep);margin-top:22px;
+}
+.sign small{display:block;font-family:var(--gothic);font-style:normal;font-size:12.5px;letter-spacing:.24em;color:var(--sub);margin-top:2px}
+@media (max-width:820px){
+  .atelier-grid{grid-template-columns:1fr;gap:56px}
+  .atelier .photo-wrap{max-width:420px;margin:0 auto;width:100%}
+  .atelier .sub-photo{right:0;bottom:-22px;width:40%}
+}
+.photo-wrap{position:relative}
+
+/* ---------- 安心 ---------- */
+.anshin-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(20px,3vw,36px) clamp(30px,5vw,64px);margin-top:8px}
+.anshin-grid dt{font-family:var(--serif);font-weight:600;font-size:17.5px;letter-spacing:.14em;padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid var(--hairline);position:relative}
+.anshin-grid dt::after{content:"";position:absolute;left:0;bottom:-1px;width:30px;height:1px;background:var(--gold)}
+.anshin-grid dd{font-size:15.5px;color:var(--ink-2)}
+.anshin-grid dd a{color:var(--gold-deep)}
+@media (max-width:820px){.anshin-grid{grid-template-columns:1fr}}
+
+/* ---------- 最終CTA ---------- */
+.cta{
+  text-align:center;
+  background:
+    radial-gradient(800px 400px at 50% 0%, rgba(214,196,150,.35), transparent 70%),
+    var(--paper-2);
+  border-top:1px solid var(--gold-soft);
+}
+.cta .logo{width:280px;margin:0 auto 26px;mix-blend-mode:multiply}
+.cta .sec-title{margin-bottom:14px}
+.cta p{font-size:16px;color:var(--ink-2);margin-bottom:30px}
+
+/* ---------- フッター ---------- */
+footer{padding:44px 0 60px;text-align:center;font-size:13.5px;letter-spacing:.16em;color:var(--sub)}
+footer .orn{margin-bottom:22px}
+footer nav a{margin:0 10px;text-decoration:none}
+footer nav a:hover{color:var(--gold-deep)}
+
+/* ---------- スマホ固定ボタン ---------- */
+.sticky{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(251,249,244,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-top:1px solid var(--hairline);
+  display:none;
+}
+.sticky .btn{width:100%;padding:16px}
+@media (max-width:820px){.sticky{display:block}}
+@media (min-width:821px){body{padding-bottom:0}}
+
+/* ---------- 写真仕上げ 2026-09-12: 実物の全形・色・文字を保持 ---------- */
+.hero-photo .frame,.atelier .frame{display:flex;background:var(--paper);box-shadow:0 16px 38px rgba(31,27,23,.07)}
+.hero-photo .frame img,.atelier .frame img{min-height:0;aspect-ratio:auto}
+.hero-photo .frame img{object-fit:contain}
+.frame .cap{padding:3px 8px;background:rgba(31,27,23,.62);text-shadow:none}
+.hero-badge{right:-4px}
+.works{gap:18px;align-items:start;margin-bottom:38px}
+.works figure{padding:8px;border:1px solid var(--hairline);background:var(--paper-2)}
+.works figure img{height:auto;object-fit:contain;transition:none}
+.works figure:hover img{transform:none}
+.works figcaption{position:static;padding:12px 6px 6px;background:none;color:var(--ink-2);font-size:13.5px;letter-spacing:.06em;line-height:1.8}
+.works figcaption i{font-size:15px;color:var(--gold-deep);opacity:1;margin-bottom:2px}
+.menu-card .thumb{margin:0 -12px 6px;padding:8px;border:1px solid var(--hairline);background:var(--paper-2)}
+.menu-card .thumb img{object-fit:cover;object-position:center}
+.menu-card .thumb img[src$="hero_bouquet.jpg"]{object-position:center 20%}
+.float-photos{gap:22px;align-items:start}
+.float-photos figure{min-width:0}
+.float-photos img{aspect-ratio:auto;height:auto;object-fit:contain;padding:8px;background:var(--paper-2);border:1px solid var(--hairline)}
+.float-photos figcaption{margin-top:10px;color:var(--ink-2)}
+.float-photos figcaption small{display:block;margin-left:0;font-size:13.5px}
+.float-photos:not(:has(>figure:not([hidden]))){display:none}
+.float-photos .cap-note{font-size:14.5px}
+.float-photos:has(>figure[hidden]){grid-template-columns:1fr;justify-items:center}
+.float-photos figure{max-width:460px;margin:0 auto}
+.float-photos img[src$="letters_v2.jpg"]{aspect-ratio:4/3;object-fit:cover;object-position:center 62%}
+.atelier .sub-photo{right:-8px;bottom:-22px;object-position:50% 50%}
+/* 決定済みの本文17px・注記13.5px以上を個別指定にも適用 */
+.lead,.hero-sub,.promise p,.menu-inc,.menu-desc,.opt,.example,.compare,
+.float-sec p,.early p,.step p,.tl p,.atelier-copy p,.anshin-grid dd,.cta p{font-size:17px;font-weight:400;color:var(--ink-2)}
+.note,.btn-note,.hero-marks div,.menu-price .tax,.opt .price small{color:var(--ink-2)}
+.menu-price .tax,.opt .price small,.opt .badge,.grand-tag,.seal,
+header .tag span,.hero-badge small,.sign small,.tl h4 span{font-size:13.5px}
+@media (max-width:820px){
+  .works{gap:16px 12px}
+  .hero-photo{max-width:400px}
+  .atelier .sub-photo{right:0}
+}
+@media (max-width:640px){
+  .works figure{padding:6px}
+  .works figcaption{padding:10px 2px 4px;letter-spacing:0}
+  .menu-card .thumb{margin:0 0 6px}
+  .float-photos{gap:22px}
+  .sec-title .nw{white-space:normal}
+  .hero-marks{gap:12px;justify-content:space-between}
+  .hero-marks div{letter-spacing:0}
+  .hero-marks div b{letter-spacing:.04em}
+}
+
+/* ---------- 制作例ギャラリー 2026-09-13 ---------- */
+.gallery-sec{padding-top:0}
+.gallery-sec .note a{color:var(--gold-deep)}
+.omakase{max-width:720px;margin-top:clamp(22px,3vw,32px);padding:clamp(22px,3vw,30px) clamp(22px,3vw,34px);background:#fff;border:1px solid var(--gold-soft);position:relative}
+.omakase::before{content:"";position:absolute;inset:5px;border:1px solid var(--hairline);pointer-events:none}
+.omakase h3{font-family:var(--serif);font-weight:600;font-size:clamp(18px,1.6vw,21px);letter-spacing:.12em;margin-bottom:14px}
+.omakase ol{list-style:none;counter-reset:om;display:grid;gap:10px}
+.omakase li{counter-increment:om;display:flex;align-items:baseline;gap:12px;font-size:16px;color:var(--ink-2);line-height:1.8}
+.omakase li::before{content:counter(om,decimal-leading-zero);font-family:var(--latin);font-size:20px;color:var(--gold-deep);flex:none;width:30px}
+.omakase li b{font-weight:600;color:var(--ink);white-space:nowrap}
+.omakase li span{font-size:14.5px;color:var(--sub)}
+.omakase p{margin-top:14px;padding-top:12px;border-top:1px solid var(--hairline);font-size:15.5px;color:var(--ink-2)}
+@media (max-width:640px){.omakase li{flex-wrap:wrap;gap:4px 10px}.omakase li span{flex-basis:100%;padding-left:40px}.omakase li b{white-space:normal}}
+.gal-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:clamp(22px,3vw,34px) 0 22px;border-bottom:1px solid var(--hairline)}
+.gal-tab{
+  appearance:none;-webkit-appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;
+  padding:12px 22px 14px;font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.12em;
+  color:var(--sub);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;line-height:1.5;
+  transition:color .25s ease,border-color .25s ease;
+}
+.gal-tab small{font-family:var(--latin);font-style:italic;font-weight:500;font-size:13.5px;letter-spacing:.14em;color:var(--gold-deep)}
+.gal-tab:hover{color:var(--ink)}
+.gal-tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--gold-deep)}
+.gal-tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.gal-panel[hidden]{display:none}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 16px;align-items:start}
+.gal-item{margin:0;position:relative;min-width:0}
+.gal-item[hidden]{display:none}
+.gal-open{
+  appearance:none;-webkit-appearance:none;display:block;width:100%;padding:6px;
+  border:1px solid var(--hairline);background:var(--paper-2);cursor:zoom-in;
+  transition:border-color .3s ease,box-shadow .3s ease;
+}
+.gal-open:hover{border-color:var(--gold);box-shadow:0 12px 30px rgba(140,116,68,.14)}
+.gal-open:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-color:var(--gold)}
+.gal-open img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;display:block;background:#fff}
+.gal-no{
+  position:absolute;top:12px;left:12px;pointer-events:none;
+  font-family:var(--latin);font-size:13.5px;letter-spacing:.1em;color:var(--gold-deep);
+  background:rgba(251,249,244,.92);border:1px solid var(--gold-soft);padding:2px 8px;line-height:1.6;
+}
+.gal-foot{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;justify-content:center;margin-top:26px}
+.gal-more{padding:14px 34px;font-size:14.5px}
+.gal-more[hidden]{display:none}
+.gal-count{font-family:var(--latin);font-size:15px;letter-spacing:.1em;color:var(--sub)}
+@media (max-width:820px){.gal-grid{grid-template-columns:repeat(3,1fr);gap:12px 10px}}
+@media (max-width:640px){
+  .gal-grid{grid-template-columns:repeat(2,1fr);gap:12px 10px}
+  .gal-tabs{gap:0}
+  .gal-tab{flex:1 1 0;padding:10px 6px 12px;font-size:15px;letter-spacing:.04em}
+  .gal-tab small{font-size:12.5px;letter-spacing:.08em}
+  .gal-no{top:9px;left:9px;font-size:12.5px;padding:1px 6px}
+  .gal-open{padding:5px}
+}
+
+/* 拡大表示(dialog) */
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;height:100dvh;margin:0;color:#fff}
+.lb::backdrop{background:rgba(31,27,23,.84);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.lb-inner{
+  position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:64px 72px 20px;
+}
+.lb-fig{margin:0;flex:1 1 auto;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%}
+.lb-img-wrap{flex:1 1 auto;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+.lb-fig img{
+  max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;
+  background:var(--paper);padding:8px;box-shadow:0 30px 80px rgba(0,0,0,.5);
+}
+.lb-cap{margin-top:12px;text-align:center;font-size:15px;letter-spacing:.1em;line-height:1.7;flex:none}
+.lb-cap small{display:block;font-size:13.5px;opacity:.85;letter-spacing:.06em}
+.lb-cap small:empty{display:none}
+.lb-cap b{display:block;font-family:var(--latin);font-size:24px;font-weight:500;letter-spacing:.06em;color:var(--gold-soft)}
+.lb-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px;flex:none}
+.lb .btn{padding:12px 26px;font-size:14px;letter-spacing:.14em}
+.lb .btn-primary{background:#fff;color:var(--ink);border-color:#fff}
+.lb .btn-primary:hover{background:var(--champagne)}
+.lb-hint{font-size:13.5px;opacity:.8;margin-top:8px;letter-spacing:.06em;text-align:center;flex:none;line-height:1.8}
+.lb-close,.lb-nav{
+  position:absolute;width:48px;height:48px;border-radius:50%;cursor:pointer;
+  border:1px solid rgba(255,255,255,.45);background:rgba(31,27,23,.55);color:#fff;line-height:1;
+  display:flex;align-items:center;justify-content:center;transition:background .25s ease;
+}
+.lb-close:hover,.lb-nav:hover{background:rgba(31,27,23,.9)}
+.lb-close{top:14px;right:14px;font-size:28px}
+.lb-nav{top:50%;transform:translateY(-50%);font-size:30px;padding-bottom:4px}
+.lb-prev{left:12px}.lb-next{right:12px}
+.lb button:focus-visible,.lb a:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px}
+@media (max-width:640px){
+  .lb-inner{padding:56px 12px 14px}
+  .lb-nav{width:42px;height:42px;font-size:26px;opacity:.9}
+  .lb-prev{left:6px}.lb-next{right:6px}
+  .lb-cap{font-size:14px}
+  .lb-cap b{font-size:20px}
+  .lb-hint{font-size:13.5px;margin-top:6px}
+  .lb .btn{padding:11px 20px;font-size:13.5px}
+}
+
+/* ---------- つくり手ノート 2026-09-13 ---------- */
+.notes-sec{background:var(--paper-2)}
+.notes-lead{font-size:17px;color:var(--ink-2);max-width:760px}
+.notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,36px);margin-top:clamp(28px,3.4vw,40px)}
+.note-card{background:#fff;border:1px solid var(--hairline);padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column}
+.note-photos{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.note-photos .frame{flex:1 1 0;min-width:110px;aspect-ratio:4/5;background:#fff}
+.note-photos .frame img{aspect-ratio:4/5}
+/* 3枚並び: 代表の1枚を上段に大きく、残り2枚を下段に並べる(DOM順=小・大・小のまま配置だけ変える) */
+.note-photos--trio{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note-photos--trio .frame:nth-child(1){grid-row:2;grid-column:1}
+.note-photos--trio .frame:nth-child(2){grid-row:1;grid-column:1/-1}
+.note-photos--trio .frame:nth-child(3){grid-row:2;grid-column:2}
+.note-photos--single{justify-content:center}
+.note-photos--single .frame{flex:0 1 45%;min-width:140px}
+.note-card h3{font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.12em;color:var(--ink);margin:0 0 10px;padding-top:14px;border-top:1px solid var(--gold-soft)}
+.note-card p{font-size:17px;color:var(--ink-2);line-height:1.9}
+.note-card p.note-echo{margin-top:14px;padding-top:12px;border-top:1px solid var(--hairline);font-size:15px;color:var(--sub);font-style:italic;line-height:1.8}
+.note-img-note{display:block;margin-top:8px;font-size:14.5px;color:var(--sub);letter-spacing:.04em;line-height:1.7}
+.notes-close{margin-top:clamp(30px,3.4vw,44px);padding-top:22px;border-top:1px solid var(--hairline);text-align:center;font-family:var(--serif);font-size:17px;letter-spacing:.06em;color:var(--ink-2)}
+@media (max-width:820px){
+  .notes-grid{grid-template-columns:1fr;gap:26px}
+  .note-photos--single .frame{flex-basis:55%}
+}
+
+/* ---------- 近道(ジャンプボタン)・固定ナビ 2026-09-13 ---------- */
+section{scroll-margin-top:76px}
+.quicknav{padding:0 0 clamp(32px,5vw,52px)}
+.quicknav-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.quicknav-btn{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  font-family:var(--serif);font-weight:600;font-size:14.5px;letter-spacing:.06em;color:var(--gold-deep);
+  border:1px solid var(--gold-soft);background:#fff;padding:16px 10px;text-decoration:none;line-height:1.5;
+  transition:border-color .25s ease,background .25s ease,color .25s ease;
+}
+.quicknav-btn:hover{border-color:var(--gold);background:var(--champagne);color:var(--ink)}
+@media (max-width:640px){.quicknav-grid{grid-template-columns:repeat(2,1fr)}}
+
+.fixednav{
+  position:fixed;top:0;left:0;right:0;z-index:60;height:44px;display:flex;align-items:center;
+  background:rgba(251,249,244,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--hairline);
+  transform:translateY(-100%);transition:transform .3s ease;
+}
+.fixednav.show{transform:translateY(0)}
+.fixednav-grid{display:flex;gap:4px;width:100%;justify-content:center;padding:0 10px}
+.fixednav a{
+  font-family:var(--gothic);font-weight:500;font-size:13px;letter-spacing:.04em;color:var(--ink-2);
+  text-decoration:none;padding:6px 16px;border-radius:2px;white-space:nowrap;
+}
+.fixednav a:hover{color:var(--gold-deep)}
+@media (max-width:640px){.fixednav-grid{gap:0;justify-content:space-between;padding:0 6px}.fixednav a{padding:6px 6px;font-size:11.5px}}
+
+/* ---------- たたむ(details) 2026-09-13 ---------- */
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.pill{font-family:var(--serif);font-weight:600;font-size:13.5px;letter-spacing:.06em;padding:7px 16px;border:1px solid var(--gold-soft);border-radius:999px;color:var(--gold-deep);background:#fff}
+details.fold{margin-top:clamp(18px,2.4vw,28px)}
+details.fold summary{
+  cursor:pointer;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.08em;color:var(--ink);
+  padding:16px clamp(20px,3vw,26px);background:#fff;border:1px solid var(--hairline);
+}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::marker{content:""}
+details.fold summary::after{content:"+";font-family:var(--latin);font-weight:500;font-size:22px;color:var(--gold-deep);flex:none;line-height:1}
+details.fold[open] summary::after{content:"−"}
+.anshin-grid details.fold summary{font-size:17.5px}
+.anshin-grid details.fold dd{padding:18px clamp(20px,3vw,26px) 4px}
+</style>
+<style id="kintsugi-repair">
+/* ══ 金継ぎ追補スタイル（naoshi planner 自動生成・2026-09-13）══
+   元の規則と同じセレクタ・同じmediaで後から上書きする。:root の変数は触らない。
+   直した行: 56・手で見る行: 29 */
+/* [contrast] コントラスト比4.25→基準4.5以上（既存色 #5F584F・背景#FBF9F4） ⚠via-var --gold-deep（共有27箇所。変数は触らず規則側で上書き） / inherited（祖先 .hero-badge の規則を上書き＝配下全部に効く） */
+.hero-badge { color: #5F584F; }
+/* [contrast] コントラスト比4.47→基準4.5以上（既存色 #5F584F・背景#FFFFFF） ⚠via-var --gold-deep（共有27箇所。変数は触らず規則側で上書き） */
+.quicknav-btn { color: #5F584F; }
+/* [contrast] コントラスト比3.94→基準4.5以上（既存色 #5F584F・背景#F5F0E6） ⚠via-var --gold-deep（共有27箇所。変数は触らず規則側で上書き） */
+.works figcaption i { color: #5F584F; }
+/* [contrast] コントラスト比3.94→基準4.5以上（既存色 #5F584F・背景#F5F0E6） ⚠via-var --gold-deep（共有27箇所。変数は触らず規則側で上書き） */
+.eyebrow { color: #5F584F; }
+/* [contrast] コントラスト比3.94→基準4.5以上（既存色 #5F584F・背景#F5F0E6） ⚠via-var --gold-deep（共有27箇所。変数は触らず規則側で上書き） */
+.grand-tag { color: #5F584F; }
+/* [contrast] コントラスト比4.47→基準4.5以上（既存色 #5F584F・背景#FFFFFF） ⚠via-var --gold-deep（共有27箇所。変数は触らず規則側で上書き） */
+.menu-name small { color: #5F584F; }
+/* [contrast] コントラスト比4.47→基準4.5以上（既存色 #5F584F・背景#FFFFFF） ⚠via-var --gold-deep（共有27箇所。変数は触らず規則側で上書き） */
+.pill { color: #5F584F; }
+/* [contrast] コントラスト比4.47→基準4.5以上（既存色 #5F584F・背景#FFFFFF） ⚠via-var --gold-deep（共有27箇所。変数は触らず規則側で上書き） */
+.opt .badge { color: #5F584F; }
+/* [font] 役割「その他」の 56px を近いサイズ 50px へ寄せる（25%以内・一番使われている値へ） */
+.step .n { font-size: 50px; }
+/* [font] 26pxのままにする（21.8pxへ寄せると大文字扱い(床3.0)から小文字扱い(床4.5)に転落し、低コントラストを新たに生むため見送り＝地雷図鑑「文字サイズの段数過多」の実例） */
+/* [font] 役割「その他」の 22px を近いサイズ 21.8px へ寄せる（25%以内・一番使われている値へ） */
+.example b { font-size: 21.8px; }
+/* [font] 役割「その他」の 20px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.opt .price { font-size: 17px; }
+/* [font] 役割「その他」の 18px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+details.fold summary { font-size: 17px; }
+/* [font] 役割「その他」の 17.5px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.anshin-grid details.fold summary { font-size: 17px; }
+/* [font] 役割「その他」の 16px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.hero-marks div b { font-size: 17px; }
+/* [font] 役割「その他」の 16px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.hero-badge span { font-size: 17px; }
+/* [font] 役割「その他」の 15px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+header .tag { font-size: 13.5px; }
+/* [font] 役割「その他」の 15px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.mood span { font-size: 13.5px; }
+/* [font] 役割「その他」の 15px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.gal-count { font-size: 13.5px; }
+/* [font] 役割「その他」の 15px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.menu-price .unit { font-size: 13.5px; }
+/* [font] 役割「その他」の 14.5px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.color-card { font-size: 13.5px; }
+/* [font] 役割「その他」の 14px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.frame .cap { font-size: 13.5px; }
+/* [font] 役割「その他」の 14px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.early .tagline { font-size: 13.5px; }
+/* [font] 役割「本文」の 16px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） ⚠inherited（祖先 .omakase li の規則を上書き＝配下全部に効く） */
+.omakase li { font-size: 17px; }
+/* [font] 役割「本文」の 15.5px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.omakase p { font-size: 17px; }
+/* [font] 役割「本文」の 15px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.hero-kicker b { font-size: 17px; }
+/* [font] 役割「本文」の 15px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.note-card p.note-echo { font-size: 17px; }
+/* [font] 役割「本文」の 14.5px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.note { font-size: 17px; }
+/* [font] 役割「本文」の 14.5px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.omakase li span { font-size: 17px; }
+/* [font] 役割「本文」の 14.5px を近いサイズ 17px へ寄せる（25%以内・一番使われている値へ） */
+.menu-note { font-size: 17px; }
+/* [font] 役割「ボタン」の 17px を近いサイズ 14.5px へ寄せる（25%以内・一番使われている値へ） */
+.gal-tab { font-size: 14.5px; }
+/* [font] 役割「ボタン」の 15.5px を近いサイズ 14.5px へ寄せる（25%以内・一番使われている値へ） */
+.btn { font-size: 14.5px; }
+/* [font] 役割「補足」の 15px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.works figcaption i { font-size: 13.5px; }
+/* [font] 役割「補足」の 14.5px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.note-img-note { font-size: 13.5px; }
+/* [font] 役割「補足」の 14.5px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.float-photos .cap-note { font-size: 13.5px; }
+/* [font] 役割「補足」の 14px を近いサイズ 13.5px へ寄せる（25%以内・一番使われている値へ） */
+.menu-name small { font-size: 13.5px; }
+/* [font] 役割「h3」の 19px を近いサイズ 18px へ寄せる（25%以内・一番使われている値へ） */
+.step h3 { font-size: 18px; }
+/* [font] 役割「h3」の 17.5px を近いサイズ 18px へ寄せる（25%以内・一番使われている値へ） */
+.tl h4 { font-size: 18px; }
+
+/* ══ ここから型紙外し（手順3・2026-09-13）══ 文言・リンク先・HTML構造は変えない。CSSだけの見た目変更 */
+/* [型紙 gradient-text] 依頼主判断(2026-09-13)により見送り・元のグラデーションのまま（高級感の演出として意図的） */
+/* [型紙 dual-cta] 最初の画面の2つ目のボタンを文中リンク風に格下げ（行き先・DOMは無改変） */
+.hero-cta a.btn-ghost { display: inline; padding: 0; border: none; background: none; font-size: 14.5px; letter-spacing: normal; text-decoration: underline; text-underline-offset: 4px; }
+.hero-cta a.btn-ghost:hover { background: none; color: var(--ink); }
+/* [型紙 glass] 固定ナビ・モバイル下部固定バーのガラス調（背景ぼかし）をやめ、不透明の地色に */
+.fixednav { background: #F5F0E6; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.sticky { background: #F5F0E6; backdrop-filter: none; -webkit-backdrop-filter: none; }
+/* ══ ビラv9.1に寄せる(2026-09-25) ══ */
+header .tag { font-family: var(--serif); font-style: normal; letter-spacing: .12em; }
+.hero-kicker b { margin-left: 0; font-size: 17px; letter-spacing: .1em; }
+.hero-badge span { line-height: 1.35; }
+.hero-sub { margin-bottom: 18px; }
+.hero-note { margin: 0 0 30px; padding: 12px 18px; border-left: 3px solid var(--gold); background: var(--champagne); font-size: 15.5px; line-height: 1.9; color: var(--ink); }
+.hero-local { margin-top: 16px; font-size: 13.5px; line-height: 1.9; color: var(--ink-2); letter-spacing: .04em; }
+.works-head { font-family: var(--serif); font-weight: 600; font-size: clamp(17px,1.5vw,19px); letter-spacing: .1em; margin: clamp(26px,3vw,36px) 0 4px; }
+.works-head small { display: block; font-family: var(--gothic); font-weight: 400; font-size: 14px; letter-spacing: .04em; color: var(--ink-2); margin-top: 4px; }
+@media (max-width:640px){
+  .hero-marks { flex-direction: column; gap: 10px; }
+  .hero-marks div { display: flex; gap: 14px; align-items: baseline; }
+  .hero-marks div b { display: inline; flex: none; width: 7.6em; }
+}
+.works figcaption i { font-family: var(--serif); font-style: normal; font-weight: 600; letter-spacing: .08em; }
+.hero-photo-box { position: relative; }
+.hero-area { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 16px; font-family: var(--serif); font-weight: 600; font-size: 14.5px; letter-spacing: .06em; white-space: nowrap; color: var(--gold-deep); text-align: center; }
+.hero-area::before, .hero-area::after { content: ""; flex: 0 0 18px; height: 1px; background: var(--gold); }
+.omakase-after { max-width: 720px; margin-top: 14px; font-size: 17px; line-height: 1.9; color: var(--ink); }
+
+/* ---- お振袖に合わせて(2026-11-01・店頭ループ動画の振袖の場面を静止画で) ---- */
+.furi-sec{padding-top:0}
+.furi-flow{display:grid;grid-template-columns:1fr 64px 1fr 64px 1fr;align-items:start;margin:26px 0 8px}
+.furi-step{text-align:center}
+.furi-step .ph{position:relative;padding:8px;border:1px solid var(--hairline);background:var(--paper-2)}
+.furi-step .ph img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
+.furi-step .ph .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);color:var(--ink);font-size:13.5px;letter-spacing:.04em;padding:5px 10px;border:1px solid var(--gold-soft)}
+.furi-step .no{display:block;font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.2em;color:var(--gold-deep);margin:16px 0 4px;font-variant-numeric:lining-nums}
+.furi-step h3{font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.1em;line-height:1.7}
+.furi-step p{font-size:15.5px;color:var(--ink-2);margin-top:6px;line-height:1.9}
+.furi-chips{aspect-ratio:2/3;margin:0;padding:0;background:#fff;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.furi-chips li{list-style:none;display:flex;align-items:center;gap:14px;padding:0 10%;text-align:left;font-size:16px;color:var(--ink-2)}
+.furi-chips li i{flex:none;width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--gold-soft)}
+.furi-arrow{align-self:center;margin-top:-90px;text-align:center;color:var(--gold);font-size:26px;line-height:1}
+.furi-fin{text-align:center;margin:30px 0 0}
+.furi-fin .m{font-family:var(--serif);font-weight:600;font-size:clamp(20px,2vw,24px);letter-spacing:.12em;line-height:1.8}
+.furi-fin .m b{color:var(--gold-deep);font-weight:600}
+.furi-fin .s{font-size:16.5px;color:var(--ink-2);margin:6px 0 22px}
+.furi-fin .note{margin-top:14px}
+@media (max-width:820px){
+  .furi-flow{grid-template-columns:1fr;gap:6px;max-width:420px;margin-left:auto;margin-right:auto}
+  .furi-arrow{margin:0;transform:rotate(90deg);font-size:24px;padding:4px 0}
+  .furi-chips{aspect-ratio:auto;padding:22px 0;gap:12px}
+  .furi-chips li{padding:0 22%}
+  .furi-chips li i{width:38px;height:38px}
+}
+
+/* ===== 開店祝いページ用の追加(2026-11-21) ===== */
+.cmp-sec{padding-top:0}
+.cmp{width:100%;max-width:820px;border-collapse:collapse;background:#fff;border:1px solid var(--hairline);margin-top:clamp(20px,3vw,30px)}
+.cmp th,.cmp td{padding:14px 16px;border-bottom:1px solid var(--hairline);font-size:15.5px;line-height:1.8;text-align:left;vertical-align:top;color:var(--ink-2)}
+.cmp thead th{font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.14em;color:var(--ink);background:var(--champagne)}
+.cmp tbody th{font-weight:500;color:var(--sub);white-space:nowrap;width:1%}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
+.cmp td.price{font-family:var(--latin);font-size:20px;color:var(--ink)}
+.cmp-note{margin-top:14px}
+.ogrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:clamp(22px,3vw,34px) 0 10px;align-items:start}
+.ogrid>*{min-width:0}
+.ogrid figure{position:relative;margin:0;padding:8px;border:1px solid var(--hairline);background:var(--paper-2)}
+.ogrid figure img{display:block;width:100%;height:auto;object-fit:contain;background:#fff}
+.ogrid figcaption{padding:10px 4px 4px;font-size:13.5px;letter-spacing:.06em;line-height:1.7;color:var(--ink-2)}
+@media (min-width:860px){.ogrid{grid-template-columns:repeat(4,1fr);gap:18px}}
+.quote blockquote ul{list-style:none;display:grid;gap:10px}
+.price-lead{margin-top:10px}
+.price-note{margin-top:14px}
+.hero-photo .frame figure,figure.frame{margin:0}
+img.logo{height:auto}
+.hero-photo-box@media (max-width:600px){
+  .cmp th,.cmp td{padding:11px 8px;font-size:14px;line-height:1.7}
+  .cmp thead th{font-size:15px;letter-spacing:.04em;white-space:nowrap}
+  .cmp tbody th{white-space:normal;width:24%;font-size:13px}
+  .cmp td.price{font-size:17px;white-space:nowrap}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://fairyballoon.com/#business",
+      "name": "フェアリーバルーン",
+      "alternateName": "Fairy Balloon",
+      "description": "和歌山市の自宅アトリエで、手書きラフ画から作るオーダーメイドバルーン。ギフト・成人式や前撮りのバルーンブーケ・イベント装飾。",
+      "url": "https://fairyballoon.com/",
+      "image": "https://fairyballoon.com/images/ogp_image.jpg",
+      "email": "fairyballoon.wakayama@gmail.com",
+      "priceRange": "¥3,000〜",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "和歌山市",
+        "addressRegion": "和歌山県",
+        "addressCountry": "JP"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "和歌山市"
+        },
+        {
+          "@type": "City",
+          "name": "岩出市"
+        },
+        {
+          "@type": "City",
+          "name": "海南市"
+        },
+        {
+          "@type": "City",
+          "name": "紀の川市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "岬町"
+        },
+        {
+          "@type": "City",
+          "name": "阪南市"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/fairy_ballooon/"
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "開店祝い 置き型バルーン",
+      "description": "お店のロゴ、文字入れ込みのオーダーメイド。カウンターや棚に置ける開店祝い・周年祝いのバルーン。",
+      "image": "https://fairyballoon.com/opening-gift/img/o-216.jpg",
+      "url": "https://fairyballoon.com/opening-gift/",
+      "brand": {
+        "@type": "Brand",
+        "name": "フェアリーバルーン"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": 5500,
+        "priceCurrency": "JPY",
+        "offerCount": 1,
+        "seller": {
+          "@id": "https://fairyballoon.com/#business"
+        }
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "開店祝い スタンド型バルーン",
+      "description": "お店の入口や店内の床に置ける、スタンド型の開店祝い・周年祝いのバルーン。",
+      "url": "https://fairyballoon.com/opening-gift/",
+      "brand": {
+        "@type": "Brand",
+        "name": "フェアリーバルーン"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": 10000,
+        "priceCurrency": "JPY",
+        "offerCount": 1,
+        "seller": {
+          "@id": "https://fairyballoon.com/#business"
+        }
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "贈り先のお店に直接届けてもらえますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "和歌山イオンでのお渡し(無料)が基本です。置き型の配送(近畿圏)と、スタンド型のお店へのお届けは、日時とあわせてご相談ください。※北海道・沖縄・離島はお送りできません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ロゴのデータは何が必要ですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "お店のロゴの画像(スクリーンショットでも)と、お店の写真を1枚お送りください。細かすぎるロゴは、簡略化をご提案することがあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "お支払い方法は?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "現金・PayPay・銀行振込・クレジットカード(Visa/Mastercard/JCB/American Express/Diners Club/Discover)がご利用いただけます。お支払いは、仕上がりのお写真をご確認いただいたあと、お渡しまでにお願いしています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "作る前に、イメージを確認できますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。AIのイメージ画像とラフ画で、作る前に完成の姿をお見せします。OKをいただいてからお作りします。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "スタンド型のスタンドは、どうなりますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "下のバルーンとお花のアレンジは、そのままお店に飾っていただけます。後日こちらで回収するのは、スタンドだけです。回収の日は、お店のご都合に合わせてご相談します。"
+      }
+    }
+  ]
+}
+</script>
+
 </head>
 <body>
 
-    <div class="lp-wrapper">
-        
-        <!-- Header -->
-        <header class="site-header">
-            <div class="logo">Fairy Balloon</div>
-        </header>
+<nav class="fixednav" id="fixednav" aria-label="固定ナビ">
+  <div class="fixednav-grid">
+    <a class="js-jump" href="#gallery">制作例</a>
+    <a class="js-jump" href="#menu">値段</a>
+    <a class="js-jump" href="#order">注文</a>
+    <a class="js-jump" href="#faq">ご質問</a>
+  </div>
+</nav>
 
-        <!-- Manga Section (Vertical Seamless Scroll) -->
-        <main class="manga-section">
-            <!-- 1枚目はLCP改善のため遅延読み込みさせず、優先度を高に設定 -->
-            <img src="images/1.webp" alt="ストーリー漫画 1ページ目" class="manga-image" fetchpriority="high">
-            <img src="images/2.webp" alt="ストーリー漫画 2ページ目" class="manga-image" loading="lazy" decoding="async">
-            <img src="images/3.webp" alt="ストーリー漫画 3ページ目" class="manga-image" loading="lazy" decoding="async">
-            <img src="images/4.webp" alt="ストーリー漫画 4ページ目" class="manga-image" loading="lazy" decoding="async">
-            <img src="images/5.webp" alt="ストーリー漫画 5ページ目" class="manga-image" loading="lazy" decoding="async">
-            <img src="images/6.webp" alt="ストーリー漫画 6ページ目" class="manga-image" loading="lazy" decoding="async">
-            <img src="images/7.webp" alt="ストーリー漫画 7ページ目" class="manga-image" loading="lazy" decoding="async">
-            <img src="images/8.webp" alt="ストーリー漫画 8ページ目" class="manga-image" loading="lazy" decoding="async">
-            <img src="images/9.webp" alt="ストーリー漫画 9ページ目" class="manga-image" loading="lazy" decoding="async">
-            <img src="images/10.webp" alt="ストーリー漫画 10ページ目" class="manga-image" loading="lazy" decoding="async">
-            <img src="images/11.webp" alt="ストーリー漫画 11ページ目" class="manga-image" loading="lazy" decoding="async">
-        </main>
+<header>
+  <div class="wrap bar">
+    <a href="/"><img class="logo" src="img/logo.jpg" alt="Fairy Balloon(フェアリーバルーン)" width="560" height="250"></a>
+    <div class="tag">開店祝い・周年祝いのバルーン<span>和歌山市のオーダーメイドバルーン</span></div>
+  </div>
+</header>
 
-        <!-- Message Section -->
-        <section class="message-section">
-            <p class="subtitle">お祝いの新しいカタチ</p>
-            <h2 class="main-title">
-                お店のオープン祝いに<br>
-                お花だけじゃない。<br>
-                ロゴも入る。<br>
-                お店の世界観も表現できる。<br>
-                想いまで届けるオーダーメイドギフト。
-            </h2>
-            <div class="description">
-                <p>フェアリーバルーンでは、お店の雰囲気やロゴ、贈る方の気持ちに合わせて、一つひとつオリジナルで制作しています。</p>
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <section class="cta-section">
-            <div class="cta-box">
-                <!-- Instagram Section -->
-                <span class="cta-tag">GALLERY</span>
-                <h3 class="cta-title">商品・制作事例を見る</h3>
-                <p class="cta-text">実際のバルーンや最新の作品は<br>Instagramでご紹介しています。</p>
-                <a href="https://www.instagram.com/fairy_ballooon/" class="btn-instagram" target="_blank" rel="noopener noreferrer">
-                    <!-- Instagram SVG Icon -->
-                    <svg viewBox="0 0 24 24">
-                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
-                    </svg>
-                    【Instagramをチェックする】
-                </a>
-
-                <div class="cta-divider"></div>
-
-                <!-- LINE Section -->
-                <span class="cta-tag cta-tag-line">CONTACT</span>
-                <h3 class="cta-title">見積もり・相談はこちら</h3>
-                <p class="cta-text">お見積もりやオーダーメイドのご相談は<br>公式LINEよりお気軽にご連絡ください。</p>
-                <a href="https://lin.ee/6JsyB5c" class="btn-line" target="_blank" rel="noopener noreferrer">
-                    <!-- LINE SVG Icon -->
-                    <svg viewBox="0 0 24 24">
-                        <path d="M12 2C6.48 2 2 5.58 2 10c0 2.5 1.43 4.67 3.66 5.96-.18.67-.66 2.42-.75 2.76-.11.41.13.41.27.32.13-.09 2.15-1.46 3-2.03.57.12 1.18.19 1.82.19 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
-                    </svg>
-                    【公式LINEで相談する】
-                </a>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="site-footer">
-            <h4 class="footer-logo">フェアリーバルーン</h4>
-            <p class="footer-tagline">「想いをカタチにするバルーンギフト」</p>
-            <p class="copyright">&copy; 2026 Fairy Balloon. All Rights Reserved.</p>
-        </footer>
-
+<!-- ===== ヒーロー ===== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy fade">
+      <p class="hero-kicker"><b>Opening &amp; Anniversary</b></p>
+      <h1 class="hero-title"><span class="nw">お店の雰囲気を、</span><br><em>壊さない</em><br><span class="nw">贈り物を。</span></h1>
+      <p class="hero-sub">友人のお店の開店祝いに。取引先の周年に。お店のロゴや内装の色に合わせて、置いた瞬間からお店の一部になるバルーンをお作りします。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://lin.ee/6JsyB5c" target="_blank" rel="noopener" data-ga-place="hero"><span class="line-dot"></span>LINEで相談する</a>
+        <a class="btn btn-ghost js-jump" href="#gallery">制作例を見る</a>
+      </div>
+      <div class="hero-marks">
+        <div><b>5,500円〜</b><span><span class="nw">お店のロゴ、</span><span class="nw">文字入れ込み</span></span></div>
+        <div><b>スタンド型</b><span><span class="nw">10,000円〜</span></span></div>
+        <div><b>周年にも</b><span><span class="nw">ロゴや店内の色に</span><span class="nw">合わせて</span></span></div>
+      </div>
     </div>
+    <div class="hero-photo fade">
+      <div class="hero-photo-box">
+      <figure class="frame">
+        <img src="img/o-g037.jpg" alt="透明なバルーンの中に白い胡蝶蘭を入れた、ピンクの紙と白い箱の置き型" width="1086" height="1448" fetchpriority="high">
+      </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 近道(ジャンプボタン) ===== -->
+<nav class="quicknav" aria-label="ページ内ジャンプ">
+  <div class="wrap quicknav-grid">
+    <a class="quicknav-btn js-jump" href="#gallery"><span class="nw">制作例を</span><span class="nw">見る</span></a>
+    <a class="quicknav-btn js-jump" href="#menu">値段 5,500円〜</a>
+    <a class="quicknav-btn js-jump" href="#order">注文の流れ</a>
+    <a class="quicknav-btn js-jump" href="#faq">よくある質問</a>
+  </div>
+</nav>
+
+<!-- ===== 教えていただくのは3つだけ ===== -->
+<section style="padding-top:0" id="howto">
+  <div class="wrap">
+    <p class="eyebrow fade">頼み方</p>
+    <h2 class="sec-title fade">教えていただくのは、<br>3つだけ。</h2>
+    <div class="omakase fade">
+      <ol>
+        <li><b>どのお店に、開店か周年か</b><span>お店の写真とロゴを1枚</span></li>
+        <li><b>お店の色と雰囲気</b><span>参考写真は2点まで</span></li>
+        <li><b>大きさと、入れたい文字・数字</b><span>お渡し希望日もあわせて</span></li>
+      </ol>
+    </div>
+    <p class="omakase-after fade">内装の色に合わせて、作り手が読み解きます。作る前にイメージをお見せして「OK」をいただいてから作ります。</p>
+  </div>
+</section>
+
+<!-- ===== 置き型とスタンド型 ===== -->
+<section class="cmp-sec" id="compare">
+  <div class="wrap">
+    <p class="eyebrow fade">2つの形</p>
+    <h2 class="sec-title fade">置き型と、スタンド型。</h2>
+    <table class="cmp fade">
+      <thead><tr><th scope="col"></th><th scope="col">置き型</th><th scope="col">スタンド型</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">値段</th><td class="price">5,500円〜</td><td class="price">10,000円〜</td></tr>
+        <tr><th scope="row">置く場所</th><td>カウンター・棚</td><td>お店の入口・店内の床</td></tr>
+        <tr><th scope="row">こんなときに</th><td>友人のお店に、ひとりで</td><td>取引先から・連名で</td></tr>
+      </tbody>
+    </table>
+    <p class="note cmp-note fade">開店祝いの値段の目安です。すべてオーダー・お店のロゴ、文字入れ込み・税込。大きさや花材で価格がかわります。</p>
+  </div>
+</section>
+
+<!-- ===== 共感 ===== -->
+<section class="quote">
+  <div class="wrap fade">
+    <div class="orn"><i></i></div>
+    <blockquote>
+      <p><b>こんなご相談から、はじまっています。</b></p>
+      <ul>
+        <li>友人のお店の開店祝いに。お店のロゴを入れたい。</li>
+        <li>取引先の10周年に。ロゴにハイビスカスが入っているので、それに合わせて。</li>
+        <li>自分のお店の周年に、店内に飾れるものを。</li>
+      </ul>
+      <p>お店の写真とロゴを送っていただければ、内装の色に合わせて作り手がデザインします。</p>
+    </blockquote>
+    <div class="orn bottom"><i></i></div>
+  </div>
+</section>
+
+<!-- ===== 3つの約束 ===== -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow fade">3つの約束</p>
+    <h2 class="sec-title fade">フェアリーバルーンの、<span class="nw">3つの約束</span></h2>
+    <div class="promises">
+      <div class="promise fade">
+        <div class="no">01</div>
+        <h3>お店の色に合わせます</h3>
+        <p>内装やロゴの色を見て、お店に置いたときに浮かない色でお作りします。「お店の雰囲気に合わない」をなくします。</p>
+      </div>
+      <div class="promise fade">
+        <div class="no">02</div>
+        <h3>完成の姿を、先にお見せします</h3>
+        <p>AIのイメージ画像とラフ画で、贈る前に完成の姿を確認できます。贈り先に見せてから決めることもできます。</p>
+      </div>
+      <div class="promise fade">
+        <div class="no">03</div>
+        <h3>同じお店から、またお声がけいただいています</h3>
+        <p>開店祝いのあと、周年のお祝いや店内の飾りで、同じお店からくり返しご相談をいただいています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 制作例 ===== -->
+<section class="gallery-sec" id="gallery" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow fade">制作例</p>
+    <h2 class="sec-title fade">これまでにお作りした<br>作品から。</h2>
+    <p class="lead fade">お店に置きやすい色と形を選びました。お店のロゴを入れた制作例は、掲載のお許しをいただいたものから順にご紹介します。</p>
+    <div class="ogrid fade">
+      <!-- 許可が出たお店の写真を足すときの一覧は secretary の fairyballoon/開店祝いGoogle作戦_2026-11-21/02_ページ作り直しの報告と写真の確認.md -->
+      <figure><img src="img/o-g037.jpg" alt="透明なバルーンの中に白い胡蝶蘭を入れた、ピンクの紙と白い箱の置き型" width="1086" height="1448" loading="lazy" decoding="async"><figcaption>胡蝶蘭をバルーンに</figcaption></figure>
+      <figure><img src="img/o-187.jpg" alt="周年・数字。ピンクの数字バルーン「25」を、小さなバルーンと花であしらった周年のお祝い" width="1200" height="1200" loading="lazy" decoding="async"><figcaption>周年・数字</figcaption></figure>
+      <figure><img src="img/o-g250.jpg" alt="黒とゴールドと赤のバルーンに、黒い花と金の葉を合わせた置き型" width="1086" height="1448" loading="lazy" decoding="async"><figcaption>黒とゴールドで</figcaption></figure>
+      <figure><img src="img/o-g087.jpg" alt="紺と白のバルーンに、白いカラーの花を合わせた置き型" width="1086" height="1448" loading="lazy" decoding="async"><figcaption>紺と白で</figcaption></figure>
+      <figure><img src="img/o-g239.jpg" alt="シルバーと透明のバルーンに、黒いバラとパンパスを合わせた置き型" width="1086" height="1448" loading="lazy" decoding="async"><figcaption>黒とシルバーで</figcaption></figure>
+      <figure><img src="img/o-g283.jpg" alt="透明なバルーンを、パンパスとドライフラワーで囲んだ置き型" width="864" height="1152" loading="lazy" decoding="async"><figcaption>ドライフラワーで</figcaption></figure>
+      <figure><img src="img/o-g214.jpg" alt="古い木の引き出しに、透明なバルーンとドライフラワーを入れた置き型" width="1086" height="1448" loading="lazy" decoding="async"><figcaption>引き出しの器で</figcaption></figure>
+      <figure><img src="img/o-216.jpg" alt="置き型。透明バルーンの中にピンクの花を入れた、黒い箱の置き型" width="900" height="1200" loading="lazy" decoding="async"><figcaption>花を閉じこめて</figcaption></figure>
+    </div>
+    <p class="note fade">同じものではなく、お店の色とロゴに合わせて新しくつくります。気になる写真があれば、LINEで「あの写真の雰囲気で」と送ってください。<a href="/catalog/">ほかの作品は作品カタログへ</a></p>
+  </div>
+</section>
+
+<!-- ===== 値段の目安 ===== -->
+<section class="menu-sec" id="menu">
+  <div class="wrap">
+    <div class="menu-head fade">
+      <p class="eyebrow">Price</p>
+      <h2 class="sec-title">値段の目安</h2>
+      <p class="lead">開店祝いは 5,500円〜(お店のロゴ、文字入れ込み)です。<small>すべてオーダー・文字入れ込み・税込</small></p>
+    </div>
+    <div class="options fade">
+      <div class="opt"><span class="label"><b>開店祝い</b>　お店のロゴ、文字入れ込み</span><span class="lead-dots"></span><span class="price">5,500<small>円〜</small></span></div>
+      <div class="opt"><span class="label"><b>スタンド型</b>　会場で目立つ(開店・周年・発表会)</span><span class="lead-dots"></span><span class="price">10,000<small>円〜</small></span></div>
+      <p class="note price-note">大きさや花材で価格がかわります。<br>人数分そろえるとき(発表会・卒業・お礼)は、一個あたりをご相談ください。</p>
+      <p class="note price-note">和歌山イオンでのお渡しは無料です。置き型の配送(近畿圏)と、スタンド型のお届けはご相談ください。</p>
+      <p class="note price-note">法人さま向け: 領収書・請求書を発行します。振込にも対応しています。お支払いは、仕上がりのお写真をご確認いただいたあと、お渡しまでにお願いしています。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 注文の流れ ===== -->
+<section id="order">
+  <div class="wrap">
+    <p class="eyebrow fade">ご注文の流れ</p>
+    <h2 class="sec-title fade">ご注文は、<span class="nw">LINEで3ステップ</span></h2>
+    <div class="steps">
+      <div class="step fade"><div class="n">1</div><h3>LINEで送る</h3><p>お店の写真とロゴ、開店日か記念日を教えてください。迷ったら「おまかせで」のひとことでも。</p></div>
+      <div class="step fade"><div class="n">2</div><h3>つくり手が設計・制作</h3><p>伺った内容から、つくり手がデザインします。ラフ画やイメージ画像で「OK」をいただいてから、ひとつずつ手でつくります。</p></div>
+      <div class="step fade"><div class="n">3</div><h3>受け取る</h3><p>和歌山イオンでのお渡しは無料。置き型の配送(近畿圏)と、スタンド型のお届けはご相談ください。ご相談のうえ決めた日に、お渡しします。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== いつまでに ===== -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="fade">
+      <p class="eyebrow">スケジュール</p>
+      <h2 class="sec-title">いつまでに<br>頼めばいい?</h2>
+      <p class="lead">お渡し日の<strong>10日前まで</strong>のご相談が安心です。お急ぎの場合もご相談ください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== よくあるご質問 ===== -->
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow fade">FAQ</p>
+    <h2 class="sec-title fade">よくあるご質問</h2>
+    <dl class="anshin-grid fade">
+      <div>
+        <details class="fold">
+          <summary>贈り先のお店に直接届けてもらえますか?</summary>
+          <dd>和歌山イオンでのお渡し(無料)が基本です。置き型の配送(近畿圏)と、スタンド型のお店へのお届けは、日時とあわせてご相談ください。※北海道・沖縄・離島はお送りできません。</dd>
+        </details>
+      </div>
+      <div>
+        <details class="fold">
+          <summary>ロゴのデータは何が必要ですか?</summary>
+          <dd>お店のロゴの画像(スクリーンショットでも)と、お店の写真を1枚お送りください。細かすぎるロゴは、簡略化をご提案することがあります。</dd>
+        </details>
+      </div>
+      <div>
+        <details class="fold">
+          <summary>お支払い方法は?</summary>
+          <dd>現金・PayPay・銀行振込・クレジットカード(Visa/Mastercard/JCB/American Express/Diners Club/Discover)がご利用いただけます。お支払いは、仕上がりのお写真をご確認いただいたあと、お渡しまでにお願いしています。</dd>
+        </details>
+      </div>
+      <div>
+        <details class="fold">
+          <summary>作る前に、イメージを確認できますか?</summary>
+          <dd>はい。AIのイメージ画像とラフ画で、作る前に完成の姿をお見せします。OKをいただいてからお作りします。</dd>
+        </details>
+      </div>
+      <div>
+        <details class="fold">
+          <summary>スタンド型のスタンドは、どうなりますか?</summary>
+          <dd>下のバルーンとお花のアレンジは、そのままお店に飾っていただけます。後日こちらで回収するのは、スタンドだけです。回収の日は、お店のご都合に合わせてご相談します。</dd>
+        </details>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ===== 最終CTA ===== -->
+<section class="cta">
+  <div class="wrap fade">
+    <img class="logo" src="img/logo.jpg" alt="Fairy Balloon" width="560" height="250">
+    <h2 class="sec-title">まずは、お店の写真と<br>ロゴを1枚。</h2>
+    <p>「開店祝いに、ロゴを入れて」「10周年で、店内に合う色で」「おまかせで」──その一言からはじまります。ご相談・お見積りは無料です。</p>
+    <a class="btn btn-primary" href="https://lin.ee/6JsyB5c" target="_blank" rel="noopener" data-ga-place="cta"><span class="line-dot"></span>LINEで相談する</a>
+    <p class="btn-note">内容を見て、お返事します。<br>「友人のカフェの開店祝いに、ロゴ入りで、1/20にお渡し」のように送ってください。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="orn"><i></i></div>
+    <p>FAIRY BALLOON|和歌山のオーダーメイドバルーン</p>
+    <p style="margin-top:6px;font-size:12.5px">和歌山市のオーダーメイドバルーン(非店舗・ご相談は公式LINEから)<br>対応エリア: 和歌山市・岩出市・海南市・紀の川市・岬町・阪南市(そのほかはご相談)</p>
+    <nav style="margin-top:10px">
+      <a href="https://fairyballoon.com/">ホーム</a>
+      <a href="https://fairyballoon.com/seijin/">成人式・卒業式のブーケ</a>
+      <a href="https://fairyballoon.com/opening-gift/">開店祝い・周年</a>
+      <a href="https://www.instagram.com/fairy_ballooon/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://lin.ee/6JsyB5c" target="_blank" rel="noopener" data-ga-place="footer">公式LINE</a>
+      <a href="https://g.page/r/CWCEqJvQoTHhEBM/review" target="_blank" rel="noopener">Googleのクチコミ</a>
+      <a href="https://fairyballoon.com/tokusho.html">特定商取引法に基づく表記</a>
+    </nav>
+    <p style="margin-top:10px;font-size:12px">© 2026 Fairy Balloon</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn btn-primary" href="https://lin.ee/6JsyB5c" target="_blank" rel="noopener" data-ga-place="sticky"><span class="line-dot"></span>LINEで相談する(無料)</a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+const els=document.querySelectorAll('.fade');
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+els.forEach(el=>io.observe(el));
+/* 保険: 演出が発火しない環境でも2秒後に全部表示する */
+setTimeout(()=>els.forEach(el=>el.classList.add('in')),2000);
+</script>
+
+<script>
+/* 固定ナビ: ヒーローを通り過ぎたら表示(2026-09-13) */
+(function(){
+  const hero=document.querySelector('.hero');
+  const nav=document.getElementById('fixednav');
+  if(!hero||!nav) return;
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{ nav.classList.toggle('show', !entry.isIntersecting); });
+  },{threshold:0});
+  io.observe(hero);
+})();
+</script>
+
+<script>
+/* GA4 追加イベント(2026-09-13): faq_open / line_click / nav_jump */
+(function(){
+  if(typeof gtag!=='function') return;
+  document.addEventListener('toggle', function(e){
+    const d=e.target;
+    if(d.tagName==='DETAILS' && d.open){
+      const s=d.querySelector('summary');
+      gtag('event','faq_open',{label:(s?s.textContent.trim():'')});
+    }
+  }, true);
+  document.addEventListener('click', function(e){
+    const jump=e.target.closest('.js-jump');
+    if(jump){ gtag('event','nav_jump',{target:jump.getAttribute('href')}); }
+    const line=e.target.closest('a[href*="lin.ee"]');
+    if(line){ gtag('event','line_click',{place:line.dataset.gaPlace||'other'}); }
+  });
+})();
+</script>
 
 </body>
 </html>

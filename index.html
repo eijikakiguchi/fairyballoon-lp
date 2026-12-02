@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>和歌山のオーダーメイドバルーン|フェアリーバルーン(ギフト・成人式ブーケ・装飾)</title>
+    <title>和歌山のオーダーメイドバルーン|フェアリーバルーン(開店祝い・ギフト・成人式ブーケ)</title>
     <meta name="description" content="和歌山市の自宅アトリエから、手書きラフ画で作るオーダーメイドバルーン。開店祝い・誕生日のギフト、成人式・前撮りのバルーンブーケ、イベント装飾まで。和歌山市・岩出市・海南市・紀の川市などは手渡し、関西圏は配送。">
     <link rel="canonical" href="https://fairyballoon.com/">
 
@@ -21,7 +21,7 @@
     <link rel="icon" href="./favicon.svg?v=1" type="image/svg+xml">
 
     <!-- OGP Settings -->
-    <meta property="og:title" content="和歌山のオーダーメイドバルーン|フェアリーバルーン(ギフト・成人式ブーケ・装飾)">
+    <meta property="og:title" content="和歌山のオーダーメイドバルーン|フェアリーバルーン(開店祝い・ギフト・成人式ブーケ)">
     <meta property="og:description" content="和歌山市の自宅アトリエから、手書きラフ画で作るオーダーメイドバルーン。開店祝い・誕生日のギフト、成人式・前撮りのバルーンブーケ、イベント装飾まで。和歌山市・岩出市・海南市・紀の川市などは手渡し、関西圏は配送。">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fairyballoon.com/">
@@ -115,8 +115,8 @@
                     <!-- もし他のダイジェスト用コマ画像があればここに追加します -->
                 </div>
                 <div class="manga-cta-box">
-                    <p>友人の開店祝い、何を贈るか悩んだ結果…？</p>
-                    <button class="btn-outline" id="open-iframe-modal">友達の開店祝いの事例</button>
+                    <p>開店祝い・周年祝いの作品と値段は、専用のページに。</p>
+                    <a class="btn-outline" href="/opening-gift/">開店祝いのバルーンを見る</a>
                 </div>
             </div>
         </div>
@@ -343,6 +343,10 @@
                 el.addEventListener('click', () => {
                     if (typeof gtag === 'function') {
                         gtag('event', 'cta_click', { cta_position: el.dataset.cta });
+                        // LINEボタンは、ほかのページと同じ名前(line_click)でも数える(12/3・GA4の目標用)
+                        if (el.dataset.cta.indexOf('line_') === 0) {
+                            gtag('event', 'line_click', { place: el.dataset.cta });
+                        }
                     }
                 });
             });
