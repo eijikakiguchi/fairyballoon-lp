@@ -5,16 +5,20 @@
 User-agent: *
 Allow: /
 
-# AI検索の読み取りロボット(回答の出典として引用するためのもの)
+# 検索エンジン(ご提案ページは「検索に出さない」印を読ませるため、すべて読んでOK)
+User-agent: Bingbot
+User-agent: Applebot
+Allow: /
+
+# AI検索の読み取りロボット: お店のページは読んでOK。お客さまごとのご提案ページだけは読まない
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
 User-agent: Claude-SearchBot
 User-agent: Claude-User
 User-agent: PerplexityBot
 User-agent: Perplexity-User
-User-agent: Bingbot
-User-agent: Applebot
 Allow: /
+Disallow: /proposal/
 
 # AIの学習用ロボット: お店のページは読んでOK。お客さまごとのご提案ページだけは読まない
 User-agent: GPTBot
@@ -22,6 +26,9 @@ User-agent: ClaudeBot
 User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+User-agent: Amazonbot
 Allow: /
 Disallow: /proposal/
 
