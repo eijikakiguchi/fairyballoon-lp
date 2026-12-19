@@ -119,6 +119,14 @@ footer a{display:inline-flex;min-height:44px;align-items:center}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}}
 @media(min-width:760px){#panda p,#wakapanda p{word-break:normal}}
 </style>
+<script>
+/* いつ開いても、ページの先頭から始める */
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+if(!location.hash){
+  document.addEventListener('DOMContentLoaded',function(){window.scrollTo(0,0)});
+  window.addEventListener('pageshow',function(e){if(e.persisted)window.scrollTo(0,0)});
+}
+</script>
 </head>
 <body>
 <main class="paper">
