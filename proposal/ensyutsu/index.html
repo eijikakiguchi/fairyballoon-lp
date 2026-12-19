@@ -15,7 +15,7 @@
 <title>ラシュレディアコートさま 演出のご提案|フェアリーバルーン</title>
 <meta property="og:title" content="ラシュレディアコートさま 演出のご提案">
 <meta property="og:description" content="フェアリーバルーンより、春からのお式に向けた演出のご提案です。">
-<meta property="og:image" content="https://fairyballoon.com/proposal/ensyutsu/img/hero.jpg">
+<meta property="og:image" content="https://fairyballoon.com/proposal/ensyutsu/img/deco_room.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fairyballoon.com/proposal/ensyutsu/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -23,98 +23,293 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <style>
-/* ご提案書を1枚の便箋のように: 白い紙×シャンパンゴールドの細い線×明朝の見出し。
-   差し色は明るい金茶。読むのはスマホ前提・文字は大きめ */
 :root{
-  --bg:#f7f3ee; --paper:#ffffff; --ink:#3a342e; --muted:#6b6058; --line:#e5dcd0;
-  --gold:#7d5f30; --gold-soft:#f3ebdd; --blue:#b9822e; --blue-soft:#fdf5e1; --pink:#d99a80;
-  --line-green:#06a046;
-  --serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
-  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+ --paper:#fffcf7;--silk:#f6f0e7;--ink:#392b27;--wine:#792336;--gold:#82602e;--line:#d8c5a6;
+ --serif:"YuMincho","Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;
+ --edge:max(6.4vw,(100vw - 1080px)/2);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.85;font-weight:400;
-  -webkit-text-size-adjust:100%;padding:0 max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left))}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-button,input,textarea{font:inherit;color:inherit}
-.paper{max-width:720px;margin:24px auto 40px;background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:0 0 32px}
-section{padding:40px 24px 8px}
-@media(min-width:640px){section{padding:48px 48px 8px}}
-.eyebrow{font-family:var(--serif);color:var(--gold);letter-spacing:.18em;font-size:14px;margin:0 0 6px}
-h2{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.5;margin:0 0 18px;letter-spacing:.04em;word-break:keep-all;overflow-wrap:anywhere}
-h3{font-family:var(--serif);font-weight:600;font-size:19px;margin:0 0 6px}
-p{margin:0 0 14px}
-.note{font-size:14.5px;color:var(--muted);line-height:1.75}
-.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent);opacity:.45;margin:0 24px}
+body,h1,h2,h3,figure,p,ol,ul,fieldset{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:17px/1.95 "Hiragino Sans","Yu Gothic","Zen Kaku Gothic New",sans-serif;letter-spacing:.035em;line-break:strict}
+img,video{display:block;width:100%;height:auto}
+a{color:var(--wine);text-underline-offset:5px}
+button,textarea{font:inherit;color:inherit}
+button,label{cursor:pointer}
+:focus-visible{outline:3px solid #267783;outline-offset:4px}
+h1,h2,h3,legend,.btn,.to,.sub,.closing,.together b,#popBtn{font-family:var(--serif);font-weight:500}
+h1,h2,h3{text-wrap:balance;line-height:1.55;letter-spacing:.055em}
+h2{font-size:clamp(28px,3.1vw,46px);margin-bottom:30px}
+h3,.together b,legend{font-size:clamp(21px,2vw,28px);color:var(--wine);line-height:1.6}
+b{font-weight:600;color:var(--wine)}
+p+p{margin-top:1em}
+.note,figcaption,.state,footer,.copied{font-size:15px;line-height:1.85;color:#69594e}
+figcaption{margin-top:10px}
+.note{margin-top:24px}
+.btn,#popBtn{display:flex;align-items:center;justify-content:center;gap:24px;width:min(100%,306px);min-height:60px;padding:12px 14px;text-decoration:none;letter-spacing:.06em;font-size:17px;border:1px solid var(--wine);background:none;color:var(--wine);margin-top:30px;transition:background .25s,color .25s}
+.btn:after{content:"";width:23px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:skew(42deg)}
+.cover .btn,.line,.btn:hover{background:var(--wine);color:white}
+.cover .btn:hover,.line:hover{background:#591528}
+.cover .btn:after{width:6px;height:18px;transform:skewY(-42deg);margin-top:-5px}
+.invite{display:grid;position:relative;isolation:isolate;align-items:center;grid-template-columns:44% 56%;padding:clamp(40px,5vw,90px) 0 4vw;background:linear-gradient(108deg,#faf4ea, var(--paper) 45%);overflow:hidden}
+.title{text-align:center;padding-bottom:32px}
+.crest{width:96px;display:block;margin:0 auto 24px;color:#a68347}
+.to{font-size:clamp(17px,1.44vw,22px);letter-spacing:.11em;color:var(--wine);display:flex;align-items:center;justify-content:center;gap:18px}
+.to:before,.to:after{content:"";width:32px;height:1px;background:#b59962}
+h1{font-size:min(3.98vw,76px);line-height:1.57;margin:26px 0 18px;letter-spacing:.075em}
+h1 span{color:var(--wine)}
+p.sub{font-size:clamp(17px,1.41vw,24px);letter-spacing:.08em}
+.cover .btn{margin:38px auto 0;width:270px}
+.hero{position:relative;margin-left:1vw}
+.hero img,.hero:before{border-radius:16vw 0 0 0}
+.hero:before{content:"";position:absolute;inset:-13px 0 35px -13px;border:1px solid #bc9959;border-width:1px 0 0 1px;z-index:-1}
+.hero figcaption{text-align:right;padding-right:4vw}
+.grass{position:absolute;bottom:-8px;left:0;width:13vw;color:#b39454;z-index:-1}
+.petal{position:absolute;left:var(--x);bottom:-24px;background:linear-gradient(130deg,#ffebdc,#b74250);border-radius:85% 10% 70% 20%;width:13px;height:21px;z-index:-1;animation:rise 16s linear infinite;animation-delay:var(--delay)}
+.petal:nth-of-type(even){background:linear-gradient(130deg,#fff3cb,#ba873a);width:10px;height:15px}
+@keyframes rise{0%{opacity:0}20%,80%{opacity:.65}100%{transform:translate(12px,-85vh) rotate(290deg);opacity:0}}
+.lead{max-width:760px;margin:auto;padding:74px 6vw 94px;font:500 19px/2.2 var(--serif)}
+.lead:before,.closing:before{content:"";display:block;margin:0 auto 36px;width:1px;height:54px;background:#b09054}
+section{padding:clamp(76px,9vw,150px) var(--edge)}
+.eyebrow{display:flex;align-items:center;gap:15px;color:var(--gold);font:15px/1.5 Georgia,serif;letter-spacing:.18em;margin-bottom:18px}
+.eyebrow:before{content:"";width:45px;height:1px;background:currentColor}
+#record,#ideas,#order{background:var(--silk)}
+ol,ul{list-style:none}
+.record li{display:flex;align-items:baseline;border-top:1px solid var(--line);padding:21px 0;gap:10px}
+.record li:last-child{border-bottom:1px solid var(--line)}
+.record b{flex:none;width:6em;font:500 20px var(--serif)}
+#record .photo img{border-radius:50% 50% 0 0 / 44% 44% 0 0}
+.deco{display:grid;grid-template-columns:1.35fr 1fr;gap:5%;align-items:end;margin:56px 0 28px}
+.deco figure:first-child{margin-bottom:6vw}
+#spark{background:radial-gradient(ellipse at 25% 22%,#763643,#451721 65%);color:#fffcf7}
+#spark .eyebrow,#spark h3,#spark .note{color:#f4dfbc}
+#pop{text-align:center;margin:35px 0}
+#popBtn{display:block;background:none;color:inherit;margin:auto;width:100%;padding:0;border:none}
+#popBtn span{display:inline-block;border-bottom:1px solid #d5b57c;padding:6px 0}
+#pop .note{margin:12px 0 0}
+#orb{width:min(100%,420px);display:block;margin:auto;transform-origin:50% 47%}
+#shower{position:fixed;inset:0;pointer-events:none;width:100%;height:100%;z-index:5}
+.scenes{counter-reset:scene;margin-top:56px}
+.scenes li,.together p{position:relative;border-top:1px solid #dbc28a66;padding:28px 0 28px 64px;counter-increment:scene;margin:0}
+.scenes li:before,.together p:before{content:counter(scene,decimal-leading-zero);position:absolute;left:0;top:27px;font:italic 27px/1.4 Georgia;color:#ebce9b}
+.scenes h3{margin-bottom:8px}
+.plain li{padding-left:24px;position:relative;margin-top:20px}
+.plain li:before{content:"";position:absolute;top:13px;left:2px;width:7px;height:7px;background:#ae8847;transform:rotate(45deg)}
+#ideas h2,#order h2{text-align:center}
+#ideas .eyebrow,#order .eyebrow{justify-content:center}
+#ideas .eyebrow:after,#order .eyebrow:after{content:"";width:45px;height:1px;background:currentColor}
+.idea{border-top:1px solid var(--line);padding:46px 0;max-width:950px;margin:auto}
+.idea:last-child{padding-bottom:0}
+.art{width:102px}
+.state{color:var(--gold)}
+.idea h3{margin:6px 0 18px}
+#mv{background:#392b27;margin-top:28px}
+video{aspect-ratio:16/9}
+#movie .note+p{margin-top:54px}
+#futari{border-top:1px solid var(--line)}
+#futari img{border-radius:0 0 120px 0}
+#together{background:#fbf5ef;counter-reset:scene}
+.together p{border-color:var(--line)}
+.together p:before{color:var(--gold)}
+.together b{display:inline-block;margin-bottom:10px;font-size:22px}
+#order,.closing{padding-inline:max(6.4vw,(100vw - 800px)/2)}
+fieldset{min-width:0;border:0;margin-top:42px}
+legend{margin-bottom:16px;font-size:21px}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:9px}
+label{display:flex;align-items:center;padding:11px 13px;gap:10px;border:1px solid #a79377;background:var(--paper);min-height:52px;letter-spacing:0}
+input{margin:0;width:19px;height:19px;accent-color:var(--wine);flex-shrink:0}
+label:hover,label:has(:checked){border-color:var(--wine);color:var(--wine);background:#fff4ef}
+textarea,.preview{display:block;width:100%;background:var(--paper);padding:18px;border:1px solid #a79377;resize:vertical;min-height:142px;border-radius:0}
+textarea::placeholder{color:#69594e}
+.preview{white-space:pre-wrap;overflow-wrap:anywhere;border:0;border-left:3px solid var(--gold)}
+#order .btn{margin-inline:auto}
+#copyBtn{margin-top:14px}
+.copied{text-align:center;margin-top:16px}
+.note a,footer a{display:inline-flex;min-height:44px;align-items:center}
+.closing{text-align:center;font-size:clamp(20px,2vw,26px);text-wrap:balance}
+.sign{margin-top:46px;font-size:17px}
+footer{text-align:center;padding:32px 6%;border-top:1px solid var(--line)}
+@media(min-width:960px){
+ #record,#release,#futari,#deco,#movie,#together,#spark{display:grid;grid-template-columns:46% 46%;column-gap:8%;align-content:center;grid-template-rows:auto;grid-auto-rows:min-content}
+ #record>*,#futari>*,#movie>*,#spark>*{grid-column:2}
+ #record .photo,#futari .photo,#movie #mv,#pop{grid-area:1/1/6/2;align-self:center;margin:0}
+ #record .photo{grid-row-end:4}
+ #futari .photo{grid-row-end:5}
+ #record h2,#futari h2{font-size:min(2.72vw,37px)}
+ #release>*,#deco>*,#together>*{grid-column:1}
+ #release .photo,.deco,.together{grid-area:1/2/6/3;align-self:center;margin:0}
+ #release .photo{grid-row-end:5}
+ #record,#release,#futari{grid-template-rows:1fr auto auto 1fr}
+ #record{grid-template-rows:1fr auto 1fr}
+ #record .eyebrow,#release .eyebrow,#futari .eyebrow{align-self:end}
+ #futari .btn{align-self:start}
+ #deco{grid-template-columns:39% 56%;column-gap:5%;padding-right:3vw}
+ #deco h2{font-size:min(2.92vw,42px)}
+ #deco .note{grid-column:2;grid-row:6}
+ .deco{grid-template-columns:1.5fr 1fr;align-self:start}
+ .deco figure:first-child{margin-bottom:9vw}
+ #spark{grid-template-rows:1fr auto 1fr}
+ #pop{grid-row-end:4}
+ #spark .eyebrow{align-self:end}
+ #spark .scenes,#spark>.note{grid-column:1/-1}
+ .scenes li{display:grid;grid-template-columns:42% 58%;align-items:baseline;padding-left:85px}
+ .scenes h3{font-size:24px}
+ .idea{display:grid;grid-template-columns:26% 68%;column-gap:6%}
+ .idea>*{grid-column:2}
+ .idea .art,.idea .photo{grid-area:1/1/5/2;justify-self:center;align-self:center}
+ #movie{grid-template-columns:53% 40%;column-gap:7%}
+ #movie #mv{grid-row-end:5}
+ #movie .note+p,#movie ul,#movie .note:last-child{grid-column:1/-1}
+ #movie ul{display:grid;grid-template-columns:1fr 1fr;gap:6%}
+ #together{grid-template-columns:35% 58%;column-gap:7%}
+ .together{grid-row-end:4}
+}
+@media(max-width:959px){
+ .invite{display:flex;flex-direction:column;padding:42px 0 0}
+ .title{display:contents}
+ .crest{width:70px;margin-bottom:18px}
+ .to{font-size:16px;gap:10px}
+ .to:before,.to:after{width:20px}
+ h1{font-size:clamp(30px,9.45vw,54px);margin:20px 0 12px}
+ p.sub{font-size:clamp(16px,4.5vw,20px);letter-spacing:.035em}
+ .hero{width:94%;margin:42px 0 0 auto}
+ .hero img,.hero:before{border-radius:31vw 0 0 0}
+ .hero:before{inset:-8px 0 36px -8px}
+ .hero figcaption{font-size:14.5px;letter-spacing:0}
+ .cover .btn{order:1;margin:26px auto 0}
+ .grass{width:22%;bottom:auto;top:195px;left:-7%}
+ .lead{font-size:17px;padding:46px 6.4vw 72px}
+ section{padding-inline:max(6.4vw,(100vw - 640px)/2)}
+ section .photo{margin:32px auto}
+ .record b{width:5em;font-size:17px}
+ .record li{letter-spacing:0}
+ #record h2,#futari h2{font-size:clamp(23px,6.45vw,36px)}
+ #record .photo{margin-bottom:0}
+ .deco{display:block;margin:36px 0}
+ .deco figure:first-child{margin-left:-6.4vw}
+ .deco figure:first-child figcaption{padding-left:6.4vw}
+ .deco figure+figure{width:76%;margin:30px 0 0 auto}
+ #release .photo{margin-inline:-6.4vw}
+ #release figcaption{padding-inline:6.4vw}
+ .scenes li,.together p{padding-left:0}
+ .scenes li:before,.together p:before{position:static;display:block;font-size:22px;margin-bottom:8px}
+ .art{float:right;width:62px}
+ .idea h3{clear:both}
+ .btn{margin-inline:auto}
+ .closing br:first-child{display:none}
+ .sign br:first-child{display:initial}
+}
+@media(prefers-reduced-motion:reduce){#popBtn span,#pop .note{display:none}#popBtn{pointer-events:none}.petal{display:none}*{transition:none!important}}
+@media(min-width:960px){
+ #deco .deco,#together .together{grid-column:2}
+ #deco{grid-template-rows:auto auto auto auto 1fr}
+ #deco .deco{grid-row:1/6}
+ #together{grid-template-rows:auto auto 1fr}
+ #together .together{grid-row:1/4}
+ #record,#spark,#futari,#release{grid-template-rows:auto auto auto}
+ #record .record{align-self:start}
+ .grass{width:min(11vw,180px)}
+ .title{padding-bottom:40px}
+}
+@media(max-width:959px){
+ .grass{top:6px;left:-12px;width:72px;opacity:.65}
+ .petal:nth-of-type(2n){left:92%}
+ .petal:nth-of-type(2n+1){left:1%}
+ .petal:last-of-type{display:none}
+ .to,p.sub{font-size:17px}
+}
+.cover>.btn{margin:0 auto 84px}
+.lead{padding-bottom:0;margin-bottom:36px}
+@media(min-width:960px){
+ #record,#spark{grid-template-rows:1fr min-content 1fr}
+ #release,#futari{grid-template-rows:1fr min-content min-content 1fr}
+ .crest{width:108px;margin-bottom:34px}
+ h1{margin:34px 0 24px}
+}
 
-/* 表紙 */
-.cover{text-align:center;padding:52px 24px 36px}
-.cover .to{font-family:var(--serif);font-size:16px;color:var(--muted);margin:0 0 22px;letter-spacing:.08em}
-.cover h1{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.55;margin:0 0 10px;letter-spacing:.04em}
-.cover h1 .shop{display:block;font-size:34px;letter-spacing:.06em;margin-bottom:4px}
-.cover .sub{font-family:var(--serif);color:var(--gold);letter-spacing:.2em;font-size:15px;margin:0 0 26px}
-.cover .hero{max-width:360px;margin:0 auto 18px;border-radius:3px;overflow:hidden}
-.cover .lead{text-align:left;max-width:520px;margin:0 auto}
-
-
-.tag{display:inline-block;font-family:var(--serif);font-weight:600;font-size:15px;color:#fff;background:var(--gold);border-radius:2px;padding:0 10px;margin-bottom:4px;letter-spacing:.08em}
-
-
-
-
-
-/* ご要望フォーム */
-.form fieldset{border:0;margin:0 0 22px;padding:0}
-.form legend{font-weight:700;margin:0 0 8px;padding:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{position:relative}
-.chips input{position:absolute;opacity:0;inset:0}
-.chips span{display:inline-block;min-height:44px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;line-height:1.5;cursor:pointer}
-.chips input:checked + span{border-color:var(--gold);background:var(--gold);color:#fff}
-.chips input:focus-visible + span{outline:2px solid var(--blue);outline-offset:2px}
-.form textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:4px;padding:10px 12px;font-size:17px}
-.preview{white-space:pre-wrap;background:var(--bg);border:1px dashed var(--line);border-radius:4px;padding:12px 14px;font-size:15px;line-height:1.7;margin:0 0 14px}
-.btn{display:block;width:100%;text-align:center;text-decoration:none;border:0;border-radius:999px;padding:15px 18px;font-weight:700;font-size:17px;cursor:pointer}
-.btn.line{background:var(--line-green);color:#fff;margin-bottom:10px}
-.btn.sub{background:#fff;border:1px solid var(--line);color:var(--ink)}
-.copied{font-size:14.5px;color:var(--line-green);text-align:center;min-height:1.6em;margin:6px 0 0}
-
-.closing{text-align:center}
-.closing .sign{font-family:var(--serif);margin-top:18px;line-height:1.9}
-footer{text-align:center;font-size:14px;color:var(--muted);margin:0 0 40px}
-
-.idea{border-top:1px solid var(--line);padding:22px 0 12px}
-.idea:first-of-type{border-top:0;padding-top:4px}
-.state{white-space:nowrap}
-.idea .art{float:right;width:84px;margin:0 0 8px 14px}
-.idea .art svg{width:100%;height:auto;display:block}
-.idea::after{content:"";display:block;clear:both}
-.state{display:inline-block;font-size:14px;line-height:1.5;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:1px 12px;margin:0 0 8px}
-.photo{margin:0 0 18px}.photo img{width:100%;border-radius:3px}.photo figcaption{font-size:14.5px;color:var(--muted);line-height:1.6;padding-top:6px}
-.deco{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 12px}.deco figure{margin:0}.deco img{width:100%;border-radius:3px}.deco figcaption{font-size:14.5px;color:var(--muted);line-height:1.55;padding-top:5px}
-.together{background:var(--blue-soft);border-radius:4px;padding:20px 20px 8px;margin:0 0 14px}
-.plain{margin:0 0 14px;padding-left:1.2em}.plain li{margin:0 0 6px}
+/* 金継ぎ: 言葉の途中で折らない・文字の段をそろえる */
+p,li,figcaption,h3,legend{word-break:auto-phrase}
+figcaption,.photo figcaption,.deco figcaption,.hero figcaption,.eyebrow,.note{font-size:15px!important}
+@media(min-width:760px){section>h2,section h2{font-size:36px!important}}
+.cover .to,.cover .sub,.cover .lead p{font-size:17px!important}
+.record b{font-size:17px!important}
+.form legend,#together b{font-size:20px!important}
+.closing>p:not(.sign){font-size:20px!important}
 </style>
 </head>
 <body>
 <main class="paper">
   <header class="cover">
-    <p class="to">ラシュレディアコートさまへ</p>
-    <h1>春からのお式に、<br>バルーンの演出を</h1>
-    <p class="sub">演出のご提案</p>
-    <figure class="hero"><img src="img/hero.jpg" alt="天井いっぱいに浮かぶ、黄色・クリーム色・白のバルーン" width="1000" height="1113"><figcaption class="note" style="margin-top:8px">2026年11月28日のお式にお届けしたバルーン。朝のアトリエにて</figcaption></figure>
-    <div class="lead">
-      <p>いつも大切なお式の演出をお任せいただき、ありがとうございます。</p>
-      <p>この夏から秋にかけて、リングリレー、ジェンダーリビールバルーン、そして3回のバルーンリリースに、バルーンをお届けしました。</p>
-      <p>春に向けて、これからご一緒できそうなことをまとめました。気になるものがひとつでもあれば、お聞かせください。</p>
+    <div class="invite"><svg class="grass" viewBox="0 0 165 290" aria-hidden="true" stroke="currentColor" fill="none">
+<defs><g id="plume"><path d="M0 300Q-4 121 0 0"/><path stroke-width=".55" d="M-1 53.6q4.1 -21 4.1 -36"/><path stroke-width=".55" d="M-1 82.9q-4.9 -21 -4.9 -24"/><path stroke-width=".55" d="M-1 73.6q12.8 -21 12.8 -49"/><path stroke-width=".55" d="M-1 144.8q-2.3 -21 -2.3 -40"/><path stroke-width=".55" d="M-1 89.9q6.8 -21 6.8 -29"/><path stroke-width=".55" d="M-1 125.1q-5.1 -21 -5.1 -24"/><path stroke-width=".55" d="M-1 125.3q9.3 -21 9.3 -49"/><path stroke-width=".55" d="M-1 57.9q-4.9 -21 -4.9 -33"/><path stroke-width=".55" d="M-1 100.9q11.0 -21 11.0 -35"/><path stroke-width=".55" d="M-1 35.5q-6.0 -21 -6.0 -45"/><path stroke-width=".55" d="M-1 71.9q6.3 -21 6.3 -31"/><path stroke-width=".55" d="M-1 82.3q-4.9 -21 -4.9 -41"/><path stroke-width=".55" d="M-1 126.7q3.1 -21 3.1 -33"/><path stroke-width=".55" d="M-1 94.3q-12.7 -21 -12.7 -48"/><path stroke-width=".55" d="M-1 86.5q8.1 -21 8.1 -43"/><path stroke-width=".55" d="M-1 59.9q-7.5 -21 -7.5 -31"/><path stroke-width=".55" d="M-1 61.9q10.9 -21 10.9 -25"/><path stroke-width=".55" d="M-1 34.8q-5.1 -21 -5.1 -32"/><path stroke-width=".55" d="M-1 87.8q10.5 -21 10.5 -46"/><path stroke-width=".55" d="M-1 66.5q-13.0 -21 -13.0 -30"/><path stroke-width=".55" d="M-1 33.0q7.4 -21 7.4 -44"/><path stroke-width=".55" d="M-1 101.6q-6.5 -21 -6.5 -35"/><path stroke-width=".55" d="M-1 77.7q9.8 -21 9.8 -44"/><path stroke-width=".55" d="M-1 92.6q-13.0 -21 -13.0 -27"/><path stroke-width=".55" d="M-1 126.6q8.4 -21 8.4 -32"/><path stroke-width=".55" d="M-1 117.6q-8.6 -21 -8.6 -31"/><path stroke-width=".55" d="M-1 39.8q8.8 -21 8.8 -33"/><path stroke-width=".55" d="M-1 80.5q-4.4 -21 -4.4 -46"/><path stroke-width=".55" d="M-1 35.0q8.1 -21 8.1 -33"/><path stroke-width=".55" d="M-1 113.9q-12.0 -21 -12.0 -24"/><path stroke-width=".55" d="M-1 64.1q6.6 -21 6.6 -28"/><path stroke-width=".55" d="M-1 118.8q-6.8 -21 -6.8 -43"/><path stroke-width=".55" d="M-1 107.3q4.5 -21 4.5 -43"/><path stroke-width=".55" d="M-1 48.2q-6.5 -21 -6.5 -28"/><path stroke-width=".55" d="M-1 55.3q8.4 -21 8.4 -29"/><path stroke-width=".55" d="M-1 65.1q-3.8 -21 -3.8 -25"/><path stroke-width=".55" d="M-1 80.0q7.6 -21 7.6 -49"/><path stroke-width=".55" d="M-1 68.9q-6.5 -21 -6.5 -27"/><path stroke-width=".55" d="M-1 78.2q6.0 -21 6.0 -30"/><path stroke-width=".55" d="M-1 38.7q-3.0 -21 -3.0 -47"/><path stroke-width=".55" d="M-1 45.4q7.9 -21 7.9 -28"/><path stroke-width=".55" d="M-1 98.4q-9.3 -21 -9.3 -42"/><path stroke-width=".55" d="M-1 55.1q11.7 -21 11.7 -27"/><path stroke-width=".55" d="M-1 126.0q-5.3 -21 -5.3 -37"/><path stroke-width=".55" d="M-1 103.8q5.7 -21 5.7 -30"/><path stroke-width=".55" d="M-1 54.3q-6.7 -21 -6.7 -25"/><path stroke-width=".55" d="M-1 51.5q6.8 -21 6.8 -44"/><path stroke-width=".55" d="M-1 132.6q-8.3 -21 -8.3 -39"/><path stroke-width=".55" d="M-1 47.7q3.3 -21 3.3 -32"/><path stroke-width=".55" d="M-1 54.3q-5.1 -21 -5.1 -31"/><path stroke-width=".55" d="M-1 75.5q6.5 -21 6.5 -34"/><path stroke-width=".55" d="M-1 31.2q-7.1 -21 -7.1 -42"/><path stroke-width=".55" d="M-1 39.1q6.3 -21 6.3 -44"/><path stroke-width=".55" d="M-1 104.1q-11.3 -21 -11.3 -47"/><path stroke-width=".55" d="M-1 29.9q4.1 -21 4.1 -37"/><path stroke-width=".55" d="M-1 50.5q-10.1 -21 -10.1 -29"/><path stroke-width=".55" d="M-1 65.7q9.8 -21 9.8 -49"/><path stroke-width=".55" d="M-1 134.0q-4.7 -21 -4.7 -37"/><path stroke-width=".55" d="M-1 88.9q10.5 -21 10.5 -45"/><path stroke-width=".55" d="M-1 121.9q-6.0 -21 -6.0 -36"/><path stroke-width=".55" d="M-1 140.7q2.7 -21 2.7 -32"/><path stroke-width=".55" d="M-1 141.4q-5.9 -21 -5.9 -25"/><path stroke-width=".55" d="M-1 72.8q9.9 -21 9.9 -48"/><path stroke-width=".55" d="M-1 142.2q-5.8 -21 -5.8 -25"/><path stroke-width=".55" d="M-1 130.3q7.7 -21 7.7 -38"/><path stroke-width=".55" d="M-1 93.9q-11.4 -21 -11.4 -36"/><path stroke-width=".55" d="M-1 51.4q3.2 -21 3.2 -29"/><path stroke-width=".55" d="M-1 26.6q-5.9 -21 -5.9 -27"/><path stroke-width=".55" d="M-1 72.9q11.3 -21 11.3 -36"/><path stroke-width=".55" d="M-1 131.2q-6.6 -21 -6.6 -30"/><path stroke-width=".55" d="M-1 44.6q7.3 -21 7.3 -41"/><path stroke-width=".55" d="M-1 118.6q-7.3 -21 -7.3 -40"/><path stroke-width=".55" d="M-1 78.2q4.7 -21 4.7 -46"/><path stroke-width=".55" d="M-1 96.9q-8.7 -21 -8.7 -32"/><path stroke-width=".55" d="M-1 98.6q5.3 -21 5.3 -35"/><path stroke-width=".55" d="M-1 34.6q-7.5 -21 -7.5 -24"/><path stroke-width=".55" d="M-1 60.9q6.7 -21 6.7 -26"/><path stroke-width=".55" d="M-1 35.3q-5.6 -21 -5.6 -36"/><path stroke-width=".55" d="M-1 49.8q10.8 -21 10.8 -36"/><path stroke-width=".55" d="M-1 53.3q-7.3 -21 -7.3 -36"/><path stroke-width=".55" d="M-1 36.5q3.2 -21 3.2 -43"/><path stroke-width=".55" d="M-1 121.6q-6.2 -21 -6.2 -37"/><path stroke-width=".55" d="M-1 75.3q10.9 -21 10.9 -38"/><path stroke-width=".55" d="M-1 33.1q-7.2 -21 -7.2 -30"/><path stroke-width=".55" d="M-1 102.1q12.8 -21 12.8 -39"/><path stroke-width=".55" d="M-1 76.1q-11.8 -21 -11.8 -29"/><path stroke-width=".55" d="M-1 70.0q5.4 -21 5.4 -46"/><path stroke-width=".55" d="M-1 43.1q-6.3 -21 -6.3 -34"/><path stroke-width=".55" d="M-1 56.3q11.7 -21 11.7 -24"/><path stroke-width=".55" d="M-1 111.0q-3.7 -21 -3.7 -33"/><path stroke-width=".55" d="M-1 39.6q3.4 -21 3.4 -49"/><path stroke-width=".55" d="M-1 111.6q-8.0 -21 -8.0 -26"/><path stroke-width=".55" d="M-1 88.0q8.1 -21 8.1 -33"/><path stroke-width=".55" d="M-1 68.2q-11.0 -21 -11.0 -44"/><path stroke-width=".55" d="M-1 25.2q2.0 -21 2.0 -34"/><path stroke-width=".55" d="M-1 90.8q-13.1 -21 -13.1 -49"/><path stroke-width=".55" d="M-1 135.3q4.5 -21 4.5 -40"/><path stroke-width=".55" d="M-1 120.2q-8.4 -21 -8.4 -38"/><path stroke-width=".55" d="M-1 72.4q6.3 -21 6.3 -43"/><path stroke-width=".55" d="M-1 68.8q-10.1 -21 -10.1 -28"/><path stroke-width=".55" d="M-1 77.4q9.9 -21 9.9 -45"/><path stroke-width=".55" d="M-1 122.9q-4.6 -21 -4.6 -35"/><path stroke-width=".55" d="M-1 48.9q9.2 -21 9.2 -45"/><path stroke-width=".55" d="M-1 100.1q-4.8 -21 -4.8 -36"/><path stroke-width=".55" d="M-1 103.1q12.5 -21 12.5 -34"/><path stroke-width=".55" d="M-1 104.2q-6.9 -21 -6.9 -33"/><path stroke-width=".55" d="M-1 131.9q6.9 -21 6.9 -40"/><path stroke-width=".55" d="M-1 139.9q-7.1 -21 -7.1 -49"/><path stroke-width=".55" d="M-1 68.4q11.5 -21 11.5 -27"/><path stroke-width=".55" d="M-1 44.2q-7.0 -21 -7.0 -39"/><path stroke-width=".55" d="M-1 105.0q13.2 -21 13.2 -26"/><path stroke-width=".55" d="M-1 117.0q-11.7 -21 -11.7 -27"/><path stroke-width=".55" d="M-1 45.8q6.5 -21 6.5 -47"/><path stroke-width=".55" d="M-1 51.9q-9.6 -21 -9.6 -45"/><path stroke-width=".55" d="M-1 61.6q11.9 -21 11.9 -36"/><path stroke-width=".55" d="M-1 131.6q-4.4 -21 -4.4 -39"/><path stroke-width=".55" d="M-1 110.1q6.5 -21 6.5 -31"/><path stroke-width=".55" d="M-1 115.2q-8.2 -21 -8.2 -40"/><path stroke-width=".55" d="M-1 145.6q6.4 -21 6.4 -36"/><path stroke-width=".55" d="M-1 86.3q-13.7 -21 -13.7 -34"/><path stroke-width=".55" d="M-1 59.3q7.1 -21 7.1 -24"/><path stroke-width=".55" d="M-1 55.4q-10.9 -21 -10.9 -38"/><path stroke-width=".55" d="M-1 108.9q9.4 -21 9.4 -35"/><path stroke-width=".55" d="M-1 73.9q-7.7 -21 -7.7 -24"/><path stroke-width=".55" d="M-1 43.9q3.3 -21 3.3 -44"/><path stroke-width=".55" d="M-1 136.3q-6.3 -21 -6.3 -33"/><path stroke-width=".55" d="M-1 135.1q7.4 -21 7.4 -39"/><path stroke-width=".55" d="M-1 51.9q-10.7 -21 -10.7 -43"/><path stroke-width=".55" d="M-1 119.1q4.6 -21 4.6 -31"/><path stroke-width=".55" d="M-1 33.4q-3.0 -21 -3.0 -25"/><path stroke-width=".55" d="M-1 44.8q8.6 -21 8.6 -45"/><path stroke-width=".55" d="M-1 100.1q-10.8 -21 -10.8 -41"/><path stroke-width=".55" d="M-1 56.7q7.9 -21 7.9 -29"/><path stroke-width=".55" d="M-1 115.9q-5.2 -21 -5.2 -34"/><path stroke-width=".55" d="M-1 34.9q4.0 -21 4.0 -44"/><path stroke-width=".55" d="M-1 60.0q-11.4 -21 -11.4 -46"/><path stroke-width=".55" d="M-1 45.9q4.0 -21 4.0 -37"/><path stroke-width=".55" d="M-1 140.3q-7.3 -21 -7.3 -47"/><path stroke-width=".55" d="M-1 34.8q4.5 -21 4.5 -24"/><path stroke-width=".55" d="M-1 112.6q-8.5 -21 -8.5 -40"/><path stroke-width=".55" d="M-1 74.8q6.0 -21 6.0 -33"/><path stroke-width=".55" d="M-1 83.6q-4.7 -21 -4.7 -29"/><path stroke-width=".55" d="M-1 44.8q9.3 -21 9.3 -40"/><path stroke-width=".55" d="M-1 72.4q-10.4 -21 -10.4 -36"/><path stroke-width=".55" d="M-1 64.7q7.2 -21 7.2 -37"/><path stroke-width=".55" d="M-1 143.6q-3.5 -21 -3.5 -45"/><path stroke-width=".55" d="M-1 27.3q6.4 -21 6.4 -28"/><path stroke-width=".55" d="M-1 35.4q-3.1 -21 -3.1 -43"/><path stroke-width=".55" d="M-1 124.6q4.9 -21 4.9 -41"/><path stroke-width=".55" d="M-1 26.0q-5.9 -21 -5.9 -41"/><path stroke-width=".55" d="M-1 47.4q9.3 -21 9.3 -47"/><path stroke-width=".55" d="M-1 110.5q-12.0 -21 -12.0 -46"/><path stroke-width=".55" d="M-1 70.9q12.0 -21 12.0 -40"/><path stroke-width=".55" d="M-1 96.1q-5.0 -21 -5.0 -43"/></g></defs><use href="#plume" transform="translate(34 20) rotate(9)"/><use href="#plume" transform="translate(92 77) rotate(23)"/><use href="#plume" transform="translate(142 148) rotate(44)"/><path d="M15 290Q77 198 162 200M27 292Q55 245 143 240M1 290Q50 208 3 77"/></svg><i aria-hidden="true" class="petal" style="--x:5%;--delay:-10s"></i><i aria-hidden="true" class="petal" style="--x:38%;--delay:-14s"></i><i aria-hidden="true" class="petal" style="--x:40%;--delay:-3s"></i><i aria-hidden="true" class="petal" style="--x:10%;--delay:-13s"></i><i aria-hidden="true" class="petal" style="--x:3%;--delay:-6s"></i><div class="title"><svg class="crest" viewBox="0 0 110 108" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round">
+<path d="M55 46Q55 74 54 79M31 60Q50 71 54 79Q64 66 78 58M54 79C24 54 32 95 54 79C82 53 80 93 54 79C46 85 57 98 38 102M54 79C67 86 52 94 69 99"/>
+<g id="bud"><path d="M55 44C37 42 29 3 55 3S73 42 55 44L52 47H58Z"/><path d="M43 19Q44 11 51 9"/></g>
+<use href="#bud" transform="translate(31 58) rotate(-24) scale(.89) translate(-55 -44)"/>
+<use href="#bud" transform="translate(78 56) rotate(26) scale(.91) translate(-55 -44)"/>
+<path d="M15 8v12m-5-6h10M96 60v9m-4-4h8M87 4v9m-4-4h8"/></svg><p class="to">ラシュレディアコートさまへ</p>
+    <h1>会場の美しさに、<br><span>バルーンの驚きを</span></h1>
+    <p class="sub">春からのお式に向けた、演出のご提案</p>
+</div>
+    <figure class="hero"><img src="img/deco_room.jpg" alt="ラシュレディアコートの会場に設置した、赤・白・ゴールドのバルーンとパンパスグラスの装飾" width="1200" height="900"><figcaption>2026年2月、ラシュレディアコートさまの会場で</figcaption></figure>
+    </div><div class="lead">
+      <p>いつも大切なお式の演出をお任せいただき、<span style="display:inline-block">ありがとうございます。</span></p>
+      <p>バルーンをお届けするだけでなく、おふたりに喜んでいただける場面を、一緒に考えていけたら。そんな思いで、春に向けたご提案をまとめました。</p>
+      <p>まずは、ブライダルフェアなどでのお試しからご一緒できたらうれしいです。</p>
     </div>
+    <a class="btn sub" href="#order">気になるものを選ぶ</a>
   </header>
-  <div class="rule"></div>
+
+  <section id="record">
+    <p class="eyebrow">これまでのこと</p>
+    <h2>2026年、ご一緒できたこと</h2>
+    <ol class="record">
+      <li><b>2月</b><span>会場の装飾</span></li>
+      <li><b>7月</b><span>リングリレー</span></li>
+      <li><b>8月</b><span>ジェンダーリビールバルーン</span></li>
+      <li><b>9月・11月</b><span>バルーンリリース(3回)</span></li>
+    </ol>
+    <figure class="photo"><img src="img/hero.jpg" alt="天井いっぱいに浮かぶ、黄色・クリーム色・白のバルーン" loading="lazy" width="1000" height="1113"><figcaption>11月28日のお式にお届けしたバルーン。朝のアトリエにて</figcaption></figure>
+  </section>
+
+  <section id="deco">
+    <p class="eyebrow">会場の装飾</p>
+    <h2>会場の花材と合わせる、<br>コラボの装飾</h2>
+    <p>2月のお式では、ラシュレディアコートさまにパンパスグラスなどをお貸しいただき、バルーンと合わせた装飾をお作りしました。その節は、<span style="display:inline-block">ありがとうございました。</span></p>
+    <p>会場の花材や備品と、フェアリーバルーンのバルーン。<b>ふたつを合わせたコラボの装飾</b>を、これからのおふたりにも一緒にご提案できたらうれしいです。</p>
+    <p>高砂、受付、フォトスポットなど、場所や雰囲気に合わせてお作りします。</p>
+    <div class="deco">
+      <figure><img src="img/deco_main.jpg" alt="同じ装飾を正面から見たところ" loading="lazy" width="1000" height="1333"><figcaption>おふたりの写真の背景にも</figcaption></figure>
+      <figure><img src="img/making.jpg" alt="作り手の洋美が、会場でバルーンを仕上げているところ" loading="lazy" width="900" height="1200"><figcaption>会場での仕上げの様子</figcaption></figure>
+    </div>
+    <p class="note">写真は、実際のお式の装飾です。ご希望があれば、会場のお写真をもとに完成イメージをお作りします。</p>
+  </section>
+
+  <section id="spark">
+    <p class="eyebrow">スパークバルーン</p>
+    <h2>割れた瞬間に、<br>会場の景色が変わる</h2>
+    <p>スパークバルーンは、大きなバルーンを割って、中に入れたものを一気に広げる演出です。何を入れるか、いつ割るかで、まったく違う場面になります。</p>
+    <div id="pop"><button type="button" id="popBtn"><svg id="orb" aria-hidden="true" viewBox="0 0 400 431">
+<defs>
+<radialGradient id="film" cx=".46" cy=".45" r=".55"><stop stop-color="#fff" stop-opacity=".04"/><stop offset=".72" stop-color="#fff4ec" stop-opacity=".12"/><stop offset=".94" stop-color="#ffefcb" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity=".78"/></radialGradient>
+<linearGradient id="glint" x2="0" y2="1"><stop stop-color="white" stop-opacity=".87"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><radialGradient id="c0" cx=".32" cy=".23" r=".81"><stop stop-color="#ff968d"/><stop offset=".55" stop-color="#c9243a"/><stop offset=".9" stop-color="#730923"/><stop offset="1" stop-color="#c9243a"/></radialGradient><radialGradient id="c1" cx=".32" cy=".23" r=".81"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#fff8ed"/><stop offset=".9" stop-color="#cbb7aa"/><stop offset="1" stop-color="#fff8ed"/></radialGradient><radialGradient id="c2" cx=".32" cy=".23" r=".81"><stop stop-color="#ffefae"/><stop offset=".55" stop-color="#d8a450"/><stop offset=".9" stop-color="#956125"/><stop offset="1" stop-color="#d8a450"/></radialGradient><radialGradient id="c3" cx=".32" cy=".23" r=".81"><stop stop-color="#fff0ef"/><stop offset=".55" stop-color="#f3bcc1"/><stop offset=".9" stop-color="#c57e81"/><stop offset="1" stop-color="#f3bcc1"/></radialGradient></defs><circle cx="200" cy="194" r="181" fill="url(#film)" stroke="#fff1da" stroke-width="1.6"/><g transform="translate(137 114) rotate(5) scale(0.86)"><path d="M0 55l-6 7h12Z" fill="url(#c1)"/><ellipse rx="50" ry="56" fill="url(#c1)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(206 96) rotate(-1) scale(0.76)"><path d="M0 55l-6 7h12Z" fill="url(#c2)"/><ellipse rx="50" ry="56" fill="url(#c2)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(275 120) rotate(12) scale(0.84)"><path d="M0 55l-6 7h12Z" fill="url(#c0)"/><ellipse rx="50" ry="56" fill="url(#c0)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(89 179) rotate(36) scale(0.78)"><path d="M0 55l-6 7h12Z" fill="url(#c2)"/><ellipse rx="50" ry="56" fill="url(#c2)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(170 176) rotate(-36) scale(0.96)"><path d="M0 55l-6 7h12Z" fill="url(#c3)"/><ellipse rx="50" ry="56" fill="url(#c3)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(307 190) rotate(-13) scale(0.84)"><path d="M0 55l-6 7h12Z" fill="url(#c1)"/><ellipse rx="50" ry="56" fill="url(#c1)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(111 256) rotate(-8) scale(0.88)"><path d="M0 55l-6 7h12Z" fill="url(#c0)"/><ellipse rx="50" ry="56" fill="url(#c0)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(272 261) rotate(34) scale(0.94)"><path d="M0 55l-6 7h12Z" fill="url(#c3)"/><ellipse rx="50" ry="56" fill="url(#c3)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(185 305) rotate(35) scale(0.88)"><path d="M0 55l-6 7h12Z" fill="url(#c2)"/><ellipse rx="50" ry="56" fill="url(#c2)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(236 187) rotate(-1) scale(0.96)"><path d="M0 55l-6 7h12Z" fill="url(#c0)"/><ellipse rx="50" ry="56" fill="url(#c0)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(173 237) rotate(21) scale(0.86)"><path d="M0 55l-6 7h12Z" fill="url(#c1)"/><ellipse rx="50" ry="56" fill="url(#c1)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><g transform="translate(246 300) rotate(3) scale(0.62)"><path d="M0 55l-6 7h12Z" fill="url(#c1)"/><ellipse rx="50" ry="56" fill="url(#c1)"/><ellipse cx="-25" cy="-30" rx="7" ry="15" fill="url(#glint)" transform="rotate(36 -25 -30)"/></g><circle cx="200" cy="194" r="177" fill="url(#film)" opacity=".42"/>
+<path fill="url(#glint)" d="M37 168Q60 50 178 29Q80 73 65 176ZM272 42Q342 80 353 158Q321 79 272 42Z"/>
+<path fill="none" stroke="#fff" stroke-width="4" opacity=".58" stroke-linecap="round" d="M365 218Q358 274 309 321M73 99Q86 79 109 65"/>
+<path fill="#f3d5ab" d="M200 373l-10 14q10 4 20 0Z"/>
+<path stroke="#edd09e" stroke-width="2" fill="none" d="M200 379C148 346 151 403 200 379C250 347 247 402 200 379Q175 389 171 426M200 379Q221 391 229 417"/></svg><span>バルーンを押してみてください</span></button><p class="note">画面の演出はイメージです。音は出ません。</p></div>
+    <p>たとえば、こんな場面を考えています。</p>
+    <ol class="scenes">
+      <li><h3>花びらが舞う</h3><p>春は桜、冬は雪に見立てた花びらを。季節を会場に呼び込みます。</p></li>
+      <li><h3>テーブルごとに、ぽん</h3><p>お色直しのあと、おふたりが各テーブルを回って順番に。最後はメインテーブルで。</p></li>
+      <li><h3>頭の上から、降りそそぐ</h3><p>おふたりの頭上から、小さなバルーンがこぼれ落ちます。</p></li>
+      <li><h3>ゲストへの手紙が出てくる</h3><p>中に小さなメッセージを。ゲストが手に取って、自分あての言葉を見つけます。</p></li>
+      <li><h3>当たりのバルーンを探す</h3><p>一つだけ色のちがうバルーンを。拾った方に、おふたりからの贈りものを。</p></li>
+      <li><h3>赤ちゃんの性別を知らせる</h3><p>ジェンダーリビールと組み合わせて。割れた瞬間の色で、みなさまにお披露目します。</p></li>
+    </ol>
+    <p class="note">これからご一緒に作っていきたい新しい演出で、お式の本番ではまだ行っていません。</p>
+      <p class="note">音、赤ちゃんやご年配の方への心づかい、取り付け、片づけは、会場で一度お試しして確かめてからご案内します。</p>
+  </section>
 
   <section id="release">
-    <p class="eyebrow">BALLOON RELEASE</p>
+    <p class="eyebrow">バルーンリリース</p>
     <h2>バルーンリリースを、<br>春からまた</h2>
     <figure class="photo"><img src="img/release.jpg" alt="白・クリーム色・黄色のバルーンを下から見上げた写真" loading="lazy" width="1000" height="1164"><figcaption>ホワイト・ハニーイエロー・ピーチブラッシュの3色で(11月28日のお式)</figcaption></figure>
     <p>寒さと風の強い冬は、外でのリリースが難しい季節です。暖かくなる春のお式から、またお手伝いさせてください。</p>
@@ -126,48 +321,49 @@ footer{text-align:center;font-size:14px;color:var(--muted);margin:0 0 40px}
   </section>
 
   <section id="ideas">
-    <p class="eyebrow">IDEAS</p>
+    <p class="eyebrow">演出</p>
     <h2>お式の中で楽しむ演出</h2>
-    <div class="idea"><div class="art"><svg viewBox="0 0 92 92" aria-hidden="true" fill="none" stroke="#7d5f30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M46 60c-14 0-24-11-24-25S32 10 46 10s24 11 24 25-10 25-24 25z"/><path d="M46 60l-3 5h6z"/><path d="M46 65c0 8-4 10-2 20"/><circle cx="39" cy="30" r="5" fill="#f3c6cf"/><circle cx="53" cy="28" r="5" fill="#c5dcea"/><circle cx="46" cy="41" r="5" fill="#f3c6cf"/><circle cx="58" cy="41" r="4" fill="#c5dcea"/><circle cx="34" cy="42" r="4" fill="#c5dcea"/></svg></div><span class="state">8月にお届けしました</span><h3>ジェンダーリビールバルーン</h3>
-      <p>赤ちゃんの性別を、バルーンの色でゲストの皆さまと一緒に知る演出です。赤ちゃんを迎えるおふたりから「お披露目もしたい」というご希望があったときに、選択肢のひとつとしてご案内いただけたらうれしいです。</p>
-      <p class="note">性別をおふたりにも当日まで内緒にする場合は、どなたからうかがうかを先に決めて進めます。</p></div>
     <div class="idea"><div class="art"><svg viewBox="0 0 92 92" aria-hidden="true" fill="none" stroke="#7d5f30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M46 46c-11 0-18-9-18-19S35 8 46 8s18 9 18 19-7 19-18 19z" fill="#fdf0cf"/><path d="M46 46l-3 4h6z"/><path d="M46 50v15"/><circle cx="41" cy="75" r="9"/><circle cx="52" cy="75" r="9"/></svg></div><span class="state">7月にお届けしました</span><h3>リングリレー</h3>
-      <p>結婚指輪を、バルーンと一緒に届ける演出です。新婦さまから新郎さまへ、指輪をお渡しする場面などに。7月のお式には、ヘリウムバルーン20個と大きな透明バルーン1個をお届けしました。</p></div>
-    <div class="idea"><div class="art"><svg viewBox="0 0 92 92" aria-hidden="true" fill="none" stroke="#7d5f30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="46" cy="44" r="17" stroke-dasharray="7 6"/><path d="M46 18V8M46 80V70M20 44H10M82 44H72M28 26l-7-7M71 69l-7-7M64 26l7-7M21 69l7-7"/><circle cx="40" cy="40" r="4" fill="#fbdc82"/><circle cx="52" cy="42" r="4" fill="#f6cdb6"/><circle cx="45" cy="51" r="4" fill="#fff"/></svg></div><span class="state">これからの新しい演出</span><h3>スパークバルーン</h3>
-      <p>大きなバルーンを、離れた場所から合図に合わせて割る演出です。割れる音も出ます。乾杯やケーキ入刀など、ここぞという場面に。</p>
-      <p class="note">お式の本番ではまだ行っていません。会場で一度お試しし、音や片づけを一緒に確かめてからご案内できればと思います。</p></div>
+      <p>結婚指輪を、バルーンと一緒に届ける演出です。</p>
+      <p>指輪がおふたりのもとへ届く場面を、バルーンで彩ります。</p>
+      <p>7月のお式には、ヘリウムバルーン20個と大きな透明バルーン1個をお届けしました。</p></div>
+    <div class="idea"><div class="art"><svg viewBox="0 0 92 92" aria-hidden="true" fill="none" stroke="#7d5f30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M46 60c-14 0-24-11-24-25S32 10 46 10s24 11 24 25-10 25-24 25z"/><path d="M46 60l-3 5h6z"/><path d="M46 65c0 8-4 10-2 20"/><circle cx="39" cy="30" r="5" fill="#f3c6cf"/><circle cx="53" cy="28" r="5" fill="#c5dcea"/><circle cx="46" cy="41" r="5" fill="#f3c6cf"/><circle cx="58" cy="41" r="4" fill="#c5dcea"/><circle cx="34" cy="42" r="4" fill="#c5dcea"/></svg></div><span class="state">8月にお届けしました</span><h3>ジェンダーリビールバルーン</h3>
+      <p>赤ちゃんの性別を、バルーンの色でゲストの皆さまと一緒に知る演出です。</p>
+      <p>赤ちゃんを迎えるおふたりから「お披露目もしたい」というご希望があったときに、選択肢のひとつとしてご案内いただけたらうれしいです。</p>
+      <p class="note">性別をおふたりにも当日まで内緒にする場合は、どなたからうかがうかを先に決めて進めます。</p></div>
     <div class="idea"><span class="state">11月に別のご依頼で</span><h3>余興・サプライズのお手伝い</h3>
-      <figure class="photo" style="max-width:220px"><img src="img/stick.jpg" alt="白いリボンを結んだ、バルーンを割るためのスティック" loading="lazy" width="780" height="767"><figcaption>バルーンを割るためのスティック</figcaption></figure>
-      <p>「弓矢で風船を射抜く場面を作りたい」という結婚式の余興のご相談に、浮かぶバルーンと、合図に合わせて割るためのスティックをご用意しました。お届けの前に、当店でも何度も試しています。おふたりやご友人の「こんなことがしたい」を、お聞かせください。</p>
+      <figure class="photo" style="max-width:220px"><img src="img/stick.jpg" alt="白いリボンを結んだ、バルーンを割るためのスティック" loading="lazy" width="780" height="767"><figcaption>割るためのスティック</figcaption></figure>
+      <p>「弓矢で風船を射抜く場面を作りたい」という結婚式の余興のご相談に、浮かぶバルーンと、合図に合わせて割るためのスティックをご用意しました。</p>
+      <p>お届けの前に、当店でも何度も試しています。</p>
+      <p>おふたりやご友人の「こんなことがしたい」を、お聞かせください。</p>
       <p class="note">道具を使う演出は、会場の決まりを先にうかがってからご用意します。</p></div>
   </section>
 
-  <section id="deco">
-    <p class="eyebrow">DECORATION</p>
-    <h2>会場を彩る、装飾</h2>
-    <p>高砂、受付、フォトスポットなど。布やお花、パンパスグラスと組み合わせて、会場の雰囲気に合わせてお作りします。</p>
-    <figure class="photo"><img src="img/deco_room.jpg" alt="披露宴会場に設置した、赤・白・ゴールドのバルーンとパンパスグラスの装飾" loading="lazy" width="1200" height="900"><figcaption>披露宴会場の装飾。赤・白・ゴールドに、パンパスグラスとお花を合わせて</figcaption></figure>
-    <div class="deco">
-      <figure><img src="img/deco_main.jpg" alt="同じ装飾を正面から見たところ" loading="lazy" width="1000" height="1333"><figcaption>おふたりの写真の背景にも</figcaption></figure>
-      <figure><img src="img/making.jpg" alt="作り手のひろみが、会場でバルーンを仕上げているところ" loading="lazy" width="900" height="1200"><figcaption>会場での仕上げの様子</figcaption></figure>
-    </div>
-    <p class="note">写真は、以前に結婚式で実際にお作りした装飾です。ご希望があれば、会場のお写真をもとに完成イメージをお作りします。</p>
-  </section>
-
   <section id="movie">
-    <p class="eyebrow">COMING SOON</p>
-    <h2>映像とページも、準備中です</h2>
-    <p>バルーンのほかにも、おふたりの思い出を形にするお手伝いを準備しています。ご案内できるようになりましたら、あらためてお知らせします。</p>
+    <p class="eyebrow">映像</p>
+    <h2>おふたりの思い出から、<br>生まれる歌</h2>
+    <p>ご両親との思い出、ふるさとの景色、ラシュレディアコートさまで過ごす一日。おふたりのお話をうかがって、歌詞から作るミュージックビデオです。</p>
+      <p>花嫁の手紙の代わりにも。見本を1本作りました(ご注文の受付は準備中です)。</p>
+    <div id="mv"><video controls playsinline preload="none" poster="img/mv_poster.jpg" src="img/mv_sample.mp4"></video></div>
+    <p class="note">見本の映像です。おふたりは架空の人物で、曲と絵はAIと一緒に作りました。お庭とチャペルは想像で描いたもので、実際の会場とは異なります。ご注文の受付は、準備が整いましたらお知らせします。</p>
+    <p>ほかにも、こんなお手伝いを準備しています。</p>
     <ul class="plain">
-      <li><b>ご両親へ贈るミュージックビデオ</b><br>花嫁の手紙の代わりに、おふたりの写真と歌で、感謝を伝えます</li>
       <li><b>写真のまとめムービー・余興の映像</b><br>いただいたお写真や動画を、1本の映像にまとめます</li>
       <li><b>おふたりのプロフィールページ</b><br>席に置くプロフィールブックを、スマホで見られる1枚のページに</li>
     </ul>
-    <p class="note">お式当日の撮影は行っていません。撮影は、専門のカメラマンさんにお任せするのがいちばんと考えています。</p>
+    <p class="note">お式当日の撮影は、専門のカメラマンさんにお任せしています。</p>
+  </section>
+
+  <section id="futari">
+    <p class="eyebrow">ふたりのこと</p>
+    <h2>つくる洋美と、届ける英治</h2>
+    <figure class="photo"><img src="futari/img/fufu.jpg" alt="垣口英治と洋美" loading="lazy" width="1000" height="840"></figure>
+    <p>バルーンを作るのは洋美、写真や動画、ページで伝えるのは英治。ふたりの仕事と、YouTube「和歌ぱんだ」のことをまとめました。</p>
+    <a class="btn sub" href="futari/">ふたりの紹介を見る</a>
   </section>
 
   <section id="together">
-    <p class="eyebrow">TOGETHER</p>
+    <p class="eyebrow">ご一緒に</p>
     <h2>まずは、お試しから<br>ご一緒に</h2>
     <div class="together">
       <p><b>ブライダルフェアなどで、お試しさせてください</b><br>見学のおふたりに実物を見ていただける場があれば、バルーンの装飾や演出をお持ちします。内容や費用は、フェアに合わせてご相談させてください。</p>
@@ -176,10 +372,9 @@ footer{text-align:center;font-size:14px;color:var(--muted);margin:0 0 40px}
     </div>
     <p class="note">会場の決まり(持ち込み・搬入の時間・火災報知器やスプリンクラーのまわりなど)は、先にうかがってから内容を決めます。お見積書もお出しします。</p>
   </section>
-  <div class="rule" style="margin-top:24px"></div>
 
   <section id="order" class="form">
-    <p class="eyebrow">CONTACT</p>
+    <p class="eyebrow">ご相談</p>
     <h2>気になるものを、教えてください</h2>
     <p>選んでいただくと、お送りいただく文章ができます。「少し話を聞いてみたい」だけでも大丈夫です。</p>
     <fieldset><legend>気になるもの(いくつでも)</legend><div class="chips" data-name="気になるもの"><label><input type="checkbox" name="idea" value="春のバルーンリリース"><span>春のバルーンリリース</span></label><label><input type="checkbox" name="idea" value="ジェンダーリビール"><span>ジェンダーリビール</span></label><label><input type="checkbox" name="idea" value="リングリレー"><span>リングリレー</span></label><label><input type="checkbox" name="idea" value="スパークバルーン"><span>スパークバルーン</span></label><label><input type="checkbox" name="idea" value="余興・サプライズ"><span>余興・サプライズ</span></label><label><input type="checkbox" name="idea" value="会場の装飾"><span>会場の装飾</span></label><label><input type="checkbox" name="idea" value="映像・ページ(準備中)"><span>映像・ページ(準備中)</span></label></div></fieldset>
@@ -195,15 +390,17 @@ footer{text-align:center;font-size:14px;color:var(--muted);margin:0 0 40px}
     <a class="btn line" id="sendLine" href="#" target="_blank" rel="noopener">この内容をLINEで送る</a>
     <button class="btn sub" id="copyBtn" type="button">文章をコピーする</button>
     <p class="copied" id="copied"></p>
-    <p class="note">スマホからボタンを押すとLINEが開き、この文章が入った状態になります。<b>LINEが開いたら、送信ボタンを押してください。</b>うまく開かないときや、いつもの連絡方法でお送りいただくときは「文章をコピーする」をお使いください。お電話は <a href="tel:09074935875" style="white-space:nowrap">090-7493-5875</a> です。</p>
+    <p class="note">スマホからボタンを押すとLINEが開き、この文章が入った状態になります。<b>LINEが開いたら、送信ボタンを押してください。</b></p>
+      <p class="note">うまく開かないときや、いつもの連絡方法でお送りいただくときは「文章をコピーする」をお使いください。</p>
+      <p class="note">お電話は <a href="tel:09074935875" style="white-space:nowrap">090-7493-5875</a> です。</p>
   </section>
-  <div class="rule" style="margin-top:24px"></div>
+
   <section class="closing">
     <p>おふたりとゲストの皆さまの心に残る一日を、<br>これからもご一緒に作っていけたらうれしいです。</p>
-    <p class="sign">フェアリーバルーン<br>作り手 ひろみ</p>
+    <p class="sign">フェアリーバルーン<br>作り手 垣口 洋美<br>マーケティング 垣口 英治</p>
   </section>
 </main>
-<footer>フェアリーバルーン|和歌山の、小さなバルーンアトリエ<br><a href="https://fairyballoon.com/">fairyballoon.com</a></footer>
+<footer>フェアリーバルーン<br>和歌山の、小さなバルーンアトリエ<br><a href="https://fairyballoon.com/">fairyballoon.com</a></footer>
 <script>
 (function(){
   var LINE_ID = '@204clvpd';
@@ -246,6 +443,97 @@ footer{text-align:center;font-size:14px;color:var(--muted);margin:0 0 40px}
     }
   });
   update();
+})();
+</script>
+<canvas id="shower" aria-hidden="true"></canvas>
+<script>
+(()=>{
+ const motion=matchMedia('(prefers-reduced-motion: reduce)');
+ const btn=document.querySelector('#popBtn'), orb=document.querySelector('#orb');
+ const layer=document.querySelector('#shower'), ctx=layer.getContext('2d');
+ const petals=document.querySelectorAll('.petal');
+ let visible=false,frame=0,start=0;
+ const rand=(min,max)=>min+Math.random()*(max-min);
+ // Paint the eight reusable sprites once, outside the animation loop.
+ const sprites=['#bf1936','#fff9ed','#d6a143','#f3b6c3','#f7bcc0','#ffeddf','#ce4858','#ffe5ad'].map((color,i)=>{
+   const tile=document.createElement('canvas');
+   tile.width=tile.height=112;
+   const c=tile.getContext('2d');
+   c.translate(56,52);
+   const g=c.createRadialGradient(-16,-20,1,0,0,54);
+   g.addColorStop(0,'white');g.addColorStop(.32,color);g.addColorStop(.74,color);g.addColorStop(1,'#874d3e');
+   c.fillStyle=g;
+   if(i<4){
+     c.beginPath();c.ellipse(0,0,42,47,0,0,Math.PI*2);c.fill();
+     c.fillStyle=color;c.beginPath();c.moveTo(0,44);c.lineTo(-6,54);c.lineTo(6,54);c.fill();
+     c.fillStyle='#ffffffad';c.beginPath();c.ellipse(-21,-25,4,10,.65,0,Math.PI*2);c.fill();
+   }else{
+     c.beginPath();c.moveTo(0,45);c.bezierCurveTo(-53,5,-30,-57,0,-34);c.bezierCurveTo(34,-56,44,10,0,45);c.fill();
+   }
+   return tile;
+ });
+ function reset(){
+   cancelAnimationFrame(frame);frame=0;
+   orb.style.transform='';orb.style.opacity='';
+   layer.width=layer.height=1;
+ }
+ function sync(){
+   if(!visible||document.hidden||motion.matches)reset();
+ }
+ new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(orb.parentElement);
+ new IntersectionObserver(([e])=>petals.forEach(p=>p.style.animationPlayState=e.isIntersecting?'running':'paused')).observe(document.querySelector('.invite'));
+ motion.addEventListener('change',sync);
+ document.addEventListener('visibilitychange',sync);
+ if(!motion.matches){
+   const observer=new IntersectionObserver(items=>items.forEach(e=>{
+     if(e.isIntersecting){
+       if(!motion.matches)e.target.animate([{transform:'translateY(9px)'},{transform:'none'}],{duration:600,easing:'ease-out'});
+       observer.unobserve(e.target);
+     }
+   }));
+   document.querySelectorAll('h2').forEach(h=>observer.observe(h));
+ }
+ btn.addEventListener('click',()=>{
+   if(frame||motion.matches||!visible)return;
+   const w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio,1.5);
+   layer.width=w*d;layer.height=h*d;
+   ctx.scale(d,d);
+   const box=orb.getBoundingClientRect(),x=box.left+box.width/2,y=box.top+box.height*.45;
+   const parts=Array.from({length:w<600?76:108},(_,i)=>{
+     const small=i%3!==0;
+     return {tile:sprites[(small?4:0)+i%4],small,
+       size:(small?rand(14,33):rand(38,81))*Math.min(1,w/470),
+       dx:rand(-.09,1.09)*w-x,dy:rand(-.32,.84)*h-y,
+       spin:rand(-4,4),phase:rand(0,6.28),gravity:rand(.104,.215)};
+   });
+   start=performance.now();
+   function draw(now){
+     const t=(now-start)/1000-.18;
+     if(t<0)orb.style.transform='scale('+(1+.12*((t+.18)/.18)**2)+')';
+     else{
+       ctx.clearRect(0,0,w,h);
+       const burst=1-Math.exp(-5*t);
+       for(const p of parts){
+         const py=y+p.dy*burst+h*p.gravity*t*t;
+         if(py>h+p.size)continue;
+         const a=p.phase+t*p.spin;
+         ctx.save();
+         ctx.translate(x+p.dx*burst+Math.sin(a)*28*t,py);
+         ctx.rotate(p.small?a:Math.sin(a)*.7);
+         if(p.small)ctx.scale(Math.cos(a),1);
+         const s=p.size*Math.min(1,t*12);
+         ctx.drawImage(p.tile,-s/2,-s/2,s,s);
+         ctx.restore();
+       }
+       const grow=Math.min(1,Math.max(0,(t-3.6)/.78));
+       orb.style.opacity=Math.min(1,grow*3);
+       orb.style.transform='scale('+(1-(1-grow)**3)+')';
+       if(grow===1)return reset();
+     }
+     frame=requestAnimationFrame(draw);
+   }
+   frame=requestAnimationFrame(draw);
+ });
 })();
 </script>
 </body>
